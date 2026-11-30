@@ -1,3 +1,6 @@
 .venv/
 __pycache__/
 *.part
+data/06_models/*.pkl
+*.db
+*.egg-info/

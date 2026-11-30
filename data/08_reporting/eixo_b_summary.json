@@ -1,0 +1,9 @@
+{
+  "best_model": "RandomForest",
+  "duplicates_removed": 41,
+  "fe_ablation_cv_rmse_base": 4.5525,
+  "fe_ablation_cv_rmse_thermo": 4.3386,
+  "best_test_r2": 0.95742,
+  "best_test_mae_mw": 2.5249,
+  "best_test_rmse_mw": 3.5376
+}

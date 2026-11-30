@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "desafio_final_iam"
+version = "0.1.0"
+description = "Desafio Final de Aprendizado de Maquina (Eixo A: Occupancy + Eixo B: CCPP) com Kedro, Optuna, MLflow, MLP e LNN"
+requires-python = ">=3.11"
+
+[tool.kedro]
+package_name = "desafio_final_iam"
+project_name = "Desafio Final IAM"
+kedro_init_version = "1.8.0"
+source_dir = "src"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.kedro_telemetry]
+project_id = "e072a8c2b1e5499ebe7d9ddd470014e6"

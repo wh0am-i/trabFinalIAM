@@ -1,0 +1,24 @@
+random_state: 42
+test_size: 0.2
+cv_folds: 5
+
+mlflow:
+  tracking_uri: "sqlite:////home/matheus-covre-de-queiroz/meus_projetos_IA/mlflow/.local-state/mlflow.db"
+  artifact_location: "file:///home/matheus-covre-de-queiroz/meus_projetos_IA/mlflow/.local-state/artifacts"
+  experiment_eixo_a: "IAM_DesafioFinal_EixoA_Occupancy"
+  experiment_eixo_b: "IAM_DesafioFinal_EixoB_CCPP"
+
+optuna:
+  storage: "sqlite:///data/08_reporting/optuna_studies.db"
+  n_trials_fast: 40
+  n_trials_medium: 25
+  n_trials_neural: 20
+
+neural:
+  mlp_epochs_tune: 40
+  mlp_epochs_final: 80
+  lnn_epochs_tune: 40
+  lnn_epochs_final: 80
+
+reporting_dir: "data/08_reporting"
+models_dir: "data/06_models"

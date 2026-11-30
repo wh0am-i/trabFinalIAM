@@ -1,0 +1,43 @@
+occupancy_train_raw:
+  type: pandas.CSVDataset
+  filepath: data/02_intermediate/datatraining.csv
+
+occupancy_test1_raw:
+  type: pandas.CSVDataset
+  filepath: data/02_intermediate/datatest.csv
+
+occupancy_test2_raw:
+  type: pandas.CSVDataset
+  filepath: data/02_intermediate/datatest2.csv
+
+ccpp_raw:
+  type: pandas.CSVDataset
+  filepath: data/02_intermediate/ccpp.csv
+
+eixo_a_best_params:
+  type: json.JSONDataset
+  filepath: data/05_model_input/eixo_a_best_params.json
+
+eixo_b_best_params:
+  type: json.JSONDataset
+  filepath: data/05_model_input/eixo_b_best_params.json
+
+eixo_a_metrics_table:
+  type: pandas.CSVDataset
+  filepath: data/08_reporting/eixo_a_metrics.csv
+  save_args:
+    index: false
+
+eixo_a_summary:
+  type: json.JSONDataset
+  filepath: data/08_reporting/eixo_a_summary.json
+
+eixo_b_metrics_table:
+  type: pandas.CSVDataset
+  filepath: data/08_reporting/eixo_b_metrics.csv
+  save_args:
+    index: false
+
+eixo_b_summary:
+  type: json.JSONDataset
+  filepath: data/08_reporting/eixo_b_summary.json
