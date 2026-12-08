@@ -2,8 +2,8 @@
 
 A entrega acadêmica combina a classificação original de Occupancy com o regressor por nível de vácuo escolhido para CCPP.
   
-- [Pacote para o SIGAA](IAM_DesafioFinal_Dupla_MatheusCovre_PedroSartorio.zip)
-- [Notebook executado](notebooks/IAM_DesafioFinal.ipynb) e [apresentação](reports/IAM_DesafioFinal_Apresentacao.pptx)
+- [Notebook autônomo para entrega](entregaFinal/IAM_DesafioFinal_Dupla_MatheusCovre_PedroSartorio/IAM_DesafioFinal.ipynb)
+- [Apresentação para a defesa](reports/IAM_DesafioFinal_Apresentacao.pptx)
 - [Resultados, reprodução, fontes e mapa dos slides](reports/RELATORIO_DA_ENTREGA.md)
 - [Cópia integral dos materiais originais](backups/originais_antes_da_consolidacao.zip)
 

@@ -32,44 +32,32 @@ Nos dois membros, a tendência spline e a escala são aprendidas somente no trei
 
 Na validação aleatória de cinco folds, a mistura obteve 2,62828 MW. Ao separar os níveis de V entre treino e validação o RMSE subiu para 4,59412 MW. No holdout aleatório havia especialista elegível para 1.873 das 1.906 consultas. A base tem uma única usina em plena carga e carece de ordem temporal confiável. A latência p95 observada foi 2,524 ms em 512 consultas individuais em uma thread de Xeon E5-2697 v3. O teste de inferência no computador de processo alvo permanece em aberto.
 
-## Alterações no notebook
+## Notebook autônomo
 
-O notebook-base tinha 20 células. As nove células consecutivas da seção Occupancy, incluindo fontes, saídas, gráficos e contagens de execução, são as do arquivo original. O notebook mantém os controles acadêmicos, ablações físicas, históricos gráficos de calibração e diagnóstico dos regressores originais.
+Abra o [notebook da entrega](../entregaFinal/IAM_DesafioFinal_Dupla_MatheusCovre_PedroSartorio/IAM_DesafioFinal.ipynb) no Google Colab e execute todas as células. A primeira célula de código instala as bibliotecas com `%pip`. O código carrega os ZIPs oficiais da UCI, verifica sua integridade e lê a planilha de CCPP e os três arquivos de Occupancy. Se os ZIPs originais estiverem na pasta `data/` ao lado do notebook, a carga usa os arquivos locais.
 
-Foram inseridas dez células de explicação e implementação antes do diagnóstico final de CCPP. Elas ajustam os dois membros usando os quatro sensores reais, refazem a validação nominal e a agrupada, ajustam o vencedor nos 7.621 exemplos e conferem previsões, identificadores e alvos. A dispersão e os resíduos agora incluem a receita selecionada. O estudo de síntese integra a apresentação e o histórico de análise.
+As definições da MLP e da LNN CfC, os hiperparâmetros selecionados na busca original e a receita `mix-05` estão no notebook. O reajuste calcula a extração de atributos, as divisões, as curvas de calibração do k-NN e as métricas. A validação agrupada aplica a atribuição histórica dos 625 níveis de V a cinco folds e refaz todas as previsões. A atribuição contém apenas identificadores de folds por nível, sem alvos ou previsões.
 
-## Mapa da apresentação
+As métricas publicadas de Occupancy continuam registradas. Os resultados de um novo ajuste das redes e as medidas de latência variam com as bibliotecas e o hardware.
 
-A versão de trabalho partiu de uma duplicação integral da apresentação original de 23 slides. Os originais de referência continuam juntos na cópia de segurança, com seus textos, figuras, ordem e paginação anteriores. As mudanças de nomenclatura também alcançam os títulos impressos nos gráficos. Suas áreas de dados foram preservadas. A apresentação revisada tem **31 slides**, oito deles novos.
+## Mapa da apresentação oral
 
-| Posições finais | Slides de origem, na ordem | Conteúdo |
-|---|---|---|
-| 1–4 | 1–4 | Capa, método, síntese e sensores. A síntese passa a citar o vencedor de CCPP. |
-| 5 | Novo | Distribuições de CO₂ e potência, ausências, repetição e inspeção de umidade. |
-| 6–10 | 5, 6, 14, 7, 15 | Correlações, dispersões e engenharia de atributos dos dois problemas. |
-| 11–13 | Novos | Criação das versões, ablações com controles reais e proporções sintéticas efetivamente avaliadas. |
-| 14–15 | 16, 17 | Calibração original de CCPP e tabela dos seis regressores de referência. |
-| 16–19 | Novos | Exact Vacuum, mistura por nível, efeito em MW e diagnóstico de transferência. |
-| 20–21 | 18, 19 | Dispersões originais e diagnóstico de resíduos da floresta. |
-| 22–27 | 8–13 | Calibração, benchmark, ROC, confusão, limiar e generalização de Occupancy. |
-| 28–29 | 20, 21 | Convergência e arquitetura das redes da entrega original. |
-| 30–31 | 22, 23 | Recomendação de hardware e encerramento original sobre rastreabilidade, limitações e próximos passos. |
+A [versão anterior à revisão oral](../backups/Apresentacao_antes_da_revisao_oral.pptx) preserva os 31 slides de origem. A [cópia revisada](IAM_DesafioFinal_Apresentacao.pptx) usa a mesma identidade visual e exibe o bloco CCPP antes de Occupancy. Foram condensados os cartões de método, métricas, custos e encerramento. O slide 30 registra o hardware e as medições dos experimentos.
 
-Os slides 7, 9, 10, 14, 20, 21, 28 e 29 ficam disponíveis para consulta na arguição e são pulados no modo de apresentação. A sequência oral tem 23 telas. Como divisão dos 15 minutos, a dupla pode dedicar 5 minutos à abertura e EDA, 5 ao CCPP e 5 a Occupancy e ao encerramento. O roteiro reserva mais 5 minutos para perguntas.
+| Posições na cópia revisada | Conteúdo |
+|---|---|
+| 1–4 | Capa, método, síntese e sensores. |
+| 5–8 | EDA comum, distribuições, qualidade, versões dos dados e ablações de síntese. |
+| 9–18 | CCPP, da exploração dos sensores ao Exact Vacuum, à comparação final e ao diagnóstico de transferência. |
+| 19–27 | Occupancy, da exploração dos sensores aos resultados originais, ROC, limiar e generalização. |
+| 28–29 | Curvas de treino e arquitetura das redes originais. |
+| 30–31 | Hardware medido, reprodução e limites da avaliação. |
 
-## Arquivos e reprodução
+Os slides 10, 11, 17, 18, 20, 21, 28 e 29 ficam disponíveis para a arguição e são pulados no modo de apresentação.
 
-- Notebook executado em [notebooks/IAM_DesafioFinal.ipynb](../notebooks/IAM_DesafioFinal.ipynb).
-- Apresentação em [reports/IAM_DesafioFinal_Apresentacao.pptx](IAM_DesafioFinal_Apresentacao.pptx).
-- Dados UCI locais já convertidos em [data/02_intermediate](../data/02_intermediate/). Os quatro arquivos necessários acompanham o ZIP.
-- Hiperparâmetros originais em [data/05_model_input](../data/05_model_input/). Os módulos de rede necessários acompanham o pacote em [src/desafio_final_iam](../src/desafio_final_iam/).
-- Tabelas, previsões e atribuição histórica dos folds em [data/08_reporting](../data/08_reporting/). Cada linha dos arquivos de verificação é confrontada após o ajuste.
-- Dependências em [requirements-notebook.txt](../requirements-notebook.txt).
+## Arquivos de entrega
 
-Extraia o pacote mantendo as pastas, use Python 3.12 e instale as dependências com `python -m pip install -r requirements-notebook.txt`. Abra o notebook no Jupyter com o kernel desse ambiente e execute todas as células. O notebook usa CPU ou CUDA conforme o PyTorch disponível. Os números publicados de Occupancy correspondem à execução original em CUDA. Um reajuste das redes em outro hardware pode alterar as saídas, incluindo tempos. A reprodução do vencedor de CCPP funciona em CPU.
-
-## Registros consultados e auditoria
-
-O histórico de retomada, o roadmap, os relatórios das etapas 3 a 6 e as ablações pareadas documentam as receitas executadas. Na árvore dos experimentos, o arquivo `runs/etapa4/ccpp/confirmation/mix-05.json` fixa a composição selecionada. Os arquivos `selection.json`, `validation_robustness.json` e `final/metrics.json` da mesma rodada registram a decisão e seus resultados. O código de referência está nas classes `LocalLinear`, `ExactVacuumLocal`, `ResidualLocal` e `VacuumKernel`. A EDA distingue versões materializadas para ensaio de infraestrutura, execuções concluídas e controles pareados.
-
-O notebook foi executado em kernel limpo a partir de uma extração do pacote. As 1.906 previsões de teste e as 7.621 previsões de validação por grupos coincidiram com os registros, com tolerância absoluta de 10⁻⁸ MW. A atribuição de folds foi conferida para impedir que um nível de V atravessasse treino e validação no controle agrupado. Os 31 slides foram renderizados, incluindo as telas de apoio. A cópia de segurança do projeto contém o notebook, o PPTX, o ZIP e os documentos anteriores à revisão.
+- [Notebook para submissão](../entregaFinal/IAM_DesafioFinal_Dupla_MatheusCovre_PedroSartorio/IAM_DesafioFinal.ipynb).
+- [Dados originais UCI](../entregaFinal/IAM_DesafioFinal_Dupla_MatheusCovre_PedroSartorio/data/) para execução local opcional.
+- [PPTX para apresentação](IAM_DesafioFinal_Apresentacao.pptx).
+- [Backups das versões anteriores](../backups/).
