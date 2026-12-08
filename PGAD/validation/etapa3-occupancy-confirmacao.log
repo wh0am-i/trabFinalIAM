@@ -1,0 +1,23 @@
+occupancy xgb 0.9868534
+occupancy xgb 0.9787350
+occupancy xgb 0.9926579
+occupancy xgb 0.9896806
+[I 2026-12-03 19:20:12,562] Using an existing study with `study_name='xgb'` instead of creating a new one.
+occupancy light-rule 0.9911591
+occupancy light-rule 0.9906908
+occupancy light-rule 0.9906817
+[I 2026-12-03 19:20:16,969] Using an existing study with `study_name='light-rule'` instead of creating a new one.
+occupancy cat 0.9789739
+occupancy cat 0.9762842
+occupancy cat 0.9690782
+[I 2026-12-03 19:20:21,123] Using an existing study with `study_name='cat'` instead of creating a new one.
+occupancy extra 0.9443479
+occupancy extra 0.9530526
+occupancy extra 0.9476174
+[I 2026-12-03 19:20:25,640] Using an existing study with `study_name='extra'` instead of creating a new one.
+occupancy blend 0.9936368
+occupancy blend 0.9931507
+occupancy blend 0.9931440
+[I 2026-12-03 19:20:30,694] Using an existing study with `study_name='blend'` instead of creating a new one.
+[I 2026-12-03 19:20:34,616] Using an existing study with `study_name='ensemble'` instead of creating a new one.
+Congelamento local occupancy: blend -0.9936368

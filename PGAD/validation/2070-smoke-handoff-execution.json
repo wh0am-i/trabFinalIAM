@@ -1,0 +1,16 @@
+{
+  "started": "2026-12-03T08:30:55.822839-03:00",
+  "wall_seconds": 51.010394512000005,
+  "command_args": [
+    "develop",
+    "--profile",
+    "smoke",
+    "--config",
+    "config/check-gpu.json",
+    "--run",
+    "smoke-2070-handoff"
+  ],
+  "exit_code": 0,
+  "peak_device_mib_sampled": 455,
+  "peak_pipeline_mib_sampled": 166
+}

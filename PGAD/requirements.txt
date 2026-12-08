@@ -1,0 +1,20 @@
+# Python 3.12; install the torch CPU or CUDA wheel first (CONTINUAR_AMANHA.md).
+torch==2.5.1
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.6.1
+optuna==5.1.0
+lightgbm==4.7.0
+catboost==1.2.10
+xgboost-cpu==3.4.1 ; sys_platform == "linux"
+xgboost==3.4.1 ; sys_platform != "linux"
+ncps==1.0.1
+tabm==0.0.3
+ctgan==0.13.0
+filelock==4.2.4
+threadpoolctl==3.8.0
+psutil==7.2.2
+matplotlib==3.11.2
+openpyxl==3.1.5
+pytest==9.2.0

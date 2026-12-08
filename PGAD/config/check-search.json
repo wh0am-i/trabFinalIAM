@@ -1,0 +1,6 @@
+{
+  "models":["linear","pgad","ensemble","extra"],
+  "trials":3, "temporal_models":["linear"],
+  "candidates":{"pgad":[{"view":"physical","ratio":0.25,"method":"local+physics","student":"rbf","teachers":"extra+moe"}]},
+  "ratios":[0.25], "methods":["local","copula"], "windows":[4,8]
+}

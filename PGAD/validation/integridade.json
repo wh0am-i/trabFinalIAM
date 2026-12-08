@@ -1,0 +1,27 @@
+{
+  "python": "3.12.13",
+  "torch": "2.5.1+cpu",
+  "cuda_available": false,
+  "axes": {
+    "ccpp": {
+      "families": 4,
+      "trials": {
+        "COMPLETE": 12
+      },
+      "serialized_models": 4,
+      "references": 6,
+      "report_pngs": 5,
+      "final_test_evaluated": false
+    },
+    "occupancy": {
+      "families": 5,
+      "trials": {
+        "COMPLETE": 15
+      },
+      "serialized_models": 5,
+      "references": 6,
+      "report_pngs": 6,
+      "final_test_evaluated": false
+    }
+  }
+}

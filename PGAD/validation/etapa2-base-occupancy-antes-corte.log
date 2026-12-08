@@ -1,0 +1,232 @@
+[I 2026-12-02 19:33:31,584] A new study created in RDB with name: linear
+occupancy linear trial 0: 0.807992 (0.0s fit)
+occupancy linear trial 1: 0.858556 (0.0s fit)
+occupancy linear trial 2: 0.772098 (0.1s fit)
+occupancy linear trial 3: 0.597867 (0.6s fit)
+occupancy linear trial 4: 0.943590 (0.7s fit)
+occupancy linear trial 5: pruned
+occupancy linear trial 6: pruned
+occupancy linear trial 7: pruned
+[I 2026-12-02 19:33:39,038] A new study created in RDB with name: linear-temporal
+occupancy linear-temporal trial 0: 0.906280 (0.1s fit)
+occupancy linear-temporal trial 1: 0.681962 (0.1s fit)
+occupancy linear-temporal trial 2: 0.920939 (1.0s fit)
+occupancy linear-temporal trial 3: pruned
+occupancy linear-temporal trial 4: pruned
+occupancy linear-temporal trial 5: pruned
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:465: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:465: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:465: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:465: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+occupancy linear-temporal trial 6: 0.921402 (1.5s fit)
+occupancy linear-temporal trial 7: pruned
+[I 2026-12-02 19:33:44,218] A new study created in RDB with name: knn
+occupancy knn trial 0: 0.912785 (0.0s fit)
+occupancy knn trial 1: 0.860136 (0.0s fit)
+occupancy knn trial 2: 0.909181 (0.0s fit)
+occupancy knn trial 3: 0.876726 (0.2s fit)
+occupancy knn trial 4: 0.868613 (0.1s fit)
+occupancy knn trial 5: 0.964887 (0.2s fit)
+occupancy knn trial 6: 0.964887 (0.2s fit)
+occupancy knn trial 7: 0.970760 (0.2s fit)
+[I 2026-12-02 19:33:48,074] A new study created in RDB with name: rf
+occupancy rf trial 0: 0.971762 (2.8s fit)
+occupancy rf trial 1: 0.961727 (3.1s fit)
+occupancy rf trial 2: 0.971098 (3.1s fit)
+occupancy rf trial 3: 0.969193 (3.3s fit)
+occupancy rf trial 4: 0.978109 (1.6s fit)
+occupancy rf trial 5: pruned
+occupancy rf trial 6: pruned
+occupancy rf trial 7: 0.983284 (3.2s fit)
+[I 2026-12-02 19:34:11,981] A new study created in RDB with name: skmlp
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+occupancy skmlp trial 0: 0.710807 (4.7s fit)
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+occupancy skmlp trial 1: 0.736462 (4.8s fit)
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+occupancy skmlp trial 2: 0.683480 (4.8s fit)
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+occupancy skmlp trial 3: pruned
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+occupancy skmlp trial 4: pruned
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+occupancy skmlp trial 5: pruned
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+occupancy skmlp trial 6: 0.951170 (4.7s fit)
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+occupancy skmlp trial 7: 0.959596 (4.8s fit)
+[I 2026-12-02 19:34:47,244] A new study created in RDB with name: svm
+occupancy svm trial 0: 0.775764 (0.4s fit)
+occupancy svm trial 1: 0.792201 (0.5s fit)
+occupancy svm trial 2: 0.808338 (0.8s fit)
+occupancy svm trial 3: pruned
+occupancy svm trial 4: pruned
+occupancy svm trial 5: 0.891835 (1.8s fit)
+occupancy svm trial 6: pruned
+occupancy svm trial 7: pruned
+[I 2026-12-02 19:34:57,219] A new study created in RDB with name: extra
+occupancy extra trial 0: 0.945933 (2.0s fit)
+occupancy extra trial 1: 0.945066 (2.1s fit)
+occupancy extra trial 2: 0.958193 (2.2s fit)
+occupancy extra trial 3: 0.954938 (2.1s fit)
+occupancy extra trial 4: 0.967805 (2.4s fit)
+occupancy extra trial 5: 0.950239 (2.5s fit)
+occupancy extra trial 6: 0.942486 (2.1s fit)
+occupancy extra trial 7: pruned
+[I 2026-12-02 19:35:19,011] A new study created in RDB with name: extra-temporal
+occupancy extra-temporal trial 0: 0.944525 (2.1s fit)
+occupancy extra-temporal trial 1: 0.947922 (2.0s fit)
+occupancy extra-temporal trial 2: 0.939453 (2.2s fit)
+occupancy extra-temporal trial 3: 0.936508 (1.1s fit)
+occupancy extra-temporal trial 4: 0.953890 (2.2s fit)
+occupancy extra-temporal trial 5: 0.953890 (2.2s fit)
+occupancy extra-temporal trial 6: pruned
+occupancy extra-temporal trial 7: pruned
+[I 2026-12-02 19:35:34,681] A new study created in RDB with name: cat
+occupancy cat trial 0: 0.966270 (1.0s fit)
+occupancy cat trial 1: 0.978639 (1.0s fit)
+occupancy cat trial 2: 0.954883 (5.1s fit)
+occupancy cat trial 3: 0.963147 (7.6s fit)
+occupancy cat trial 4: 0.972919 (0.5s fit)
+occupancy cat trial 5: 0.973320 (10.6s fit)
+occupancy cat trial 6: 0.986784 (1.6s fit)
+occupancy cat trial 7: pruned
+[I 2026-12-02 19:36:04,781] A new study created in RDB with name: lgbm
+occupancy lgbm trial 0: 0.936406 (0.4s fit)
+occupancy lgbm trial 1: 0.919019 (0.3s fit)
+occupancy lgbm trial 2: 0.927577 (0.9s fit)
+occupancy lgbm trial 3: 0.966184 (1.0s fit)
+occupancy lgbm trial 4: 0.953456 (0.2s fit)
+occupancy lgbm trial 5: pruned
+occupancy lgbm trial 6: pruned
+occupancy lgbm trial 7: 0.986355 (0.2s fit)
+[I 2026-12-02 19:36:11,273] A new study created in RDB with name: xgb
+occupancy xgb trial 0: 0.976699 (0.3s fit)
+occupancy xgb trial 1: 0.977205 (0.4s fit)
+occupancy xgb trial 2: 0.976179 (0.7s fit)
+occupancy xgb trial 3: 0.976721 (1.0s fit)
+occupancy xgb trial 4: 0.991687 (0.3s fit)
+occupancy xgb trial 5: 0.994118 (0.3s fit)
+occupancy xgb trial 6: pruned
+occupancy xgb trial 7: pruned
+[I 2026-12-02 19:36:16,855] A new study created in RDB with name: tabm
+occupancy tabm trial 0: 0.947103 (17.4s fit)
+occupancy tabm trial 1: 0.955949 (15.3s fit)
+occupancy tabm trial 2: 0.938182 (25.1s fit)
+occupancy tabm trial 3: 0.938182 (31.0s fit)
+occupancy tabm trial 4: 0.895187 (8.1s fit)
+occupancy tabm trial 5: 0.922477 (26.0s fit)
+occupancy tabm trial 6: pruned
+occupancy tabm trial 7: 0.943669 (8.8s fit)
+[I 2026-12-02 19:38:38,971] A new study created in RDB with name: moe
+occupancy moe trial 0: 0.886492 (21.5s fit)
+occupancy moe trial 1: 0.894410 (20.0s fit)
+occupancy moe trial 2: 0.859513 (25.6s fit)
+occupancy moe trial 3: 0.944081 (23.8s fit)
+occupancy moe trial 4: 0.952096 (21.8s fit)
+occupancy moe trial 5: 0.968032 (23.7s fit)
+occupancy moe trial 6: 0.959396 (12.1s fit)
+occupancy moe trial 7: 0.970472 (34.1s fit)
+[I 2026-12-02 19:41:46,206] A new study created in RDB with name: ensemble
+occupancy ensemble trial 0: 0.954439 (2.8s fit)
+occupancy ensemble trial 1: 0.919444 (2.8s fit)
+occupancy ensemble trial 2: 0.943799 (4.7s fit)
+occupancy ensemble trial 3: 0.978578 (1.6s fit)
+occupancy ensemble trial 4: 0.981942 (1.5s fit)
+occupancy ensemble trial 5: pruned
+occupancy ensemble trial 6: pruned
+occupancy ensemble trial 7: pruned
+[I 2026-12-02 19:42:18,968] A new study created in RDB with name: stack
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/media/ssd/trabFinalIAM/PGAD/pgad/__main__.py", line 60, in <module>
+    main()
+  File "/media/ssd/trabFinalIAM/PGAD/pgad/__main__.py", line 43, in main
+    if not search(run, task, frame, cfg):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/ssd/trabFinalIAM/PGAD/pgad/experiment.py", line 164, in search
+    oof, seconds = validation(
+                   ^^^^^^^^^^^
+  File "/media/ssd/trabFinalIAM/PGAD/pgad/experiment.py", line 78, in validation
+    fitted = fit(task, train, s, cfg, seed + number, HOME / "datasets")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/ssd/trabFinalIAM/PGAD/pgad/models.py", line 207, in fit
+    raise ValueError("Insufficient chronological history for teacher")
+ValueError: Insufficient chronological history for teacher

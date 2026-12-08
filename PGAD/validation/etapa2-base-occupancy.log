@@ -1,0 +1,160 @@
+[I 2026-12-02 19:44:42,925] Using an existing study with `study_name='linear'` instead of creating a new one.
+[I 2026-12-02 19:44:42,975] Using an existing study with `study_name='linear-temporal'` instead of creating a new one.
+[I 2026-12-02 19:44:43,020] Using an existing study with `study_name='knn'` instead of creating a new one.
+[I 2026-12-02 19:44:43,163] Using an existing study with `study_name='rf'` instead of creating a new one.
+[I 2026-12-02 19:44:43,208] Using an existing study with `study_name='skmlp'` instead of creating a new one.
+[I 2026-12-02 19:44:43,252] Using an existing study with `study_name='svm'` instead of creating a new one.
+[I 2026-12-02 19:44:43,297] Using an existing study with `study_name='extra'` instead of creating a new one.
+[I 2026-12-02 19:44:43,341] Using an existing study with `study_name='extra-temporal'` instead of creating a new one.
+[I 2026-12-02 19:44:43,386] Using an existing study with `study_name='cat'` instead of creating a new one.
+[I 2026-12-02 19:44:43,431] Using an existing study with `study_name='lgbm'` instead of creating a new one.
+[I 2026-12-02 19:44:43,475] Using an existing study with `study_name='xgb'` instead of creating a new one.
+[I 2026-12-02 19:44:43,520] Using an existing study with `study_name='tabm'` instead of creating a new one.
+[I 2026-12-02 19:44:43,588] Using an existing study with `study_name='moe'` instead of creating a new one.
+[I 2026-12-02 19:44:43,633] Using an existing study with `study_name='ensemble'` instead of creating a new one.
+[I 2026-12-02 19:44:43,678] Using an existing study with `study_name='stack'` instead of creating a new one.
+occupancy stack trial 0: 0.926512 (5.5s fit)
+occupancy stack trial 1: 0.920518 (5.2s fit)
+occupancy stack trial 2: 0.921596 (8.4s fit)
+occupancy stack trial 3: 0.946341 (3.6s fit)
+occupancy stack trial 4: pruned
+occupancy stack trial 5: 0.960457 (81.8s fit)
+occupancy stack trial 6: pruned
+occupancy stack trial 7: pruned
+[I 2026-12-02 19:47:19,098] A new study created in RDB with name: pgad
+occupancy pgad trial 0: 0.807639 (21.1s fit)
+occupancy pgad trial 1: 0.879301 (23.2s fit)
+occupancy pgad trial 2: 0.851697 (46.2s fit)
+occupancy pgad trial 3: 0.926782 (22.3s fit)
+occupancy pgad trial 4: 0.713021 (28.5s fit)
+occupancy pgad trial 5: 0.744646 (40.9s fit)
+occupancy pgad trial 6: 0.889206 (37.4s fit)
+occupancy pgad trial 7: pruned
+[I 2026-12-02 19:51:28,111] A new study created in RDB with name: gru
+occupancy gru trial 0: 0.937143 (13.2s fit)
+occupancy gru trial 1: 0.660207 (13.6s fit)
+occupancy gru trial 2: 0.899466 (6.5s fit)
+occupancy gru trial 3: 0.987292 (15.5s fit)
+occupancy gru trial 4: pruned
+occupancy gru trial 5: pruned
+occupancy gru trial 6: pruned
+occupancy gru trial 7: pruned
+[I 2026-12-02 19:52:44,939] Using an existing study with `study_name='linear'` instead of creating a new one.
+occupancy linear confirmation: 0.937008 (search_winner)
+[I 2026-12-02 19:52:49,649] Using an existing study with `study_name='linear-temporal'` instead of creating a new one.
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:465: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:465: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:465: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:465: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+occupancy linear-temporal confirmation: 0.921402 (search_winner)
+[I 2026-12-02 19:52:55,024] Using an existing study with `study_name='knn'` instead of creating a new one.
+occupancy knn confirmation: 0.978084 (search_winner)
+[I 2026-12-02 19:53:01,744] Using an existing study with `study_name='rf'` instead of creating a new one.
+occupancy rf confirmation: 0.976002 (search_winner)
+[I 2026-12-02 19:53:38,813] Using an existing study with `study_name='skmlp'` instead of creating a new one.
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+occupancy skmlp confirmation: 0.962151 (search_winner)
+[I 2026-12-02 19:54:07,695] Using an existing study with `study_name='svm'` instead of creating a new one.
+occupancy svm confirmation: 0.883514 (search_winner)
+[I 2026-12-02 19:54:21,391] Using an existing study with `study_name='extra'` instead of creating a new one.
+occupancy extra confirmation: 0.961241 (search_winner)
+[I 2026-12-02 19:54:46,430] Using an existing study with `study_name='extra-temporal'` instead of creating a new one.
+occupancy extra-temporal confirmation: 0.953136 (search_winner)
+[I 2026-12-02 19:54:55,942] Using an existing study with `study_name='cat'` instead of creating a new one.
+occupancy cat confirmation: 0.983975 (no_synthesis)
+[I 2026-12-02 19:55:07,543] Using an existing study with `study_name='lgbm'` instead of creating a new one.
+occupancy lgbm confirmation: 0.986355 (search_winner)
+[I 2026-12-02 19:55:13,244] Using an existing study with `study_name='xgb'` instead of creating a new one.
+occupancy xgb confirmation: 0.991402 (search_winner)
+[I 2026-12-02 19:55:20,516] Using an existing study with `study_name='tabm'` instead of creating a new one.
+occupancy tabm confirmation: 0.961358 (search_winner)
+[I 2026-12-02 19:56:04,600] Using an existing study with `study_name='moe'` instead of creating a new one.
+occupancy moe confirmation: 0.949340 (no_synthesis)
+[I 2026-12-02 19:59:25,688] Using an existing study with `study_name='ensemble'` instead of creating a new one.
+occupancy ensemble confirmation: 0.962168 (search_winner)
+[I 2026-12-02 19:59:44,535] Using an existing study with `study_name='stack'` instead of creating a new one.
+occupancy stack confirmation: 0.964785 (search_winner)
+[I 2026-12-02 20:05:59,038] Using an existing study with `study_name='pgad'` instead of creating a new one.
+occupancy pgad confirmation: 0.807672 (search_winner)
+[I 2026-12-02 20:08:31,431] Using an existing study with `study_name='gru'` instead of creating a new one.
+occupancy gru confirmation: 0.949786 (search_winner)
+occupancy develop: runs/etapa2-base/occupancy

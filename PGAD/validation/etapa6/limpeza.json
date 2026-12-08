@@ -1,0 +1,215 @@
+{
+  "removed_files": 1566,
+  "recovered_bytes": 101466112,
+  "deduplicated_checkpoints": 3637,
+  "checked_checkpoint_paths": 167102,
+  "removed_roots": [
+    {
+      "path": ".pytest_cache",
+      "files": 4,
+      "bytes": 20480
+    },
+    {
+      "path": "__pycache__",
+      "files": 5,
+      "bytes": 40960
+    },
+    {
+      "path": "validation/pytest-work",
+      "files": 150,
+      "bytes": 692224
+    },
+    {
+      "path": "pgad/__pycache__",
+      "files": 14,
+      "bytes": 159744
+    },
+    {
+      "path": "pgad/advanced/__pycache__",
+      "files": 12,
+      "bytes": 106496
+    },
+    {
+      "path": "pgad/etapa5/__pycache__",
+      "files": 6,
+      "bytes": 126976
+    },
+    {
+      "path": "pgad/etapa6/__pycache__",
+      "files": 5,
+      "bytes": 73728
+    },
+    {
+      "path": "pgad/last/__pycache__",
+      "files": 11,
+      "bytes": 184320
+    },
+    {
+      "path": "materiais/__pycache__",
+      "files": 12,
+      "bytes": 303104
+    },
+    {
+      "path": "tests/__pycache__",
+      "files": 3,
+      "bytes": 69632
+    },
+    {
+      "path": "validation/etapa3-render/profile",
+      "files": 49,
+      "bytes": 356352
+    },
+    {
+      "path": "validation/etapa3-browser/profile",
+      "files": 139,
+      "bytes": 3387392
+    },
+    {
+      "path": "validation/etapa4-auditoria/browser/profile",
+      "files": 139,
+      "bytes": 3387392
+    },
+    {
+      "path": "validation/etapa5b/browser/profile",
+      "files": 179,
+      "bytes": 3514368
+    },
+    {
+      "path": "validation/etapa5b/browser/execucao-ct7av7/profile",
+      "files": 139,
+      "bytes": 3387392
+    },
+    {
+      "path": "validation/tmp09ncvh_2",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/tmp13tv5mbk",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/tmp1o4yo3j8",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/tmp_bs3w54r",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/tmph6s9kh73",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/tmphjlr9b79",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/tmphp6mm_se",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/tmpj7y6u7z4",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/tmpjdxwp2je",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/tmpjgqmt85d",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/tmpk_vp_ehu",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/tmpla8n8nmo",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/tmpok2kggvx",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/tmpq8bhhs__",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/tmpx5hibm25",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/tmpx_ueiqed",
+      "files": 2,
+      "bytes": 8192
+    },
+    {
+      "path": "validation/etapa6/testes-temporarios",
+      "files": 150,
+      "bytes": 692224
+    },
+    {
+      "path": "validation/etapa6/__pycache__",
+      "files": 2,
+      "bytes": 36864
+    },
+    {
+      "path": "validation/etapa6/render-final/profile",
+      "files": 49,
+      "bytes": 356352
+    },
+    {
+      "path": "validation/etapa6/original/profile",
+      "files": 49,
+      "bytes": 356352
+    },
+    {
+      "path": "validation/etapa6/browser/execucao-OfCLhp/profile",
+      "files": 139,
+      "bytes": 3387392
+    },
+    {
+      "path": "validation/etapa6/browser/execucao-LIIgcF/profile",
+      "files": 139,
+      "bytes": 3387392
+    },
+    {
+      "path": "validation/etapa6/browser/execucao-c0G92O/profile",
+      "files": 139,
+      "bytes": 3387392
+    }
+  ],
+  "archives": [
+    {
+      "source": "validation/etapa4-materiais-smoke",
+      "destination": "arquivo/validacao-historica/etapa4-materiais-smoke",
+      "files": 48
+    },
+    {
+      "source": "validation/etapa4-fases-smoke",
+      "destination": "arquivo/validacao-historica/etapa4-fases-smoke",
+      "files": 3
+    },
+    {
+      "source": "validation/etapa5a-consolidacao-smoke",
+      "destination": "arquivo/validacao-historica/etapa5a-consolidacao-smoke",
+      "files": 22
+    }
+  ]
+}

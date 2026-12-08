@@ -1,0 +1,15 @@
+........................................................................ [ 77%]
+..ss.................                                                    [100%]
+=============================== warnings summary ===============================
+tests/test_decisions.py::test_final_classification_keeps_frozen_threshold
+tests/test_lab.py::test_fit_serialize[linear-occupancy]
+  /media/mount_d/ML/trabFinal/PGAD/.venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.
+    opt_res = optimize.minimize(
+
+tests/test_lab.py::test_fit_serialize[skmlp-occupancy]
+tests/test_lab.py::test_fit_serialize[skmlp-ccpp]
+  /media/mount_d/ML/trabFinal/PGAD/.venv/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1) reached and the optimization hasn't converged yet.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+91 passed, 2 skipped, 4 warnings in 179.46s (0:02:59)

@@ -1,0 +1,40 @@
+{
+  "occupancy": {
+    "development_rows": 5713,
+    "oof_rows": 4760,
+    "fold_sizes": [
+      952,
+      952,
+      952,
+      952,
+      952
+    ],
+    "fold_target_distinct": [
+      2,
+      2,
+      1,
+      2,
+      2
+    ],
+    "validation_score": 0.9062801932367149
+  },
+  "ccpp": {
+    "development_rows": 7621,
+    "oof_rows": 7621,
+    "fold_sizes": [
+      1525,
+      1524,
+      1524,
+      1524,
+      1524
+    ],
+    "fold_target_distinct": [
+      1338,
+      1354,
+      1336,
+      1367,
+      1344
+    ],
+    "validation_score": -4.335013891719318
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "smoke": false,
+  "candidates": {},
+  "max_p95_ms": null,
+  "max_model_bytes": null,
+  "workers": 4,
+  "loader_workers": 0,
+  "torch_threads": 1,
+  "device": "cuda",
+  "vram_fraction": 0.6,
+  "batch": 256,
+  "source": "data/02_intermediate; Occupancy datatraining / CCPP first sheet",
+  "noise": 0.035,
+  "diffusion_steps": 40,
+  "gen_epochs": 25,
+  "stress_level": 0.1,
+  "seed": 42,
+  "seeds": [
+    42,
+    137,
+    913
+  ],
+  "folds": 5,
+  "epochs": 45,
+  "trees": 192,
+  "trials": 8,
+  "seconds": null,
+  "benchmark_reps": 150,
+  "fp_cost": 1,
+  "fn_cost": 3,
+  "windows": [
+    4,
+    8,
+    16,
+    30
+  ],
+  "views": [
+    "raw",
+    "physical",
+    "polynomial"
+  ],
+  "temporal_models": [],
+  "methods": [
+    "local",
+    "local+physics",
+    "physics",
+    "mixup"
+  ],
+  "ratios": [
+    0,
+    0.025,
+    0.05,
+    0.1,
+    0.25
+  ],
+  "teachers": [
+    "extra+lgbm",
+    "xgb+cat",
+    "xgb+lgbm"
+  ],
+  "models": [
+    "cat",
+    "ensemble",
+    "lgbm",
+    "linear",
+    "pgad",
+    "stack",
+    "xgb"
+  ]
+}

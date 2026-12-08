@@ -1,0 +1,9 @@
+{
+  "path": "validation/etapa5a-consolidacao-smoke/bundles/occupancy/16e9a19918d3af1d5f.pkl",
+  "parity": 0.0,
+  "original_class": "WeightedCommittee",
+  "bundle_class": "Bundle",
+  "threshold": 0.11968351890339632,
+  "source": "/media/ssd/trabFinalIAM/PGAD/runs/etapa4/occupancy/models/stack-02.pkl",
+  "finished": "2026-12-06T16:20:29.948904-03:00"
+}

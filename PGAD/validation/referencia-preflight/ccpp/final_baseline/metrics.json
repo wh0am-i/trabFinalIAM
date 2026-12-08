@@ -1,0 +1,31 @@
+{
+  "name": "RandomForest",
+  "threshold": 0.5,
+  "results": {
+    "dev_fixture": {
+      "r2": 0.9390065245102898,
+      "mae": 3.2315061512660743,
+      "rmse": 4.0510670469885515,
+      "bias": -0.2962086229213786,
+      "abs_error_p95": 7.531223574830056
+    }
+  },
+  "benchmark": {
+    "latency_p50_ms": 40.8223815,
+    "latency_p95_ms": 44.6271044,
+    "latency_p99_ms": 45.0259673,
+    "throughput_rows_s": 5037.566035107682,
+    "batch_rows": 256,
+    "repetitions": 512,
+    "rss_peak_bytes": 681140224,
+    "rss_delta_bytes": 458752,
+    "device": "cpu",
+    "machine": "x86_64",
+    "cpu": "Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz",
+    "platform": "Linux-6.18.66-1-lts-x86_64-with-glibc2.44",
+    "model_bytes": 15081231,
+    "rss_before_load_bytes": 633110528,
+    "rss_load_and_inference_delta_bytes": 48029696
+  },
+  "fit_seconds": 0.7894410250000874
+}

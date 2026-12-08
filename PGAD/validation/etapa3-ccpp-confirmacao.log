@@ -1,0 +1,30 @@
+[I 2026-12-03 19:20:06,863] Using an existing study with `study_name='local-linear'` instead of creating a new one.
+ccpp local-linear: triagem -2.8332230; confirmação concentrada nos finalistas
+[I 2026-12-03 19:20:07,083] Using an existing study with `study_name='lgbm'` instead of creating a new one.
+ccpp lgbm: triagem -2.9717433; confirmação concentrada nos finalistas
+[I 2026-12-03 19:20:07,125] Using an existing study with `study_name='cat'` instead of creating a new one.
+ccpp cat: triagem -2.9875206; confirmação concentrada nos finalistas
+[I 2026-12-03 19:20:07,169] Using an existing study with `study_name='xgb'` instead of creating a new one.
+ccpp xgb: triagem -2.9958249; confirmação concentrada nos finalistas
+[I 2026-12-03 19:20:07,214] Using an existing study with `study_name='kernel-ridge'` instead of creating a new one.
+ccpp kernel-ridge: triagem -3.2444771; confirmação concentrada nos finalistas
+ccpp exact-vacuum -2.6900148
+ccpp exact-vacuum -2.6905352
+ccpp exact-vacuum -2.6948664
+[I 2026-12-03 19:20:07,626] Using an existing study with `study_name='exact-vacuum'` instead of creating a new one.
+ccpp regimes -2.8259868
+ccpp regimes -2.8268598
+ccpp regimes -2.8311049
+[I 2026-12-03 19:20:11,935] Using an existing study with `study_name='regimes'` instead of creating a new one.
+ccpp blend -2.7292120
+ccpp blend -2.7295850
+ccpp blend -2.7340384
+[I 2026-12-03 19:20:21,095] A new study created in RDB with name: blend
+ccpp support-mix -2.7388648
+ccpp support-mix -2.7403390
+ccpp support-mix -2.7412285
+[I 2026-12-03 19:22:27,753] A new study created in RDB with name: support-mix
+[I 2026-12-03 19:22:36,674] A new study created in RDB with name: ensemble
+[I 2026-12-03 19:22:40,629] Using an existing study with `study_name='cat'` instead of creating a new one.
+[I 2026-12-03 19:22:44,397] Using an existing study with `study_name='xgb'` instead of creating a new one.
+Congelamento local ccpp: exact-vacuum 2.6900148

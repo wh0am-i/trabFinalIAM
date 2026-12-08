@@ -1,0 +1,7 @@
+{
+  "family": "stack-16e9a19",
+  "threshold": 0.11968351890339632,
+  "rule": "F1 temporal e RMSE em valida\u00e7\u00e3o interna",
+  "manifest": "a5180fc05d2eb1505b6eaad3f4c773bea7b5d2a6b802d4fc7f773c2ccee1785a",
+  "model_sha256": "028eb98edc981cdeb9b41150c6ee8cf253b36e5c8832936379144c0570896a33"
+}

@@ -1,0 +1,18 @@
+{
+  "started": "2026-12-03T19:11:22.769147-03:00",
+  "wall_seconds": 577.7857695050043,
+  "command_args": [
+    "references",
+    "--task",
+    "ccpp",
+    "--profile",
+    "unrestricted",
+    "--config",
+    "config/etapa3-ccpp.json",
+    "--run",
+    "etapa3"
+  ],
+  "exit_code": -15,
+  "peak_device_mib_sampled": 1521,
+  "peak_pipeline_mib_sampled": 160
+}

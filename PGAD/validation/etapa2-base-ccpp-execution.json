@@ -1,0 +1,18 @@
+{
+  "started": "2026-12-02T20:09:02.763236-03:00",
+  "wall_seconds": 3696.9582001630006,
+  "command_args": [
+    "develop",
+    "--task",
+    "ccpp",
+    "--profile",
+    "standard",
+    "--config",
+    "config/etapa2-base.json",
+    "--run",
+    "etapa2-base"
+  ],
+  "exit_code": 0,
+  "peak_device_mib_sampled": 599,
+  "peak_pipeline_mib_sampled": 168
+}

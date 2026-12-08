@@ -1,0 +1,579 @@
+DESAFIO FINAL DE INTRODUÇÃO AO APRENDIZADO DE MÁQUINA
+
+Physics-Guided
+Adaptive Distillation
+Detecção de ocupação com sensores IoT · Potência líquida em ciclo combinado
+
+Validação protegida, destilação e inferência em computador de processo
+
+Matheus Covre de Queiroz & Pedro Dias Sartorio
+
+
+Engenharia Mecatrônica
+MÉTODO
+
+
+Como os modelos foram comparados
+
+
+   Desenvolvimento                                                    Busca e confirmação                       Teste congelado
+   • EDA e cinco folds. Ajuste de escalador,                          • Optuna com TPE e poda na busca ampla.   • Configuração, limiar e bundle
+   gerador e estimador dentro de cada                                                                           registrados antes de abrir os testes.
+                                                                      • Refinamento com regras causais,
+   treino.
+                                                                      métricas de distância e especialistas     • Legado reajustado no mesmo protocolo
+   • Comparação acadêmica com                                         locais.                                   para comparação.
+   logística/ridge, k-NN, RF e MLP.
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                                                       2 / 23
+RESULTADOS
+
+
+Dois modelos para supervisão de processo
+
+
+   OCUPAÇÃO · BLOCOS RESERVADOS                                                     USINA · HOLDOUT 80/20
+
+
+   F1 0,9618                                                                        2,781 MW
+   blend · p95 2,160 ms                                                             exact-vacuum · R² 0,9737 · p95 2,196 ms
+
+
+
+
+   Receitas congeladas
+   • Occupancy · XGBoost causal + regra de iluminância · somente reais
+   • CCPP · Regressão residual com especialistas por vácuo · somente reais
+   • O trabalho original já havia consultado estas fontes de teste.
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                             3 / 23
+SENSORES
+
+
+O que cada sistema mede
+
+Occupancy                                                       Unidade             CCPP                             Unidade
+
+
+Temperatura                                                         °C
+                                                                                    AT · temperatura ambiente          °C
+
+Umidade relativa                                                     %
+                                                                                    V · vácuo de exaustão            cm Hg
+Iluminância                                                         lux
+                                                                                    AP · pressão atmosférica          mbar
+CO₂                                                                ppm
+
+                                                                                    RH · umidade relativa              %
+Razão de umidade                                            kg/kg de ar seco
+
+
+Ocupação                                                          0 ou 1            PE · potência elétrica líquida    MW
+
+
+
+
+   Fontes
+   • UCI 357 e UCI 294 · CC BY 4.0 · Uma sala e uma usina em plena carga.
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                              4 / 23
+OCCUPANCY
+
+
+Luz e CO₂ respondem em escalas diferentes
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation   5 / 23
+OCCUPANCY
+
+
+Blocos reservados e validação progressiva
+
+
+Fold                                   Treino                       Validação       Dependência entre minutos
+                                                                                    • Estratos pela prevalência em blocos de 120 observações.
+                                                                                    • Reserva de cerca de 20% dos blocos e embargo de 30 observações.
+1                                        923                           952
+                                                                                    • Janelas causais reiniciadas em lacunas acima de 90 s.
+                                                                                    • As previsões dos cinco folds se juntam para calcular F1.
+2                                       1875                           952
+
+
+
+3                                       2827                           952
+
+
+
+4                                       3779                           952
+
+
+
+5                                       4731                           952
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                                                       6 / 23
+OCCUPANCY
+
+
+Efeito pareado da engenharia física
+
+
+Família                             Cru                       Físico                 Δ F1     Visão física
+                                                                                              • Entalpia em kJ/kg de ar seco.
+                                                                                              • Pressão de vapor e estimativa de ponto de orvalho.
+linear                             0,8625                     0,9332                0,0707
+                                                                                              • Interação entre iluminância e CO₂.
+                                                                                              • Sensores crus mantidos como controle pareado.
+
+knn                                0,9447                     0,9650                0,0203
+
+
+
+rf                                 0,9641                     0,9769                0,0128
+
+
+
+cat                                0,9805                     0,9662                -0,0143
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                                                    7 / 23
+OCCUPANCY
+
+
+Calibração dos modelos no desenvolvimento
+
+
+                                                                                    Rodada ampla
+                                                                                    • Variação de visão, hiperparâmetros e
+                                                                                    geração sintética.
+                                                                                    • Seeds comuns nos mesmos folds
+                                                                                    confirmam os melhores candidatos.
+                                                                                    • F1 com limiar 0,5 para a seleção.
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                            8 / 23
+OCCUPANCY
+
+
+Comparação finalista na validação
+
+Família                                     Visão                          F1 (0,5)    DP      p95 (ms)   Bundle (KiB)
+
+
+blend                                    temporal                           0,9936    0,0000    2,150         56,3
+
+
+xgb                                       temporal                          0,9927    0,0000    1,310         46,1
+
+
+light-rule                                temporal                          0,9912    0,0000    0,837         0,4
+
+
+ensemble                                polynomial                          0,9909    0,0006    2,490        137,9
+
+
+cat                                       temporal                          0,9790    0,0082    1,284         15,3
+
+
+extra                                     temporal                          0,9531    0,0014    6,022        101,4
+
+
+
+
+   Seleção
+   • XGBoost causal + regra de iluminância · somente reais
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                        9 / 23
+OCCUPANCY
+
+
+Generalização nos três períodos
+
+Partição                               F1                       F1 MLP               AUC     FP   FN    Custo/linha
+
+
+Blocos reservados                   0,9618                      0,9856              0,9983   10   16      0,0345
+
+
+Oficial anterior                    0,9354                      0,9111              0,9873   50   74      0,1021
+
+
+Oficial posterior                   0,8765                      0,7776              0,9966   57   406     0,1307
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                  10 / 23
+OCCUPANCY
+
+
+Limiar operacional e custo de erro
+
+
+                                                                                    Corte congelado · 0,5167
+                                                                                    • FP × 1 · iluminação ou HVAC ligado sem
+                                                                                    ocupação.
+                                                                                    • FN × 3 · corte de serviço com pessoas
+                                                                                    presentes.
+                                                                                    • Pesos relativos de engenharia. Medir custo
+                                                                                    e controle reais na instalação.
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                              11 / 23
+CCPP
+
+
+Temperatura e potência na usina
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation   12 / 23
+CCPP
+
+
+Densidade do ar e controle pareado
+
+
+Família                              Cru (MW)                     Físico (MW)       Redução do RMSE
+                                                                                                      Pré-processamento
+                                                                                                      • 41 duplicatas removidas antes da divisão.
+                                                                                                      • 7.621 linhas para CV com cinco folds e 1.906
+                                                                                                      para avaliação.
+linear                                 4,5561                        4,3113             0,2448
+                                                                                                      • Densidade estimada com pressões parciais e
+                                                                                                      temperatura absoluta.
+
+rf                                     3,4039                        3,4857             -0,0818
+
+
+
+
+extra                                  3,4225                        3,5872             -0,1647
+
+
+
+
+cat                                    3,2104                        3,2473             -0,0369
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                                                      13 / 23
+CCPP
+
+
+Calibração e finalistas na validação
+
+
+                                                                                    Família        RMSE (MW)   p95 (ms)
+
+
+
+                                                                                    exact-vacuum    2,6900      2,136
+
+
+
+                                                                                    blend           2,7292      3,478
+
+
+
+                                                                                    support-mix     2,7389      5,056
+
+
+
+                                                                                    regimes         2,8260      4,133
+
+
+
+                                                                                    ensemble        3,0598      2,208
+
+
+
+                                                                                    cat             3,0916      1,008
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                         14 / 23
+CCPP
+
+
+Erro em potência nas 1.906 linhas isoladas
+
+Modelo                                            RMSE (MW)                         MAE (MW)     R²     Viés (MW)
+
+
+exact-vacuum                                          2,781                          1,790     0,9737    -0,057
+
+
+RF original reajustada                                3,533                          2,521     0,9575    -0,048
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                   15 / 23
+PGAD
+
+
+Aluno, perda física e comitê de professores
+
+
+Ablação OOF                                                                       Occupancy · F1 (0,5)   CCPP · RMSE (MW)
+
+
+
+Aluno proposto                                                                            0,9412                4,1291
+
+
+
+Aluno supervisionado                                                                      0,9328                4,1340
+
+
+
+Aluno sem perda física                                                                    0,9247                4,1293
+
+
+
+Comitê de professores                                                                     0,9816                3,1684
+
+
+
+
+   Separação de rótulos
+   • Professores geram alvos suaves em uma partição real interna excluída de seu ajuste.
+   • A perda auxiliar reconstrói entalpia ou densidade a partir de sensores de treino.
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                             16 / 23
+INFERÊNCIA
+
+
+Latência individual e memória em CPU
+
+
+Modelo                                     p50 ms                          p95 ms     p99 ms                 Bundle KiB   RSS MiB
+
+
+
+Sala · blend                                1,993                           2,160      2,233                    56,3       509
+
+
+
+Sala · MLP original                         0,936                           1,039      1,067                    73,5       510
+
+
+
+Usina · exact-vacuum                        2,107                           2,196      2,233                  1 553,0      505
+
+
+
+Usina · RF original                        43,093                           45,568    46,568                 158 129,5     807
+
+
+
+
+   Medição de uma leitura
+   • Xeon E5-2697 v3, uma thread, desde sensores brutos até saída, com o contexto causal quando aplicável.
+   • RSS inclui runtime e bibliotecas. A implantação precisa incluir aquisição e acionamento na medição.
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                                   17 / 23
+CONCLUSÃO
+
+
+Recomendação para computador de processo
+
+
+   Ocupação · blend                                                                 CCPP · exact-vacuum
+   • F1 0,9618 nos blocos, p95 2,160 ms.                                            • RMSE 2,781 MW, p95 2,196 ms.
+   • Usar o limiar calibrado e monitorar FP, FN e transições na                     • Usar como estimativa supervisória de potência à plena carga.
+   instalação.
+                                                                                    • Acompanhar viés e dispersão por faixa de potência.
+   • Oficial posterior · recall 80,2%. Validar antes de comandar HVAC.
+
+
+
+
+   Âmbito validado
+   • Em validação com níveis de vácuo disjuntos, RMSE 4,685 MW. Aferir toda a cadeia no alvo.
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                                                    18 / 23
+ARGUIÇÃO
+
+
+Referências históricas nos mesmos folds
+
+
+Família original                         F1 OOF                     Teste publicado   Família original   RMSE (MW) OOF   Teste publicado
+
+
+
+LogisticRegression                        0,8625                          0,9692      RidgeLinear           4,3385           4,4167
+
+
+
+KNN                                       0,9808                          0,9815      KNN                   3,6247           3,6944
+
+
+
+RandomForest                              0,9818                          0,9829      RandomForest          3,5107           3,5376
+
+
+
+SVM_RBF                                   0,5432                          0,9800      SVR_RBF               3,8866           3,9217
+
+
+
+MLP                                       0,8212                          0,9857      MLP                   3,7226           3,8062
+
+
+
+LNN                                       0,9403                          0,9829      LNN                   3,7876           3,8396
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                                     19 / 23
+ARGUIÇÃO
+
+
+Detecção das transições de ocupação
+
+
+Partição                                           Transição                        Detectadas   Perdidas   Mediana (s)
+
+
+
+Blocos reservados                                     Saída                             2           2           0,0
+
+
+
+Blocos reservados                                   Entrada                             3           0           0,0
+
+
+
+Oficial anterior                                      Saída                             6           7           0,0
+
+
+
+Oficial anterior                                    Entrada                            12           1           0,0
+
+
+
+Oficial posterior                                     Saída                            14          10           0,0
+
+
+
+Oficial posterior                                   Entrada                            18           6           0,0
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                         20 / 23
+ARGUIÇÃO
+
+
+Sensibilidade a ruído e deriva simulados
+
+
+Métrica                                               Seed                          Limpo    Ruído    Deriva
+
+
+
+Occupancy · custo por linha                            42                           0,0040   0,0090   0,0055
+
+
+
+Occupancy · custo por linha                            137                          0,0040   0,0080   0,0101
+
+
+
+Occupancy · custo por linha                            913                          0,0040   0,0078   0,0055
+
+
+
+CCPP · RMSE (MW)                                       42                           2,6900   4,6179   4,2581
+
+
+
+CCPP · RMSE (MW)                                       137                          2,6900   4,6019   4,2837
+
+
+
+CCPP · RMSE (MW)                                       913                          2,6900   4,5921   4,2814
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                              21 / 23
+ARGUIÇÃO
+
+
+Fronteiras de qualidade e latência
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation   22 / 23
+ARGUIÇÃO
+
+
+Execução rastreável na RTX 2070 Super
+
+Execução                                                        Parede (min)        Pico processo (MiB)   Pico placa (MiB)
+
+
+etapa2-base-ccpp                                                     61,6                  168                  599
+
+
+etapa2-base-occupancy                                                24,4                  250                  679
+
+
+etapa2-refino-ccpp                                                   34,1                  180                  825
+
+
+etapa2-refino-occupancy                                              11,1                  210                  637
+
+
+etapa2-refino2-occupancy                                              0,6                  102                  495
+
+
+
+
+   Amostragem
+   • VRAM amostrada a cada 2 s. Dados e código identificados por hash.
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                            23 / 23
+

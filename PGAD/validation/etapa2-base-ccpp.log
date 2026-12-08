@@ -1,0 +1,300 @@
+[I 2026-12-02 20:09:06,650] A new study created in RDB with name: linear
+ccpp linear trial 0: -4.556056 (0.0s fit)
+ccpp linear trial 1: -4.335014 (0.0s fit)
+ccpp linear trial 2: -4.317370 (0.1s fit)
+ccpp linear trial 3: -4.556247 (0.4s fit)
+ccpp linear trial 4: -4.314916 (0.2s fit)
+ccpp linear trial 5: -4.313307 (0.1s fit)
+ccpp linear trial 6: pruned
+ccpp linear trial 7: -4.308861 (0.3s fit)
+[I 2026-12-02 20:09:09,981] A new study created in RDB with name: knn
+ccpp knn trial 0: -3.755716 (0.0s fit)
+ccpp knn trial 1: -3.758499 (0.0s fit)
+ccpp knn trial 2: -3.774842 (0.0s fit)
+ccpp knn trial 3: -3.822851 (0.2s fit)
+ccpp knn trial 4: -3.776622 (0.1s fit)
+ccpp knn trial 5: pruned
+ccpp knn trial 6: pruned
+ccpp knn trial 7: pruned
+[I 2026-12-02 20:09:13,796] A new study created in RDB with name: rf
+ccpp rf trial 0: -3.995895 (2.9s fit)
+ccpp rf trial 1: -3.964659 (7.4s fit)
+ccpp rf trial 2: -3.403678 (6.1s fit)
+ccpp rf trial 3: -3.489972 (20.4s fit)
+ccpp rf trial 4: -4.268233 (3.1s fit)
+ccpp rf trial 5: -3.866182 (22.2s fit)
+ccpp rf trial 6: pruned
+ccpp rf trial 7: -3.595303 (2.3s fit)
+[I 2026-12-02 20:10:33,100] A new study created in RDB with name: skmlp
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+ccpp skmlp trial 0: -4.037020 (9.4s fit)
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+ccpp skmlp trial 1: -4.045099 (9.5s fit)
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+ccpp skmlp trial 2: -4.075212 (8.8s fit)
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+ccpp skmlp trial 3: -4.006481 (11.9s fit)
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+ccpp skmlp trial 4: pruned
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+ccpp skmlp trial 5: pruned
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (22) reached and the optimization hasn't converged yet.
+  warnings.warn(
+ccpp skmlp trial 6: pruned
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+ccpp skmlp trial 7: -3.994956 (15.0s fit)
+[I 2026-12-02 20:11:45,805] A new study created in RDB with name: svm
+ccpp svm trial 0: -4.120991 (6.3s fit)
+ccpp svm trial 1: -4.134966 (7.2s fit)
+ccpp svm trial 2: -4.604141 (7.6s fit)
+ccpp svm trial 3: pruned
+ccpp svm trial 4: -4.334041 (15.3s fit)
+ccpp svm trial 5: pruned
+ccpp svm trial 6: -4.228270 (8.0s fit)
+ccpp svm trial 7: -4.222568 (7.3s fit)
+[I 2026-12-02 20:13:33,926] A new study created in RDB with name: extra
+ccpp extra trial 0: -4.226273 (1.3s fit)
+ccpp extra trial 1: -4.056209 (1.1s fit)
+ccpp extra trial 2: -3.426998 (2.4s fit)
+ccpp extra trial 3: -3.594623 (4.6s fit)
+ccpp extra trial 4: -3.415489 (3.1s fit)
+ccpp extra trial 5: -3.424802 (3.4s fit)
+ccpp extra trial 6: -4.396950 (1.8s fit)
+ccpp extra trial 7: -3.850809 (1.1s fit)
+[I 2026-12-02 20:14:04,280] A new study created in RDB with name: cat
+ccpp cat trial 0: -3.666589 (1.0s fit)
+ccpp cat trial 1: -3.687502 (1.4s fit)
+ccpp cat trial 2: -3.209826 (3.9s fit)
+ccpp cat trial 3: -3.285038 (8.2s fit)
+ccpp cat trial 4: -4.065969 (0.6s fit)
+ccpp cat trial 5: pruned
+ccpp cat trial 6: -3.888703 (1.3s fit)
+ccpp cat trial 7: pruned
+[I 2026-12-02 20:14:28,035] A new study created in RDB with name: lgbm
+ccpp lgbm trial 0: -3.383214 (0.4s fit)
+ccpp lgbm trial 1: -3.408162 (0.5s fit)
+ccpp lgbm trial 2: -3.212789 (1.2s fit)
+ccpp lgbm trial 3: -3.235252 (1.3s fit)
+ccpp lgbm trial 4: -3.804383 (0.3s fit)
+ccpp lgbm trial 5: pruned
+ccpp lgbm trial 6: -3.756780 (0.7s fit)
+ccpp lgbm trial 7: pruned
+[I 2026-12-02 20:14:41,144] A new study created in RDB with name: xgb
+ccpp xgb trial 0: -3.252179 (0.7s fit)
+ccpp xgb trial 1: -3.280322 (1.0s fit)
+ccpp xgb trial 2: -3.134750 (2.8s fit)
+ccpp xgb trial 3: -3.226661 (5.1s fit)
+ccpp xgb trial 4: -3.801964 (0.4s fit)
+ccpp xgb trial 5: pruned
+ccpp xgb trial 6: -3.757146 (0.8s fit)
+ccpp xgb trial 7: pruned
+[I 2026-12-02 20:15:02,759] A new study created in RDB with name: tabm
+ccpp tabm trial 0: -4.134056 (33.5s fit)
+ccpp tabm trial 1: -4.173862 (32.7s fit)
+ccpp tabm trial 2: -4.048433 (51.0s fit)
+ccpp tabm trial 3: -4.072067 (63.6s fit)
+ccpp tabm trial 4: -4.426964 (18.1s fit)
+ccpp tabm trial 5: -4.236997 (48.0s fit)
+ccpp tabm trial 6: -4.137223 (66.0s fit)
+ccpp tabm trial 7: pruned
+[I 2026-12-02 20:20:26,394] A new study created in RDB with name: hybrid
+ccpp hybrid trial 0: -4.136970 (25.2s fit)
+ccpp hybrid trial 1: -4.136970 (25.2s fit)
+ccpp hybrid trial 2: -4.147606 (25.0s fit)
+ccpp hybrid trial 3: -4.096831 (26.2s fit)
+ccpp hybrid trial 4: -4.078628 (14.2s fit)
+ccpp hybrid trial 5: pruned
+ccpp hybrid trial 6: pruned
+ccpp hybrid trial 7: pruned
+[I 2026-12-02 20:22:50,333] A new study created in RDB with name: moe
+ccpp moe trial 0: -4.155702 (47.1s fit)
+ccpp moe trial 1: -4.166030 (47.0s fit)
+ccpp moe trial 2: -4.223861 (52.9s fit)
+ccpp moe trial 3: pruned
+ccpp moe trial 4: -4.209731 (34.7s fit)
+ccpp moe trial 5: -4.140438 (59.0s fit)
+ccpp moe trial 6: -4.128774 (59.6s fit)
+ccpp moe trial 7: pruned
+[I 2026-12-02 20:28:36,762] A new study created in RDB with name: ensemble
+ccpp ensemble trial 0: -3.657765 (1.8s fit)
+ccpp ensemble trial 1: -3.629363 (1.8s fit)
+ccpp ensemble trial 2: -3.274318 (3.7s fit)
+ccpp ensemble trial 3: -3.743907 (1.5s fit)
+ccpp ensemble trial 4: pruned
+ccpp ensemble trial 5: pruned
+ccpp ensemble trial 6: pruned
+ccpp ensemble trial 7: -3.668988 (3.6s fit)
+[I 2026-12-02 20:29:50,691] A new study created in RDB with name: stack
+ccpp stack trial 0: -3.383214 (4.3s fit)
+ccpp stack trial 1: -3.408162 (3.8s fit)
+ccpp stack trial 2: -3.194051 (7.6s fit)
+ccpp stack trial 3: -3.608505 (3.2s fit)
+ccpp stack trial 4: pruned
+ccpp stack trial 5: pruned
+ccpp stack trial 6: pruned
+ccpp stack trial 7: -3.481541 (6.1s fit)
+[I 2026-12-02 20:31:52,121] A new study created in RDB with name: pgad
+ccpp pgad trial 0: -4.166828 (40.4s fit)
+ccpp pgad trial 1: -4.173825 (40.0s fit)
+ccpp pgad trial 2: -4.166306 (90.9s fit)
+ccpp pgad trial 3: -4.175525 (41.1s fit)
+ccpp pgad trial 4: -4.166462 (50.8s fit)
+ccpp pgad trial 5: -4.284856 (76.7s fit)
+ccpp pgad trial 6: -4.269459 (71.1s fit)
+ccpp pgad trial 7: -4.182668 (64.7s fit)
+[I 2026-12-02 20:39:52,690] Using an existing study with `study_name='linear'` instead of creating a new one.
+ccpp linear confirmation: -4.309360 (search_winner)
+[I 2026-12-02 20:39:57,067] Using an existing study with `study_name='knn'` instead of creating a new one.
+ccpp knn confirmation: -3.755716 (search_winner)
+[I 2026-12-02 20:40:01,026] Using an existing study with `study_name='rf'` instead of creating a new one.
+ccpp rf confirmation: -3.403927 (search_winner)
+[I 2026-12-02 20:40:53,074] Using an existing study with `study_name='skmlp'` instead of creating a new one.
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/media/ssd/trabFinalIAM/PGAD/.venv-2070/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:691: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (45) reached and the optimization hasn't converged yet.
+  warnings.warn(
+ccpp skmlp confirmation: -3.993821 (no_synthesis)
+[I 2026-12-02 20:42:20,496] Using an existing study with `study_name='svm'` instead of creating a new one.
+ccpp svm confirmation: -4.120991 (search_winner)
+[I 2026-12-02 20:42:48,169] Using an existing study with `study_name='extra'` instead of creating a new one.
+ccpp extra confirmation: -3.416450 (search_winner)
+[I 2026-12-02 20:43:32,949] Using an existing study with `study_name='cat'` instead of creating a new one.
+ccpp cat confirmation: -3.210358 (search_winner)
+[I 2026-12-02 20:43:57,195] Using an existing study with `study_name='lgbm'` instead of creating a new one.
+ccpp lgbm confirmation: -3.212789 (search_winner)
+[I 2026-12-02 20:44:08,627] Using an existing study with `study_name='xgb'` instead of creating a new one.
+ccpp xgb confirmation: -3.134750 (search_winner)
+[I 2026-12-02 20:44:43,527] Using an existing study with `study_name='tabm'` instead of creating a new one.
+ccpp tabm confirmation: -4.030583 (search_winner)
+[I 2026-12-02 20:47:32,337] Using an existing study with `study_name='hybrid'` instead of creating a new one.
+ccpp hybrid confirmation: -4.049124 (no_synthesis)
+[I 2026-12-02 20:48:54,248] Using an existing study with `study_name='moe'` instead of creating a new one.
+ccpp moe confirmation: -4.132499 (no_synthesis)
+[I 2026-12-02 20:55:39,512] Using an existing study with `study_name='ensemble'` instead of creating a new one.
+ccpp ensemble confirmation: -3.274208 (search_winner)
+[I 2026-12-02 20:56:15,773] Using an existing study with `study_name='stack'` instead of creating a new one.
+ccpp stack confirmation: -3.195154 (search_winner)
+[I 2026-12-02 20:57:07,705] Using an existing study with `study_name='pgad'` instead of creating a new one.
+ccpp pgad confirmation: -4.164273 (search_winner)
+ccpp develop: runs/etapa2-base/ccpp

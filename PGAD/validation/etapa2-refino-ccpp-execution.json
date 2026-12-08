@@ -1,0 +1,18 @@
+{
+  "started": "2026-12-02T21:21:59.941237-03:00",
+  "wall_seconds": 2044.8859109559999,
+  "command_args": [
+    "develop",
+    "--task",
+    "ccpp",
+    "--profile",
+    "unrestricted",
+    "--config",
+    "config/etapa2-refino-ccpp.json",
+    "--run",
+    "etapa2-refino"
+  ],
+  "exit_code": 0,
+  "peak_device_mib_sampled": 825,
+  "peak_pipeline_mib_sampled": 180
+}

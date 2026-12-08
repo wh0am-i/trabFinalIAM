@@ -1,0 +1,3 @@
+Manifestos idênticos exceto hash do código: runs/etapa2-base-antes-corte/occupancy → runs/etapa2-base/occupancy
+Checkpoints do trecho inalterado: 470
+Stack e PGAD sem checkpoints e sem pontuações intermediárias antes do ajuste.

@@ -1,0 +1,62 @@
+{
+  "parent_sha256": "2d1efee194fc3eece9fedc5168e7b57c7103b6a167950d72162d828b60c3eb70",
+  "export_sha256": "bf56b242036a26fff36a8ec6715075d61cf16aa34e935cccec06aa818aeebb5b",
+  "max_error": {
+    "development": 1.1368683772161603e-13,
+    "ccpp": 1.1368683772161603e-13,
+    "single_reading_development": 1.1368683772161603e-13
+  },
+  "benchmark_runs": [
+    {
+      "latency_p50_ms": 0.7371635000000001,
+      "latency_p95_ms": 0.86530065,
+      "latency_p99_ms": 0.89531529,
+      "throughput_rows_s": 20697.500930240294,
+      "batch_rows": 256,
+      "repetitions": 512,
+      "rss_peak_bytes": 528711680,
+      "rss_delta_bytes": 172032,
+      "device": "cpu",
+      "machine": "x86_64",
+      "cpu": "Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz",
+      "platform": "Linux-6.18.66-1-lts-x86_64-with-glibc2.44",
+      "model_bytes": 1701762,
+      "rss_before_load_bytes": 505200640,
+      "rss_load_and_inference_delta_bytes": 23511040
+    },
+    {
+      "latency_p50_ms": 0.7384235,
+      "latency_p95_ms": 1.11109245,
+      "latency_p99_ms": 1.21082191,
+      "throughput_rows_s": 21396.985798661044,
+      "batch_rows": 256,
+      "repetitions": 512,
+      "rss_peak_bytes": 528855040,
+      "rss_delta_bytes": 163840,
+      "device": "cpu",
+      "machine": "x86_64",
+      "cpu": "Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz",
+      "platform": "Linux-6.18.66-1-lts-x86_64-with-glibc2.44",
+      "model_bytes": 1701762,
+      "rss_before_load_bytes": 505004032,
+      "rss_load_and_inference_delta_bytes": 23851008
+    },
+    {
+      "latency_p50_ms": 0.7920365,
+      "latency_p95_ms": 0.9255757,
+      "latency_p99_ms": 0.95553705,
+      "throughput_rows_s": 19198.005999651945,
+      "batch_rows": 256,
+      "repetitions": 512,
+      "rss_peak_bytes": 528805888,
+      "rss_delta_bytes": 163840,
+      "device": "cpu",
+      "machine": "x86_64",
+      "cpu": "Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz",
+      "platform": "Linux-6.18.66-1-lts-x86_64-with-glibc2.44",
+      "model_bytes": 1701762,
+      "rss_before_load_bytes": 505032704,
+      "rss_load_and_inference_delta_bytes": 23773184
+    }
+  ]
+}

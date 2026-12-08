@@ -1,0 +1,26 @@
+{
+  "base": {
+    "candidates": {}, "max_p95_ms": null, "max_model_bytes": null,
+    "workers": 2, "loader_workers": 0, "torch_threads": 1,
+    "device": "cpu", "vram_fraction": 0.70, "batch": 128,
+    "source": "data/02_intermediate; Occupancy datatraining / CCPP first sheet",
+    "noise": 0.035, "diffusion_steps": 40, "gen_epochs": 30, "stress_level": 0.10,
+    "seed": 42, "seeds": [42, 137, 913], "folds": 5, "epochs": 50,
+    "trees": 200, "trials": 12, "seconds": null, "benchmark_reps": 150,
+    "fp_cost": 1, "fn_cost": 3, "windows": [4, 8, 16, 30],
+    "views": ["raw", "physical", "polynomial", "nonlinear", "temporal"],
+    "temporal_models":["linear","extra","residual"],
+    "methods": ["local","mixup","noise","smote","hard","physics","copula","local+physics"],
+    "ratios": [0,0.1,0.25,0.5,1,2,5,10],
+    "teachers": ["extra+lgbm","extra+cat+moe"],
+    "models": ["linear","knn","rf","svm","skmlp","extra","lgbm","pgad","ensemble","stack"]
+  },
+  "smoke": {"smoke": true,"workers":1,"trials":2,"folds":2,"epochs":1,"gen_epochs":1,
+            "trees":5,"seeds":[42],"diffusion_steps":4,"benchmark_reps":8,
+            "models":["linear","extra","ensemble","pgad"]},
+  "standard": {"device":"cuda","trials":8,"epochs":35,"trees":128,"seeds":[42,137]},
+  "extreme": {"device":"cuda","epochs":120,"trees":512,"trials":60,"gen_epochs":120,
+              "models":["linear","knn","rf","svm","skmlp","extra","cat","lgbm","xgb","mlp","residual","tabm","rbf","kan","lnn","gru","hybrid","moe","ensemble","stack","pgad"],
+              "methods":["local","mixup","noise","smote","hard","physics","copula","ctgan","tvae","diffusion","noise+local","physics+hard"]},
+  "unrestricted": {"device":"cuda"}
+}

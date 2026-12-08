@@ -1,0 +1,10 @@
+{
+  "occupancy": {
+    "archive": "../data/01_raw/occupancy/occupancy_detection.zip",
+    "sha256": "4ae3f46aa98eedff564a9f6924d1635173e2fd2c816004342a9be93076d3a81a"
+  },
+  "ccpp": {
+    "archive": "../data/01_raw/ccpp/combined_cycle_power_plant.zip",
+    "sha256": "cc7b2a4977c0a44e8221c91d9a7e5746b3c68186cff7e5c61c70af6432b98c7a"
+  }
+}

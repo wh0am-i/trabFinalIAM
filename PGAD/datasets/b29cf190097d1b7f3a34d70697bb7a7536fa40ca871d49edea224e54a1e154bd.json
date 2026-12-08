@@ -1,0 +1,30 @@
+{
+  "task": "ccpp",
+  "training_hash": "cd6d167dde82ddc2674f0d4591121d0f7bcbcc0c63659d688d4a34413593c378",
+  "source": "data/02_intermediate; Occupancy datatraining / CCPP first sheet",
+  "train_rows": 156,
+  "methods": [
+    "ctgan",
+    "tvae"
+  ],
+  "ratio": 0.1,
+  "seed": 43,
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.6.1",
+    "torch": "2.5.1+cu124",
+    "ctgan": "0.13.0"
+  },
+  "code": "13b99f6eeae650ba00e113616a1eb49167ae568b66240b1d3ce7bdf6e0924598",
+  "generator": {
+    "device": "cuda",
+    "gen_epochs": 1,
+    "batch": 128,
+    "noise": 0.035,
+    "diffusion_steps": 4,
+    "workers": 1
+  },
+  "id": "b29cf190097d1b7f3a34d70697bb7a7536fa40ca871d49edea224e54a1e154bd",
+  "synthetic_rows": 16
+}

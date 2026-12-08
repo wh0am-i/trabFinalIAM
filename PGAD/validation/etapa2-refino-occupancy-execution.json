@@ -1,0 +1,18 @@
+{
+  "started": "2026-12-02T21:10:45.394260-03:00",
+  "wall_seconds": 666.4504597080004,
+  "command_args": [
+    "develop",
+    "--task",
+    "occupancy",
+    "--profile",
+    "unrestricted",
+    "--config",
+    "config/etapa2-refino-occupancy.json",
+    "--run",
+    "etapa2-refino"
+  ],
+  "exit_code": 0,
+  "peak_device_mib_sampled": 637,
+  "peak_pipeline_mib_sampled": 210
+}

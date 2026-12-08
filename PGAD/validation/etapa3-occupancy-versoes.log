@@ -1,0 +1,16 @@
+1/78 xgb 0.964321 best=0.964321
+2/78 xgb 0.986693 best=0.986693
+10/78 xgb 0.964337 best=0.986693
+12/78 xgb 0.991687 best=0.991687
+13/78 xgb 0.993144 best=0.993144
+20/78 xgb 0.992658 best=0.993144
+27/78 xgb 0.993151 best=0.993151
+30/78 xgb 0.992165 best=0.993151
+31/78 xgb 0.993151 best=0.993151
+40/78 blend 0.990206 best=0.993151
+48/78 blend 0.993151 best=0.993151
+50/78 blend 0.990709 best=0.993151
+57/78 blend 0.993637 best=0.993637
+60/78 blend 0.993144 best=0.993637
+70/78 blend 0.990206 best=0.993637
+78 trials em 15.3 s (/media/ssd/trabFinalIAM/PGAD/runs/etapa3/occupancy/occupancy-versoes.json)

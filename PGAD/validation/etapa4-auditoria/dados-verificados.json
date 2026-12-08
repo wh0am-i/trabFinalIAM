@@ -1,0 +1,220 @@
+{
+  "occupancy": {
+    "official": {
+      "academic_blocks": {
+        "f1": 0.985632183908046,
+        "precision": 0.9716713881019831,
+        "recall": 1.0,
+        "accuracy": 0.9940476190476191,
+        "roc_auc": 0.9968719403564397,
+        "average_precision": 0.9832514820082895,
+        "pr_auc": 0.9831411073075903,
+        "tn": 1327,
+        "fp": 10,
+        "fn": 0,
+        "tp": 343,
+        "cost_per_row": 0.005952380952380952,
+        "confusion_normalized": [
+          [
+            0.9925205684367988,
+            0.0074794315632011965
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "events": {
+          "0": {
+            "detected": 2,
+            "missed": 2,
+            "median_delay_seconds": 0.0
+          },
+          "1": {
+            "detected": 3,
+            "missed": 0,
+            "median_delay_seconds": 0.0
+          }
+        }
+      },
+      "official_earlier": {
+        "f1": 0.9329923273657289,
+        "precision": 0.9277721261444557,
+        "recall": 0.9382716049382716,
+        "accuracy": 0.950844277673546,
+        "roc_auc": 0.9845961584738904,
+        "average_precision": 0.960031578351258,
+        "pr_auc": 0.9599315944311955,
+        "tn": 1622,
+        "fp": 71,
+        "fn": 60,
+        "tp": 912,
+        "cost_per_row": 0.09418386491557224,
+        "confusion_normalized": [
+          [
+            0.9580626107501476,
+            0.04193738924985233
+          ],
+          [
+            0.06172839506172839,
+            0.9382716049382716
+          ]
+        ],
+        "events": {
+          "0": {
+            "detected": 4,
+            "missed": 9,
+            "median_delay_seconds": 0.0
+          },
+          "1": {
+            "detected": 13,
+            "missed": 0,
+            "median_delay_seconds": 0.0
+          }
+        }
+      },
+      "official_later": {
+        "f1": 0.8258264921233637,
+        "precision": 0.7571196094385679,
+        "recall": 0.9082479258174719,
+        "accuracy": 0.9195036915504512,
+        "roc_auc": 0.982760451503401,
+        "average_precision": 0.9365137558964036,
+        "pr_auc": 0.9364167790469194,
+        "tn": 7106,
+        "fp": 597,
+        "fn": 188,
+        "tp": 1861,
+        "cost_per_row": 0.11905250205086136,
+        "confusion_normalized": [
+          [
+            0.9224977281578606,
+            0.07750227184213943
+          ],
+          [
+            0.09175207418252807,
+            0.9082479258174719
+          ]
+        ],
+        "events": {
+          "0": {
+            "detected": 10,
+            "missed": 14,
+            "median_delay_seconds": 0.0
+          },
+          "1": {
+            "detected": 23,
+            "missed": 1,
+            "median_delay_seconds": 0.0
+          }
+        }
+      }
+    },
+    "files_match": true,
+    "hashes_match": true,
+    "bundle_weights": [
+      0.0,
+      1.0
+    ],
+    "archived_benchmark": {
+      "latency_p50_ms": 2.1299075,
+      "latency_p95_ms": 2.18916785,
+      "latency_p99_ms": 2.27640255,
+      "throughput_rows_s": 63854.77827605014,
+      "batch_rows": 256,
+      "repetitions": 512,
+      "rss_peak_bytes": 572559360,
+      "rss_delta_bytes": 2805760,
+      "device": "cpu",
+      "machine": "x86_64",
+      "cpu": "Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz",
+      "platform": "Linux-6.18.66-1-lts-x86_64-with-glibc2.44",
+      "model_bytes": 2480818,
+      "rss_before_load_bytes": 505253888,
+      "rss_load_and_inference_delta_bytes": 67305472,
+      "fit_seconds": 7.44760387900169
+    },
+    "reread_p95": [
+      2.2353177,
+      0.9887406,
+      1.01298525,
+      2.21998125
+    ],
+    "original_size": 2480818,
+    "equivalent_size": 1724543,
+    "parity_max_abs": {
+      "development": 0.0,
+      "academic_blocks": 0.0,
+      "official_earlier": 0.0,
+      "official_later": 0.0
+    },
+    "model_n_features": 9,
+    "stack_internal_splits": [
+      3683,
+      2000
+    ],
+    "oof_nominal_cost_at_frozen_cut": 0.004831932773109244,
+    "oof_nominal_min_cost_grid": 0.0048319327731092,
+    "tree_counts": [
+      800,
+      800
+    ]
+  },
+  "ccpp": {
+    "official": {
+      "ccpp": {
+        "r2": 0.9741755624260947,
+        "mae": 1.7611732469781032,
+        "rmse": 2.754931083734489,
+        "bias": -0.0513190124977855,
+        "abs_error_p95": 4.661128170165284
+      }
+    },
+    "files_match": true,
+    "hashes_match": true,
+    "bundle_weights": [
+      0.85,
+      0.15000000000000002
+    ],
+    "archived_benchmark": {
+      "latency_p50_ms": 2.425344,
+      "latency_p95_ms": 2.52384235,
+      "latency_p99_ms": 2.54647243,
+      "throughput_rows_s": 18849.300561857934,
+      "batch_rows": 256,
+      "repetitions": 512,
+      "rss_peak_bytes": 527294464,
+      "rss_delta_bytes": 2400256,
+      "device": "cpu",
+      "machine": "x86_64",
+      "cpu": "Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz",
+      "platform": "Linux-6.18.66-1-lts-x86_64-with-glibc2.44",
+      "model_bytes": 1703464,
+      "rss_before_load_bytes": 505282560,
+      "rss_load_and_inference_delta_bytes": 22011904,
+      "fit_seconds": 0.15595148000284098
+    },
+    "reread_p95": [
+      2.5434239,
+      1.07358025,
+      1.105326,
+      2.67932005
+    ],
+    "original_size": 1703464,
+    "equivalent_size": 1701911,
+    "parity_max_abs": {
+      "development": 1.1368683772161603e-13,
+      "ccpp": 1.1368683772161603e-13
+    },
+    "paired_iid_bootstrap_rmse_difference_95": [
+      -0.0504534140392192,
+      -0.0019337447189747023
+    ],
+    "vacuum_experts": 563,
+    "paired_vacuum_cluster_bootstrap_rmse_difference_95": [
+      -0.054615699147093945,
+      0.002086306074119965
+    ],
+    "holdout_vacuum_groups": 543
+  }
+}

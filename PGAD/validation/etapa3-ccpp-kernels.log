@@ -1,0 +1,5 @@
+1/24 kernel-ridge -3.413234 best=-3.413234
+10/24 kernel-ridge -3.894546 best=-3.413234
+13/24 kernel-ridge -3.244477 best=-3.244477
+20/24 kernel-ridge -3.606415 best=-3.244477
+24 trials em 153.7 s (/media/ssd/trabFinalIAM/PGAD/runs/etapa3/ccpp/ccpp-kernels.json)

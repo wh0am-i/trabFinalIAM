@@ -1,0 +1,830 @@
+[
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 5,
+      "n_estimators": 750,
+      "learning_rate": 0.035,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 5,
+      "n_estimators": 750,
+      "learning_rate": 0.035,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 5,
+      "n_estimators": 750,
+      "learning_rate": 0.075,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 5,
+      "n_estimators": 750,
+      "learning_rate": 0.075,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 7,
+      "n_estimators": 750,
+      "learning_rate": 0.035,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 7,
+      "n_estimators": 750,
+      "learning_rate": 0.035,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 7,
+      "n_estimators": 750,
+      "learning_rate": 0.075,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 7,
+      "n_estimators": 750,
+      "learning_rate": 0.075,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 9,
+      "n_estimators": 750,
+      "learning_rate": 0.035,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 9,
+      "n_estimators": 750,
+      "learning_rate": 0.035,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 9,
+      "n_estimators": 750,
+      "learning_rate": 0.075,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 9,
+      "n_estimators": 750,
+      "learning_rate": 0.075,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 11,
+      "n_estimators": 750,
+      "learning_rate": 0.035,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 11,
+      "n_estimators": 750,
+      "learning_rate": 0.035,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 11,
+      "n_estimators": 750,
+      "learning_rate": 0.075,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 11,
+      "n_estimators": 750,
+      "learning_rate": 0.075,
+      "max_bin": 512,
+      "min_child_weight": 3
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": 0.5,
+    "params": {
+      "max_depth": 6,
+      "n_estimators": 450,
+      "learning_rate": 0.04,
+      "subsample": 0.7,
+      "max_bin": 1024,
+      "min_child_weight": 7,
+      "reg_lambda": 1.0
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "lgbm",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": 0.5,
+    "params": {
+      "max_depth": 6,
+      "n_estimators": 750,
+      "learning_rate": 0.08,
+      "num_leaves": 63,
+      "min_child_samples": 8,
+      "max_bin": 511
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "cat",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "depth": 6,
+      "iterations": 750,
+      "learning_rate": 0.055,
+      "l2_leaf_reg": 3.0,
+      "border_count": 254,
+      "grow_policy": "SymmetricTree"
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 9,
+      "n_estimators": 750,
+      "learning_rate": 0.024,
+      "subsample": 0.85,
+      "max_bin": 1024,
+      "min_child_weight": 1,
+      "reg_lambda": 0.1
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "lgbm",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 10,
+      "n_estimators": 450,
+      "learning_rate": 0.08,
+      "num_leaves": 127,
+      "min_child_samples": 8,
+      "max_bin": 511
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "cat",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "depth": 10,
+      "iterations": 750,
+      "learning_rate": 0.024,
+      "l2_leaf_reg": 10.0,
+      "border_count": 254,
+      "grow_policy": "Depthwise"
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 6,
+      "n_estimators": 1100,
+      "learning_rate": 0.055,
+      "subsample": 0.85,
+      "max_bin": 1024,
+      "min_child_weight": 3,
+      "reg_lambda": 1.0
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "lgbm",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": 0.5,
+    "params": {
+      "max_depth": 8,
+      "n_estimators": 750,
+      "learning_rate": 0.055,
+      "num_leaves": 63,
+      "min_child_samples": 4,
+      "max_bin": 127
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "cat",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "depth": 10,
+      "iterations": 1100,
+      "learning_rate": 0.08,
+      "l2_leaf_reg": 1.0,
+      "border_count": 254,
+      "grow_policy": "Depthwise"
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": 0.5,
+    "params": {
+      "max_depth": 5,
+      "n_estimators": 1100,
+      "learning_rate": 0.024,
+      "subsample": 0.85,
+      "max_bin": 256,
+      "min_child_weight": 1,
+      "reg_lambda": 5.0
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "lgbm",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 9,
+      "n_estimators": 450,
+      "learning_rate": 0.055,
+      "num_leaves": 31,
+      "min_child_samples": 14,
+      "max_bin": 255
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "cat",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "depth": 10,
+      "iterations": 750,
+      "learning_rate": 0.055,
+      "l2_leaf_reg": 10.0,
+      "border_count": 254,
+      "grow_policy": "Depthwise"
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": 0.5,
+    "params": {
+      "max_depth": 9,
+      "n_estimators": 1100,
+      "learning_rate": 0.055,
+      "subsample": 1.0,
+      "max_bin": 1024,
+      "min_child_weight": 7,
+      "reg_lambda": 1.0
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "lgbm",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": 0.5,
+    "params": {
+      "max_depth": 6,
+      "n_estimators": 1100,
+      "learning_rate": 0.04,
+      "num_leaves": 63,
+      "min_child_samples": 4,
+      "max_bin": 511
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "cat",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "depth": 9,
+      "iterations": 450,
+      "learning_rate": 0.024,
+      "l2_leaf_reg": 1.0,
+      "border_count": 128,
+      "grow_policy": "Depthwise"
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 5,
+      "n_estimators": 1100,
+      "learning_rate": 0.04,
+      "subsample": 0.85,
+      "max_bin": 1024,
+      "min_child_weight": 1,
+      "reg_lambda": 1.0
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "lgbm",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 6,
+      "n_estimators": 450,
+      "learning_rate": 0.055,
+      "num_leaves": 127,
+      "min_child_samples": 4,
+      "max_bin": 255
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "cat",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "depth": 9,
+      "iterations": 750,
+      "learning_rate": 0.055,
+      "l2_leaf_reg": 1.0,
+      "border_count": 254,
+      "grow_policy": "Depthwise"
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 9,
+      "n_estimators": 1100,
+      "learning_rate": 0.055,
+      "subsample": 1.0,
+      "max_bin": 512,
+      "min_child_weight": 1,
+      "reg_lambda": 0.1
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "lgbm",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": 0.5,
+    "params": {
+      "max_depth": 12,
+      "n_estimators": 1100,
+      "learning_rate": 0.04,
+      "num_leaves": 63,
+      "min_child_samples": 14,
+      "max_bin": 127
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "cat",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "depth": 7,
+      "iterations": 750,
+      "learning_rate": 0.055,
+      "l2_leaf_reg": 3.0,
+      "border_count": 254,
+      "grow_policy": "Depthwise"
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 12,
+      "n_estimators": 450,
+      "learning_rate": 0.08,
+      "subsample": 0.85,
+      "max_bin": 512,
+      "min_child_weight": 7,
+      "reg_lambda": 1.0
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "lgbm",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": 0.5,
+    "params": {
+      "max_depth": 5,
+      "n_estimators": 450,
+      "learning_rate": 0.08,
+      "num_leaves": 95,
+      "min_child_samples": 4,
+      "max_bin": 127
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "cat",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "depth": 5,
+      "iterations": 1100,
+      "learning_rate": 0.024,
+      "l2_leaf_reg": 3.0,
+      "border_count": 128,
+      "grow_policy": "SymmetricTree"
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 9,
+      "n_estimators": 450,
+      "learning_rate": 0.04,
+      "subsample": 1.0,
+      "max_bin": 512,
+      "min_child_weight": 3,
+      "reg_lambda": 5.0
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "lgbm",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": 0.5,
+    "params": {
+      "max_depth": 7,
+      "n_estimators": 450,
+      "learning_rate": 0.024,
+      "num_leaves": 63,
+      "min_child_samples": 14,
+      "max_bin": 511
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "cat",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "depth": 9,
+      "iterations": 450,
+      "learning_rate": 0.024,
+      "l2_leaf_reg": 10.0,
+      "border_count": 254,
+      "grow_policy": "SymmetricTree"
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": 0.5,
+    "params": {
+      "max_depth": 12,
+      "n_estimators": 1100,
+      "learning_rate": 0.04,
+      "subsample": 0.85,
+      "max_bin": 1024,
+      "min_child_weight": 1,
+      "reg_lambda": 0.1
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "lgbm",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": 0.5,
+    "params": {
+      "max_depth": 10,
+      "n_estimators": 750,
+      "learning_rate": 0.055,
+      "num_leaves": 31,
+      "min_child_samples": 4,
+      "max_bin": 511
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "cat",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "depth": 5,
+      "iterations": 750,
+      "learning_rate": 0.024,
+      "l2_leaf_reg": 3.0,
+      "border_count": 254,
+      "grow_policy": "SymmetricTree"
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 5,
+      "n_estimators": 1100,
+      "learning_rate": 0.04,
+      "subsample": 1.0,
+      "max_bin": 512,
+      "min_child_weight": 3,
+      "reg_lambda": 1.0
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "lgbm",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 5,
+      "n_estimators": 1100,
+      "learning_rate": 0.08,
+      "num_leaves": 31,
+      "min_child_samples": 14,
+      "max_bin": 127
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "cat",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "depth": 10,
+      "iterations": 750,
+      "learning_rate": 0.024,
+      "l2_leaf_reg": 3.0,
+      "border_count": 254,
+      "grow_policy": "Depthwise"
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "xgb",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "max_depth": 12,
+      "n_estimators": 450,
+      "learning_rate": 0.055,
+      "subsample": 0.7,
+      "max_bin": 256,
+      "min_child_weight": 1,
+      "reg_lambda": 5.0
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "lgbm",
+    "view": "physical",
+    "ratio": 0,
+    "window": 4,
+    "trend": 0.5,
+    "params": {
+      "max_depth": 7,
+      "n_estimators": 450,
+      "learning_rate": 0.04,
+      "num_leaves": 63,
+      "min_child_samples": 8,
+      "max_bin": 255
+    }
+  },
+  {
+    "model": "boosted",
+    "backend": "cat",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "trend": null,
+    "params": {
+      "depth": 8,
+      "iterations": 750,
+      "learning_rate": 0.024,
+      "l2_leaf_reg": 3.0,
+      "border_count": 254,
+      "grow_policy": "Depthwise"
+    }
+  }
+]

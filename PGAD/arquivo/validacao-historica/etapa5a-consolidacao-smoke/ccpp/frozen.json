@@ -1,0 +1,7 @@
+{
+  "family": "mix-abf41cd",
+  "threshold": 0.5,
+  "rule": "F1 temporal e RMSE em valida\u00e7\u00e3o interna",
+  "manifest": "e97b467843f0a2ece077641fee20282d411c39c532c228be4be6b48c5b510fdc",
+  "model_sha256": "5aa734a38203828507d6a3452dbc9b509eec1c44a92cc715775d27faeb2752a8"
+}

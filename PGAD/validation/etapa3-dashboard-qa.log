@@ -1,0 +1,372 @@
+{
+  "views": 73,
+  "download": "/media/ssd/trabFinalIAM/PGAD/validation/etapa3-browser/PGAD-occupancy-final.csv",
+  "errors": [],
+  "results": [
+    {
+      "label": "occupancy/etapa2-base/xgb",
+      "title": "Modelos confirmados",
+      "rows": 22
+    },
+    {
+      "label": "occupancy/etapa2-base/lgbm",
+      "title": "Modelos confirmados",
+      "rows": 20
+    },
+    {
+      "label": "occupancy/etapa2-base/cat",
+      "title": "Modelos confirmados",
+      "rows": 22
+    },
+    {
+      "label": "occupancy/etapa2-base/knn",
+      "title": "Modelos confirmados",
+      "rows": 22
+    },
+    {
+      "label": "occupancy/etapa2-base/rf",
+      "title": "Modelos confirmados",
+      "rows": 22
+    },
+    {
+      "label": "occupancy/etapa2-base/stack",
+      "title": "Modelos confirmados",
+      "rows": 22
+    },
+    {
+      "label": "occupancy/etapa2-base/ensemble",
+      "title": "Modelos confirmados",
+      "rows": 22
+    },
+    {
+      "label": "occupancy/etapa2-base/skmlp",
+      "title": "Modelos confirmados",
+      "rows": 20
+    },
+    {
+      "label": "occupancy/etapa2-base/tabm",
+      "title": "Modelos confirmados",
+      "rows": 20
+    },
+    {
+      "label": "occupancy/etapa2-base/extra",
+      "title": "Modelos confirmados",
+      "rows": 22
+    },
+    {
+      "label": "occupancy/etapa2-base/extra-temporal",
+      "title": "Modelos confirmados",
+      "rows": 18
+    },
+    {
+      "label": "occupancy/etapa2-base/gru",
+      "title": "Modelos confirmados",
+      "rows": 18
+    },
+    {
+      "label": "occupancy/etapa2-base/moe",
+      "title": "Modelos confirmados",
+      "rows": 22
+    },
+    {
+      "label": "occupancy/etapa2-base/linear",
+      "title": "Modelos confirmados",
+      "rows": 22
+    },
+    {
+      "label": "occupancy/etapa2-base/linear-temporal",
+      "title": "Modelos confirmados",
+      "rows": 18
+    },
+    {
+      "label": "occupancy/etapa2-base/svm",
+      "title": "Modelos confirmados",
+      "rows": 22
+    },
+    {
+      "label": "occupancy/etapa2-base/pgad",
+      "title": "Modelos confirmados",
+      "rows": 23
+    },
+    {
+      "label": "occupancy/etapa2-refino/ensemble",
+      "title": "Modelos confirmados",
+      "rows": 12
+    },
+    {
+      "label": "occupancy/etapa2-refino/lgbm",
+      "title": "Modelos confirmados",
+      "rows": 14
+    },
+    {
+      "label": "occupancy/etapa2-refino/xgb",
+      "title": "Modelos confirmados",
+      "rows": 14
+    },
+    {
+      "label": "occupancy/etapa2-refino/knn",
+      "title": "Modelos confirmados",
+      "rows": 14
+    },
+    {
+      "label": "occupancy/etapa2-refino/cat",
+      "title": "Modelos confirmados",
+      "rows": 12
+    },
+    {
+      "label": "occupancy/etapa2-refino/rf",
+      "title": "Modelos confirmados",
+      "rows": 14
+    },
+    {
+      "label": "occupancy/etapa2-refino/pgad",
+      "title": "Modelos confirmados",
+      "rows": 15
+    },
+    {
+      "label": "occupancy/etapa2-refino/linear",
+      "title": "Modelos confirmados",
+      "rows": 14
+    },
+    {
+      "label": "occupancy/etapa2-refino/gru",
+      "title": "Modelos confirmados",
+      "rows": 10
+    },
+    {
+      "label": "occupancy/etapa2-refino2/ensemble",
+      "title": "Modelos confirmados",
+      "rows": 7
+    },
+    {
+      "label": "occupancy/etapa2-refino2/xgb",
+      "title": "Modelos confirmados",
+      "rows": 7
+    },
+    {
+      "label": "occupancy/etapa2-refino2/lgbm",
+      "title": "Modelos confirmados",
+      "rows": 7
+    },
+    {
+      "label": "occupancy/etapa2-refino2/cat",
+      "title": "Modelos confirmados",
+      "rows": 7
+    },
+    {
+      "label": "occupancy/etapa3/blend",
+      "title": "Modelos confirmados",
+      "rows": 9
+    },
+    {
+      "label": "occupancy/etapa3/xgb",
+      "title": "Modelos confirmados",
+      "rows": 12
+    },
+    {
+      "label": "occupancy/etapa3/light-rule",
+      "title": "Modelos confirmados",
+      "rows": 9
+    },
+    {
+      "label": "occupancy/etapa3/ensemble",
+      "title": "Modelos confirmados",
+      "rows": 7
+    },
+    {
+      "label": "occupancy/etapa3/cat",
+      "title": "Modelos confirmados",
+      "rows": 9
+    },
+    {
+      "label": "occupancy/etapa3/extra",
+      "title": "Modelos confirmados",
+      "rows": 9
+    },
+    {
+      "label": "occupancy/academic_blocks",
+      "title": "Comparação na partição Blocos reservados",
+      "rows": 4
+    },
+    {
+      "label": "occupancy/official_earlier",
+      "title": "Comparação na partição Oficial anterior",
+      "rows": 4
+    },
+    {
+      "label": "occupancy/official_later",
+      "title": "Comparação na partição Oficial posterior",
+      "rows": 4
+    },
+    {
+      "label": "occupancy/legacy",
+      "title": "Legado nos folds atuais",
+      "rows": 6
+    },
+    {
+      "label": "occupancy/eda",
+      "title": "Divisão de desenvolvimento",
+      "rows": 11
+    },
+    {
+      "label": "ccpp/etapa2-base/xgb",
+      "title": "Modelos confirmados",
+      "rows": 18
+    },
+    {
+      "label": "ccpp/etapa2-base/stack",
+      "title": "Modelos confirmados",
+      "rows": 18
+    },
+    {
+      "label": "ccpp/etapa2-base/cat",
+      "title": "Modelos confirmados",
+      "rows": 18
+    },
+    {
+      "label": "ccpp/etapa2-base/lgbm",
+      "title": "Modelos confirmados",
+      "rows": 18
+    },
+    {
+      "label": "ccpp/etapa2-base/ensemble",
+      "title": "Modelos confirmados",
+      "rows": 18
+    },
+    {
+      "label": "ccpp/etapa2-base/rf",
+      "title": "Modelos confirmados",
+      "rows": 18
+    },
+    {
+      "label": "ccpp/etapa2-base/extra",
+      "title": "Modelos confirmados",
+      "rows": 20
+    },
+    {
+      "label": "ccpp/etapa2-base/knn",
+      "title": "Modelos confirmados",
+      "rows": 18
+    },
+    {
+      "label": "ccpp/etapa2-base/skmlp",
+      "title": "Modelos confirmados",
+      "rows": 20
+    },
+    {
+      "label": "ccpp/etapa2-base/tabm",
+      "title": "Modelos confirmados",
+      "rows": 18
+    },
+    {
+      "label": "ccpp/etapa2-base/hybrid",
+      "title": "Modelos confirmados",
+      "rows": 18
+    },
+    {
+      "label": "ccpp/etapa2-base/svm",
+      "title": "Modelos confirmados",
+      "rows": 18
+    },
+    {
+      "label": "ccpp/etapa2-base/moe",
+      "title": "Modelos confirmados",
+      "rows": 20
+    },
+    {
+      "label": "ccpp/etapa2-base/pgad",
+      "title": "Modelos confirmados",
+      "rows": 23
+    },
+    {
+      "label": "ccpp/etapa2-base/linear",
+      "title": "Modelos confirmados",
+      "rows": 20
+    },
+    {
+      "label": "ccpp/etapa2-refino/ensemble",
+      "title": "Modelos confirmados",
+      "rows": 10
+    },
+    {
+      "label": "ccpp/etapa2-refino/stack",
+      "title": "Modelos confirmados",
+      "rows": 10
+    },
+    {
+      "label": "ccpp/etapa2-refino/cat",
+      "title": "Modelos confirmados",
+      "rows": 10
+    },
+    {
+      "label": "ccpp/etapa2-refino/xgb",
+      "title": "Modelos confirmados",
+      "rows": 10
+    },
+    {
+      "label": "ccpp/etapa2-refino/lgbm",
+      "title": "Modelos confirmados",
+      "rows": 10
+    },
+    {
+      "label": "ccpp/etapa2-refino/pgad",
+      "title": "Modelos confirmados",
+      "rows": 13
+    },
+    {
+      "label": "ccpp/etapa2-refino/linear",
+      "title": "Modelos confirmados",
+      "rows": 12
+    },
+    {
+      "label": "ccpp/etapa3/exact-vacuum",
+      "title": "Modelos confirmados",
+      "rows": 12
+    },
+    {
+      "label": "ccpp/etapa3/blend",
+      "title": "Modelos confirmados",
+      "rows": 12
+    },
+    {
+      "label": "ccpp/etapa3/support-mix",
+      "title": "Modelos confirmados",
+      "rows": 12
+    },
+    {
+      "label": "ccpp/etapa3/regimes",
+      "title": "Modelos confirmados",
+      "rows": 12
+    },
+    {
+      "label": "ccpp/etapa3/ensemble",
+      "title": "Modelos confirmados",
+      "rows": 10
+    },
+    {
+      "label": "ccpp/etapa3/cat",
+      "title": "Modelos confirmados",
+      "rows": 10
+    },
+    {
+      "label": "ccpp/etapa3/xgb",
+      "title": "Modelos confirmados",
+      "rows": 10
+    },
+    {
+      "label": "ccpp/ccpp",
+      "title": "Comparação na partição Holdout 80/20",
+      "rows": 2
+    },
+    {
+      "label": "ccpp/legacy",
+      "title": "Legado nos folds atuais",
+      "rows": 6
+    },
+    {
+      "label": "ccpp/eda",
+      "title": "Divisão de desenvolvimento",
+      "rows": 10
+    }
+  ]
+}

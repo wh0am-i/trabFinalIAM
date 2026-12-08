@@ -1,0 +1,9 @@
+{
+  "path": "validation/etapa5a-consolidacao-smoke/bundles/ccpp/abf41cd1736489509f.pkl",
+  "parity": 1.1368683772161603e-13,
+  "original_class": "WeightedCommittee",
+  "bundle_class": "SharedPrediction",
+  "threshold": 0.5,
+  "source": "/media/ssd/trabFinalIAM/PGAD/runs/etapa4/ccpp/models/mix-05.pkl",
+  "finished": "2026-12-06T16:20:30.365190-03:00"
+}

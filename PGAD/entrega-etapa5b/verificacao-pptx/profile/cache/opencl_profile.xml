@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<profile>
+ <version>LibreOffice v1</version>
+ <device>
+  <type>opencl</type>
+  <name>NVIDIA GeForce RTX 2070 SUPER</name>
+  <driver>620.73.04</driver>
+  <time>16657</time>
+  <errors>false</errors>
+ </device>
+ <device>
+  <type>native</type>
+  <time>2611200</time>
+  <errors>false</errors>
+ </device>
+</profile>

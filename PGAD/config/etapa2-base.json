@@ -1,0 +1,41 @@
+{
+  "device": "cuda",
+  "vram_fraction": 0.60,
+  "batch": 256,
+  "loader_workers": 0,
+  "workers": 4,
+  "torch_threads": 1,
+  "epochs": 45,
+  "trees": 192,
+  "gen_epochs": 25,
+  "windows": [4, 8, 16, 30],
+  "ratios": [0, 0.1, 0.25, 0.5, 1.0],
+  "methods": ["local", "physics", "mixup", "noise", "smote", "copula", "local+physics", "diffusion"],
+  "models": ["linear", "knn", "rf", "skmlp", "svm", "extra", "cat", "lgbm", "xgb", "tabm", "hybrid", "moe", "ensemble", "stack", "pgad", "gru"],
+  "temporal_models": ["linear", "extra"],
+  "teachers": ["extra+lgbm", "extra+cat", "extra+cat+moe"],
+  "candidates": {
+    "linear": [{"view": "nonlinear", "scaler": "robust"}],
+    "knn": [{"view": "raw", "neighbors": 12}, {"view": "raw", "neighbors": 4, "ratio": 0.25, "method": "physics"}],
+    "rf": [{"view": "raw", "depth": 18, "leaf": 1}, {"view": "physical", "depth": 18, "leaf": 1, "ratio": 0.25, "method": "local"}],
+    "extra": [
+      {"view": "raw", "depth": 20, "leaf": 1},
+      {"view": "physical", "depth": 20, "leaf": 1},
+      {"view": "raw", "depth": 20, "leaf": 1, "ratio": 0.25, "method": "local+physics"},
+      {"view": "raw", "depth": 20, "leaf": 1, "ratio": 0.5, "method": "physics"}
+    ],
+    "extra-temporal": [{"view": "temporal", "window": 8, "depth": 5, "leaf": 8}],
+    "cat": [{"view": "raw", "depth": 8, "trees": 500}, {"view": "physical", "depth": 8, "trees": 500, "ratio": 0.25, "method": "physics"}],
+    "lgbm": [{"view": "raw", "depth": 10, "trees": 500, "boost_lr": 0.05}, {"view": "raw", "depth": 10, "trees": 500, "boost_lr": 0.05, "ratio": 0.25, "method": "physics"}],
+    "xgb": [{"view": "raw", "depth": 8, "trees": 500, "boost_lr": 0.06}, {"view": "physical", "depth": 8, "trees": 500, "boost_lr": 0.06, "ratio": 0.25, "method": "local"}],
+    "tabm": [{"view": "raw", "width": 64, "epochs": 70}, {"view": "physical", "width": 64, "epochs": 70, "ratio": 0.25, "method": "physics"}],
+    "ensemble": [{"view": "raw", "depth": 14, "leaf": 1, "trees": 320, "teachers": "extra+lgbm"}],
+    "stack": [{"view": "raw", "depth": 14, "leaf": 1, "trees": 320, "teachers": "extra+lgbm"}],
+    "pgad": [
+      {"view": "physical", "method": "physics", "ratio": 0.25, "teachers": "extra+cat+moe"},
+      {"view": "raw", "student": "mlp", "soft_weight": 0.25, "physics_weight": 0.05, "teachers": "extra+cat"},
+      {"view": "physical", "method": "local+physics", "ratio": 0.25, "soft_weight": 1.0, "physics_weight": 0.2},
+      {"view": "physical", "method": "diffusion", "ratio": 0.25, "student": "rbf"}
+    ]
+  }
+}

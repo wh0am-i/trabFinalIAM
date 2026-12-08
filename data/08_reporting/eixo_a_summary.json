@@ -1,0 +1,8 @@
+{
+  "best_model": "MLP",
+  "fe_ablation_cv_f1_base": 0.96845,
+  "fe_ablation_cv_f1_physical": 0.96879,
+  "optimal_threshold": 0.43,
+  "best_test_f1": 0.98571,
+  "best_test_roc_auc": 0.99932
+}

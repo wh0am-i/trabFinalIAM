@@ -1,0 +1,140 @@
+{
+  "task": "occupancy",
+  "config": {
+    "smoke": false,
+    "candidates": {},
+    "max_p95_ms": null,
+    "max_model_bytes": null,
+    "workers": 1,
+    "loader_workers": 0,
+    "torch_threads": 1,
+    "device": "cpu",
+    "vram_fraction": 0.62,
+    "batch": 256,
+    "source": "data/02_intermediate; Occupancy datatraining / CCPP first sheet",
+    "noise": 0.035,
+    "diffusion_steps": 24,
+    "gen_epochs": 30,
+    "stress_level": 0.1,
+    "seed": 42,
+    "seeds": [
+      42,
+      137,
+      913
+    ],
+    "folds": 5,
+    "epochs": 24,
+    "trees": 100,
+    "trials": 12,
+    "seconds": null,
+    "benchmark_reps": 150,
+    "fp_cost": 1,
+    "fn_cost": 3,
+    "windows": [
+      4,
+      8,
+      16,
+      30
+    ],
+    "views": [
+      "raw",
+      "physical",
+      "polynomial",
+      "nonlinear",
+      "temporal"
+    ],
+    "temporal_models": [
+      "linear",
+      "extra",
+      "residual"
+    ],
+    "methods": [
+      "local",
+      "mixup",
+      "noise",
+      "smote",
+      "hard",
+      "physics",
+      "copula",
+      "local+physics"
+    ],
+    "ratios": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      1,
+      2,
+      5,
+      10
+    ],
+    "teachers": [
+      "extra+lgbm",
+      "extra+cat+moe"
+    ],
+    "models": [
+      "linear",
+      "knn",
+      "rf",
+      "svm",
+      "skmlp",
+      "extra",
+      "lgbm",
+      "pgad",
+      "ensemble",
+      "stack"
+    ],
+    "gap": 30
+  },
+  "partition": "b4806abd06efae92f9bf1703eb76bde3134304da1a7affb0e07379ed0fe2cd95",
+  "environment": {
+    "code": "d4180e175477c1e248269cb32ce2bd632dfe2380cb8f61a1757b27ce37db5296",
+    "python": "3.12.16",
+    "versions": {
+      "torch": "2.5.1+cu124",
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "optuna": "5.1.0",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.17.1",
+      "catboost": "1.2.10",
+      "lightgbm": "4.7.0",
+      "ctgan": "0.13.0",
+      "tabm": "0.0.3",
+      "ncps": "1.0.1",
+      "xgboost-cpu": "3.4.1"
+    }
+  },
+  "folds": [
+    {
+      "train": "94ce13f447041cbca2370c6b183261e5aa10ced3db11dc8cb7143ca2de578ea1",
+      "validation": "0e85796998a6edd3873efa621e5d5c276513d8e523231742f2728efe5f70d50d",
+      "n_train": 923,
+      "n_validation": 952
+    },
+    {
+      "train": "5b426b5de77be38569b183adc57430412b388894fd11aaa9bdd4abbcdcaf4c24",
+      "validation": "75887527011b9adb2895736ba30508b20af828d2df266a668e963da7a78ad888",
+      "n_train": 1875,
+      "n_validation": 952
+    },
+    {
+      "train": "349e14198c635072d457f90161e9726ee72efe790ecfa0d31ecc127ab2d3c898",
+      "validation": "5d66d20f1671d52574995084aa9181ad70688d2ff0312809198967a6833cb806",
+      "n_train": 2827,
+      "n_validation": 952
+    },
+    {
+      "train": "6748a3d83fd817bc205b51d0d82dc350bf0cc664b806bac6b32afbdad43b4e3d",
+      "validation": "0a831ac334b102b8efd6405af5bb4b8454b7e82ce4012a3028295dd4e170e2aa",
+      "n_train": 3779,
+      "n_validation": 952
+    },
+    {
+      "train": "7f50a6b71ff38f26c0ce7cf17f9062eb63e9a72140d3c0035d157ac3686ee261",
+      "validation": "f4f5ec11952fc54bfbbf1e1d18045453aae5180a9611dd2ff0d9cdd3eb119766",
+      "n_train": 4731,
+      "n_validation": 952
+    }
+  ]
+}

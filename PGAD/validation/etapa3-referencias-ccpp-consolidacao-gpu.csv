@@ -1,0 +1,4 @@
+elapsed_s,device_mib,pipeline_mib,util_pct,temp_c
+0.05,367,0,1,49
+2.09,367,0,1,48
+4.22,470,0,1,51

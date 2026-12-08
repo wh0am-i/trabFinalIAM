@@ -1,0 +1,30 @@
+{
+  "sealed_at": "2026-12-06T16:20:40.416063-03:00",
+  "tasks": {
+    "occupancy": {
+      "run": "etapa5a",
+      "frozen": {
+        "family": "stack-16e9a19",
+        "threshold": 0.11968351890339632,
+        "rule": "F1 temporal e RMSE em valida\u00e7\u00e3o interna",
+        "manifest": "a5180fc05d2eb1505b6eaad3f4c773bea7b5d2a6b802d4fc7f773c2ccee1785a",
+        "model_sha256": "028eb98edc981cdeb9b41150c6ee8cf253b36e5c8832936379144c0570896a33"
+      },
+      "recipe_sha256": "be4dbd6357cb52a94dead8bde4c86a20e639bb9d9b8784327a45df2fc18b4028",
+      "baseline": "MLP"
+    },
+    "ccpp": {
+      "run": "etapa5a",
+      "frozen": {
+        "family": "mix-abf41cd",
+        "threshold": 0.5,
+        "rule": "F1 temporal e RMSE em valida\u00e7\u00e3o interna",
+        "manifest": "e97b467843f0a2ece077641fee20282d411c39c532c228be4be6b48c5b510fdc",
+        "model_sha256": "5aa734a38203828507d6a3452dbc9b509eec1c44a92cc715775d27faeb2752a8"
+      },
+      "recipe_sha256": "ff20c79c02c0aa4b71cfdc96ee074411688a289157a45b0d322338c8e65f4c9c",
+      "baseline": "RandomForest"
+    }
+  },
+  "rationale": "Escolha exclusivamente por F1 dos folds cronol\u00f3gicos e RMSE no desenvolvimento."
+}

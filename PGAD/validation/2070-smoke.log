@@ -1,0 +1,38 @@
+[I 2026-12-02 19:31:59,139] A new study created in RDB with name: pgad
+occupancy pgad trial 0: 0.481203 (1.6s fit)
+occupancy pgad trial 1: 0.903226 (0.1s fit)
+occupancy pgad trial 2: 0.933333 (13.3s fit)
+[I 2026-12-02 19:32:15,195] A new study created in RDB with name: lnn
+occupancy lnn trial 0: 0.929889 (0.1s fit)
+occupancy lnn trial 1: 0.929889 (0.3s fit)
+occupancy lnn trial 2: 0.929889 (0.1s fit)
+[I 2026-12-02 19:32:16,448] A new study created in RDB with name: tabm
+occupancy tabm trial 0: 0.385787 (0.1s fit)
+occupancy tabm trial 1: 0.000000 (0.1s fit)
+occupancy tabm trial 2: 0.618557 (0.2s fit)
+[I 2026-12-02 19:32:17,315] Using an existing study with `study_name='pgad'` instead of creating a new one.
+occupancy pgad confirmation: 0.933333 (search_winner)
+[I 2026-12-02 19:32:41,406] Using an existing study with `study_name='lnn'` instead of creating a new one.
+occupancy lnn confirmation: 0.929889 (search_winner)
+[I 2026-12-02 19:32:44,852] Using an existing study with `study_name='tabm'` instead of creating a new one.
+occupancy tabm confirmation: 0.618557 (search_winner)
+occupancy develop: runs/smoke-2070-etapa2/occupancy
+[I 2026-12-02 19:32:51,941] A new study created in RDB with name: pgad
+ccpp pgad trial 0: -16.836659 (0.1s fit)
+ccpp pgad trial 1: -14.747786 (0.1s fit)
+ccpp pgad trial 2: -14.150039 (9.1s fit)
+[I 2026-12-02 19:33:01,512] A new study created in RDB with name: lnn
+ccpp lnn trial 0: -11.852589 (0.0s fit)
+ccpp lnn trial 1: -8.269157 (0.0s fit)
+ccpp lnn trial 2: -6.874874 (0.1s fit)
+[I 2026-12-02 19:33:02,261] A new study created in RDB with name: tabm
+ccpp tabm trial 0: -16.372471 (0.0s fit)
+ccpp tabm trial 1: -15.638654 (0.0s fit)
+ccpp tabm trial 2: -7.096729 (0.1s fit)
+[I 2026-12-02 19:33:02,894] Using an existing study with `study_name='pgad'` instead of creating a new one.
+ccpp pgad confirmation: -14.150039 (search_winner)
+[I 2026-12-02 19:33:16,698] Using an existing study with `study_name='lnn'` instead of creating a new one.
+ccpp lnn confirmation: -6.874874 (search_winner)
+[I 2026-12-02 19:33:20,108] Using an existing study with `study_name='tabm'` instead of creating a new one.
+ccpp tabm confirmation: -7.096729 (search_winner)
+ccpp develop: runs/smoke-2070-etapa2/ccpp

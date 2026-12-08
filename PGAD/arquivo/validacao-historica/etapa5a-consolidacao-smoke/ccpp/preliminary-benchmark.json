@@ -1,0 +1,17 @@
+{
+  "latency_p50_ms": 1.0580095,
+  "latency_p95_ms": 1.2871266,
+  "latency_p99_ms": 1.5138106899999997,
+  "throughput_rows_s": 16890.49230013891,
+  "batch_rows": 256,
+  "repetitions": 512,
+  "rss_peak_bytes": 525176832,
+  "rss_delta_bytes": 188416,
+  "device": "cpu",
+  "machine": "x86_64",
+  "cpu": "Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz",
+  "platform": "Linux-6.18.66-1-lts-x86_64-with-glibc2.44",
+  "model_bytes": 1701920,
+  "rss_before_load_bytes": 505245696,
+  "rss_load_and_inference_delta_bytes": 19931136
+}

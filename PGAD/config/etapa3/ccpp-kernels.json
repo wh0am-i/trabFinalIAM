@@ -1,0 +1,458 @@
+[
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      2.0,
+      0.6,
+      0.6
+    ],
+    "length": 0.28,
+    "nugget": 0.1,
+    "kernel": "matern32",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      2.0,
+      0.6,
+      0.6
+    ],
+    "length": 0.28,
+    "nugget": 0.1,
+    "kernel": "rbf",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      2.0,
+      0.6,
+      0.6
+    ],
+    "length": 0.28,
+    "nugget": 0.5,
+    "kernel": "matern32",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      2.0,
+      0.6,
+      0.6
+    ],
+    "length": 0.28,
+    "nugget": 0.5,
+    "kernel": "rbf",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      2.0,
+      0.6,
+      0.6
+    ],
+    "length": 0.62,
+    "nugget": 0.1,
+    "kernel": "matern32",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      2.0,
+      0.6,
+      0.6
+    ],
+    "length": 0.62,
+    "nugget": 0.1,
+    "kernel": "rbf",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      2.0,
+      0.6,
+      0.6
+    ],
+    "length": 0.62,
+    "nugget": 0.5,
+    "kernel": "matern32",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      2.0,
+      0.6,
+      0.6
+    ],
+    "length": 0.62,
+    "nugget": 0.5,
+    "kernel": "rbf",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      2.0,
+      0.6,
+      0.6
+    ],
+    "length": 1.25,
+    "nugget": 0.1,
+    "kernel": "matern32",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      2.0,
+      0.6,
+      0.6
+    ],
+    "length": 1.25,
+    "nugget": 0.1,
+    "kernel": "rbf",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      2.0,
+      0.6,
+      0.6
+    ],
+    "length": 1.25,
+    "nugget": 0.5,
+    "kernel": "matern32",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      2.0,
+      0.6,
+      0.6
+    ],
+    "length": 1.25,
+    "nugget": 0.5,
+    "kernel": "rbf",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      3.5,
+      1.0,
+      0.45
+    ],
+    "length": 0.28,
+    "nugget": 0.1,
+    "kernel": "matern32",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      3.5,
+      1.0,
+      0.45
+    ],
+    "length": 0.28,
+    "nugget": 0.1,
+    "kernel": "rbf",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      3.5,
+      1.0,
+      0.45
+    ],
+    "length": 0.28,
+    "nugget": 0.5,
+    "kernel": "matern32",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      3.5,
+      1.0,
+      0.45
+    ],
+    "length": 0.28,
+    "nugget": 0.5,
+    "kernel": "rbf",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      3.5,
+      1.0,
+      0.45
+    ],
+    "length": 0.62,
+    "nugget": 0.1,
+    "kernel": "matern32",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      3.5,
+      1.0,
+      0.45
+    ],
+    "length": 0.62,
+    "nugget": 0.1,
+    "kernel": "rbf",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      3.5,
+      1.0,
+      0.45
+    ],
+    "length": 0.62,
+    "nugget": 0.5,
+    "kernel": "matern32",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      3.5,
+      1.0,
+      0.45
+    ],
+    "length": 0.62,
+    "nugget": 0.5,
+    "kernel": "rbf",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      3.5,
+      1.0,
+      0.45
+    ],
+    "length": 1.25,
+    "nugget": 0.1,
+    "kernel": "matern32",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      3.5,
+      1.0,
+      0.45
+    ],
+    "length": 1.25,
+    "nugget": 0.1,
+    "kernel": "rbf",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      3.5,
+      1.0,
+      0.45
+    ],
+    "length": 1.25,
+    "nugget": 0.5,
+    "kernel": "matern32",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  },
+  {
+    "model": "kernel-ridge",
+    "view": "raw",
+    "window": 4,
+    "ratio": 0,
+    "metric": [
+      1,
+      3.5,
+      1.0,
+      0.45
+    ],
+    "length": 1.25,
+    "nugget": 0.5,
+    "kernel": "rbf",
+    "broad_length": 2.0,
+    "broad_weight": 1.0,
+    "trend": 0.1,
+    "residual_weight": 1
+  }
+]

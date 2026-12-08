@@ -1,0 +1,65 @@
+{
+  "parent_sha256": "6935327f62b5c5d220910edf71e1755ae1dae83eb4e17c79ca745aa37bd0a8f6",
+  "export_sha256": "577075b87075fac5e593e716b07f9828e4d71cd8b3f5c2e1b9204a7c50706520",
+  "max_error": {
+    "development": 3.3306690738754696e-16,
+    "single_reading_development": 2.220446049250313e-16,
+    "academic_blocks": 2.220446049250313e-16,
+    "official_earlier": 3.3306690738754696e-16,
+    "official_later": 2.220446049250313e-16
+  },
+  "class_changes": 0,
+  "benchmark_runs": [
+    {
+      "latency_p50_ms": 0.6058250000000001,
+      "latency_p95_ms": 0.76999685,
+      "latency_p99_ms": 0.7947272699999999,
+      "throughput_rows_s": 220216.75875093113,
+      "batch_rows": 256,
+      "repetitions": 512,
+      "rss_peak_bytes": 525991936,
+      "rss_delta_bytes": 192512,
+      "device": "cpu",
+      "machine": "x86_64",
+      "cpu": "Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz",
+      "platform": "Linux-6.18.66-1-lts-x86_64-with-glibc2.44",
+      "model_bytes": 10209,
+      "rss_before_load_bytes": 505434112,
+      "rss_load_and_inference_delta_bytes": 20557824
+    },
+    {
+      "latency_p50_ms": 0.6103115,
+      "latency_p95_ms": 0.7172065000000001,
+      "latency_p99_ms": 0.76693353,
+      "throughput_rows_s": 221627.4835836173,
+      "batch_rows": 256,
+      "repetitions": 512,
+      "rss_peak_bytes": 525869056,
+      "rss_delta_bytes": 188416,
+      "device": "cpu",
+      "machine": "x86_64",
+      "cpu": "Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz",
+      "platform": "Linux-6.18.66-1-lts-x86_64-with-glibc2.44",
+      "model_bytes": 10209,
+      "rss_before_load_bytes": 505176064,
+      "rss_load_and_inference_delta_bytes": 20692992
+    },
+    {
+      "latency_p50_ms": 0.6336195,
+      "latency_p95_ms": 0.7262449,
+      "latency_p99_ms": 0.78704548,
+      "throughput_rows_s": 218293.65656765958,
+      "batch_rows": 256,
+      "repetitions": 512,
+      "rss_peak_bytes": 525590528,
+      "rss_delta_bytes": 200704,
+      "device": "cpu",
+      "machine": "x86_64",
+      "cpu": "Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz",
+      "platform": "Linux-6.18.66-1-lts-x86_64-with-glibc2.44",
+      "model_bytes": 10209,
+      "rss_before_load_bytes": 505012224,
+      "rss_load_and_inference_delta_bytes": 20578304
+    }
+  ]
+}

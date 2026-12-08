@@ -1,0 +1,83 @@
+{
+  "LogisticRegression": {
+    "best_cv_f1": 0.97429,
+    "n_trials": 40,
+    "n_pruned": 11,
+    "params": {
+      "scaler": "robust",
+      "C": 2.722550080411347,
+      "class_weight": "balanced"
+    }
+  },
+  "KNN": {
+    "best_cv_f1": 0.98496,
+    "n_trials": 40,
+    "n_pruned": 23,
+    "params": {
+      "scaler": "robust",
+      "metric": "minkowski",
+      "p": 1,
+      "n_neighbors": 23,
+      "weights": "distance"
+    }
+  },
+  "RandomForest": {
+    "best_cv_f1": 0.98562,
+    "n_trials": 25,
+    "n_pruned": 8,
+    "params": {
+      "scaler": "standard",
+      "n_estimators": 400,
+      "max_depth": 10,
+      "min_samples_split": 11,
+      "min_samples_leaf": 5,
+      "max_features": 0.6,
+      "class_weight": null
+    }
+  },
+  "SVM_RBF": {
+    "best_cv_f1": 0.98384,
+    "n_trials": 25,
+    "n_pruned": 11,
+    "params": {
+      "scaler": "standard",
+      "C": 7.559255470350201,
+      "class_weight": null,
+      "gamma": 0.7678760976657121
+    }
+  },
+  "MLP": {
+    "best_cv_f1": 0.98383,
+    "n_trials": 20,
+    "n_pruned": 6,
+    "params": {
+      "scaler": "standard",
+      "n_layers": 2,
+      "activation": "relu",
+      "dropout": 0.1014130085198188,
+      "use_batchnorm": false,
+      "lr": 0.007810193492263243,
+      "weight_decay": 0.000341676434183297,
+      "batch_size": 128,
+      "use_pos_weight": false,
+      "hidden_1": 64,
+      "hidden_2": 256
+    }
+  },
+  "LNN": {
+    "best_cv_f1": 0.98316,
+    "n_trials": 20,
+    "n_pruned": 6,
+    "params": {
+      "scaler": "standard",
+      "wiring_type": "fully_connected",
+      "units": 64,
+      "backbone_layers": 2,
+      "backbone_dropout": 0.0017380326327976758,
+      "lr": 0.0039873599110055325,
+      "weight_decay": 4.6735189995627506e-05,
+      "batch_size": 512,
+      "use_pos_weight": false
+    }
+  }
+}

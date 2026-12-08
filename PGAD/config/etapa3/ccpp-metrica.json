@@ -1,0 +1,3384 @@
+[
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.1,
+      0.12
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.1,
+      0.12
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.1,
+      0.28
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.1,
+      0.28
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.32,
+      0.12
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.32,
+      0.12
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.32,
+      0.28
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.32,
+      0.28
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.1,
+      0.12
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.1,
+      0.12
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.1,
+      0.28
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.1,
+      0.28
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.32,
+      0.12
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.32,
+      0.12
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.32,
+      0.28
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.32,
+      0.28
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.1,
+      0.12
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.1,
+      0.12
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.1,
+      0.28
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.1,
+      0.28
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.32,
+      0.12
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.32,
+      0.12
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.32,
+      0.28
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.32,
+      0.28
+    ],
+    "neighbors": 5,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.1,
+      0.12
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.1,
+      0.12
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.1,
+      0.28
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.1,
+      0.28
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.32,
+      0.12
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.32,
+      0.12
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.32,
+      0.28
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.5,
+      0.32,
+      0.28
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.1,
+      0.12
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.1,
+      0.12
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.1,
+      0.28
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.1,
+      0.28
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.32,
+      0.12
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.32,
+      0.12
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.32,
+      0.28
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7,
+      0.32,
+      0.28
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.1,
+      0.12
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.1,
+      0.12
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.1,
+      0.28
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.1,
+      0.28
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.32,
+      0.12
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.32,
+      0.12
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.32,
+      0.28
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.25,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12,
+      0.32,
+      0.28
+    ],
+    "neighbors": 11,
+    "order": 1,
+    "bandwidth": 0.6,
+    "power": 2.0,
+    "ridge": 0.1,
+    "trend": null,
+    "residual_weight": 1
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      17.47006,
+      0.43721,
+      0.59714
+    ],
+    "neighbors": 17,
+    "order": 1,
+    "bandwidth": 0.42,
+    "power": 1.0,
+    "ridge": 0.12,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.97031,
+      0.09381,
+      0.51959
+    ],
+    "neighbors": 17,
+    "order": 1,
+    "bandwidth": 0.42,
+    "power": 1.0,
+    "ridge": null,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.71357,
+      0.42911,
+      0.1044
+    ],
+    "neighbors": 4,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 2.0,
+    "ridge": 0.008,
+    "trend": null,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12.76286,
+      0.58138,
+      0.11036
+    ],
+    "neighbors": 8,
+    "order": 2,
+    "bandwidth": 0.42,
+    "power": 1.5,
+    "ridge": null,
+    "trend": 0.025,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.85116,
+      0.11797,
+      0.075
+    ],
+    "neighbors": 12,
+    "order": 2,
+    "bandwidth": 0.65,
+    "power": 3.0,
+    "ridge": 0.008,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.19917,
+      0.68846,
+      0.39899
+    ],
+    "neighbors": 48,
+    "order": 1,
+    "bandwidth": 0.65,
+    "power": 1.0,
+    "ridge": 0.04,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      10.82708,
+      0.80641,
+      0.09446
+    ],
+    "neighbors": 12,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 2.0,
+    "ridge": 0.35,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      14.77138,
+      0.21755,
+      0.24383
+    ],
+    "neighbors": 24,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 2.0,
+    "ridge": null,
+    "trend": null,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.36541,
+      0.27296,
+      0.45132
+    ],
+    "neighbors": 48,
+    "order": 1,
+    "bandwidth": 0.65,
+    "power": 3.0,
+    "ridge": 0.008,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.88584,
+      0.06965,
+      0.37241
+    ],
+    "neighbors": 4,
+    "order": 2,
+    "bandwidth": 1.0,
+    "power": 2.0,
+    "ridge": 0.35,
+    "trend": null,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      21.61561,
+      0.30377,
+      0.70332
+    ],
+    "neighbors": 8,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 1.5,
+    "ridge": 0.008,
+    "trend": 0.025,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.96833,
+      0.05854,
+      0.07417
+    ],
+    "neighbors": 6,
+    "order": 1,
+    "bandwidth": 0.42,
+    "power": 2.0,
+    "ridge": null,
+    "trend": 0.025,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      13.84566,
+      0.35361,
+      0.50636
+    ],
+    "neighbors": 48,
+    "order": 2,
+    "bandwidth": 1.0,
+    "power": 1.0,
+    "ridge": 0.35,
+    "trend": null,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.68133,
+      0.5011,
+      0.33741
+    ],
+    "neighbors": 8,
+    "order": 1,
+    "bandwidth": 0.65,
+    "power": 2.0,
+    "ridge": 0.04,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      19.79137,
+      0.17124,
+      0.36758
+    ],
+    "neighbors": 17,
+    "order": 2,
+    "bandwidth": 1.4,
+    "power": 1.5,
+    "ridge": 0.35,
+    "trend": 2.0,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.87612,
+      0.43822,
+      0.04123
+    ],
+    "neighbors": 17,
+    "order": 2,
+    "bandwidth": 1.0,
+    "power": 1.5,
+    "ridge": 0.12,
+    "trend": 0.025,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.33989,
+      0.11642,
+      0.07774
+    ],
+    "neighbors": 48,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 3.0,
+    "ridge": null,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      20.21915,
+      0.44618,
+      0.199
+    ],
+    "neighbors": 8,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 2.0,
+    "ridge": 0.04,
+    "trend": null,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.78725,
+      0.59145,
+      0.04326
+    ],
+    "neighbors": 8,
+    "order": 1,
+    "bandwidth": 0.42,
+    "power": 3.0,
+    "ridge": null,
+    "trend": 2.0,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.28906,
+      0.1055,
+      0.10462
+    ],
+    "neighbors": 8,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 3.0,
+    "ridge": 0.008,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.23425,
+      0.47041,
+      0.10312
+    ],
+    "neighbors": 6,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 2.0,
+    "ridge": 0.04,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      17.99754,
+      0.41398,
+      0.65969
+    ],
+    "neighbors": 24,
+    "order": 2,
+    "bandwidth": 0.42,
+    "power": 1.5,
+    "ridge": 0.35,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      8.52405,
+      0.5706,
+      0.03824
+    ],
+    "neighbors": 4,
+    "order": 1,
+    "bandwidth": 1.0,
+    "power": 1.5,
+    "ridge": 0.04,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7.1076,
+      0.10805,
+      0.09318
+    ],
+    "neighbors": 8,
+    "order": 1,
+    "bandwidth": 1.0,
+    "power": 3.0,
+    "ridge": 0.04,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.19867,
+      0.38625,
+      0.79399
+    ],
+    "neighbors": 8,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 3.0,
+    "ridge": 0.04,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      8.07866,
+      0.32246,
+      0.58141
+    ],
+    "neighbors": 17,
+    "order": 2,
+    "bandwidth": 1.0,
+    "power": 3.0,
+    "ridge": 0.008,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.20933,
+      0.06322,
+      0.38649
+    ],
+    "neighbors": 12,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 3.0,
+    "ridge": 0.35,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.33032,
+      0.86973,
+      0.19729
+    ],
+    "neighbors": 48,
+    "order": 2,
+    "bandwidth": 0.65,
+    "power": 3.0,
+    "ridge": 0.12,
+    "trend": 0.025,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.34378,
+      0.29558,
+      0.21962
+    ],
+    "neighbors": 48,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 1.5,
+    "ridge": 0.35,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.64262,
+      0.03924,
+      0.36938
+    ],
+    "neighbors": 24,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 3.0,
+    "ridge": null,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      10.61903,
+      0.04195,
+      0.24417
+    ],
+    "neighbors": 48,
+    "order": 2,
+    "bandwidth": 0.65,
+    "power": 3.0,
+    "ridge": null,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      13.2227,
+      0.42684,
+      0.61973
+    ],
+    "neighbors": 6,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 2.0,
+    "ridge": 0.35,
+    "trend": null,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      19.77167,
+      0.3964,
+      0.03744
+    ],
+    "neighbors": 6,
+    "order": 1,
+    "bandwidth": 1.0,
+    "power": 1.5,
+    "ridge": 0.04,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.36195,
+      0.18687,
+      0.14133
+    ],
+    "neighbors": 48,
+    "order": 2,
+    "bandwidth": 0.65,
+    "power": 2.0,
+    "ridge": 0.35,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.1431,
+      0.9045,
+      0.08872
+    ],
+    "neighbors": 8,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 2.0,
+    "ridge": 0.008,
+    "trend": null,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.65909,
+      0.05108,
+      0.17882
+    ],
+    "neighbors": 17,
+    "order": 2,
+    "bandwidth": 1.0,
+    "power": 3.0,
+    "ridge": null,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.89607,
+      0.19168,
+      0.05131
+    ],
+    "neighbors": 4,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 1.5,
+    "ridge": 0.12,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      6.74704,
+      0.16212,
+      0.26364
+    ],
+    "neighbors": 6,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 2.0,
+    "ridge": 0.12,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      14.11462,
+      0.80993,
+      0.12711
+    ],
+    "neighbors": 17,
+    "order": 1,
+    "bandwidth": 0.65,
+    "power": 1.0,
+    "ridge": 0.008,
+    "trend": 2.0,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.8501,
+      0.05274,
+      0.8522
+    ],
+    "neighbors": 6,
+    "order": 2,
+    "bandwidth": 1.0,
+    "power": 1.5,
+    "ridge": 0.35,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.15456,
+      0.25434,
+      0.1814
+    ],
+    "neighbors": 12,
+    "order": 1,
+    "bandwidth": 0.65,
+    "power": 1.0,
+    "ridge": 0.008,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      6.24995,
+      0.37407,
+      0.51532
+    ],
+    "neighbors": 8,
+    "order": 2,
+    "bandwidth": 1.0,
+    "power": 3.0,
+    "ridge": 0.008,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12.95302,
+      0.03857,
+      0.3226
+    ],
+    "neighbors": 17,
+    "order": 2,
+    "bandwidth": 1.0,
+    "power": 1.5,
+    "ridge": 0.008,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      10.29872,
+      0.13183,
+      0.0675
+    ],
+    "neighbors": 17,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 1.0,
+    "ridge": 0.12,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      6.98465,
+      0.06089,
+      0.14576
+    ],
+    "neighbors": 6,
+    "order": 2,
+    "bandwidth": 0.42,
+    "power": 1.0,
+    "ridge": null,
+    "trend": null,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      11.77302,
+      0.06267,
+      0.08626
+    ],
+    "neighbors": 8,
+    "order": 1,
+    "bandwidth": 0.65,
+    "power": 1.5,
+    "ridge": 0.12,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      8.69066,
+      0.66985,
+      0.04992
+    ],
+    "neighbors": 4,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 2.0,
+    "ridge": 0.12,
+    "trend": 2.0,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      20.97835,
+      0.56893,
+      0.06243
+    ],
+    "neighbors": 48,
+    "order": 2,
+    "bandwidth": 0.42,
+    "power": 2.0,
+    "ridge": 0.04,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.78021,
+      0.09511,
+      0.13094
+    ],
+    "neighbors": 4,
+    "order": 2,
+    "bandwidth": 0.42,
+    "power": 1.0,
+    "ridge": 0.12,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.06339,
+      0.03955,
+      0.54977
+    ],
+    "neighbors": 17,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 1.5,
+    "ridge": null,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      9.93186,
+      0.0848,
+      0.18697
+    ],
+    "neighbors": 24,
+    "order": 2,
+    "bandwidth": 0.65,
+    "power": 1.5,
+    "ridge": 0.04,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.81135,
+      0.13006,
+      0.37269
+    ],
+    "neighbors": 4,
+    "order": 1,
+    "bandwidth": 1.0,
+    "power": 1.5,
+    "ridge": 0.35,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      14.78995,
+      0.20838,
+      0.40886
+    ],
+    "neighbors": 24,
+    "order": 2,
+    "bandwidth": 1.4,
+    "power": 1.0,
+    "ridge": 0.04,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      18.71687,
+      0.13691,
+      0.15886
+    ],
+    "neighbors": 24,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 2.0,
+    "ridge": null,
+    "trend": 2.0,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      10.88225,
+      0.22809,
+      0.27283
+    ],
+    "neighbors": 24,
+    "order": 1,
+    "bandwidth": 1.0,
+    "power": 3.0,
+    "ridge": 0.04,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.64924,
+      0.85447,
+      0.04569
+    ],
+    "neighbors": 6,
+    "order": 2,
+    "bandwidth": 0.65,
+    "power": 3.0,
+    "ridge": 0.04,
+    "trend": 0.025,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.02606,
+      0.10196,
+      0.08718
+    ],
+    "neighbors": 4,
+    "order": 1,
+    "bandwidth": 0.65,
+    "power": 2.0,
+    "ridge": null,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.6372,
+      0.07421,
+      0.03815
+    ],
+    "neighbors": 24,
+    "order": 2,
+    "bandwidth": 1.4,
+    "power": 2.0,
+    "ridge": 0.04,
+    "trend": 2.0,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.56327,
+      0.53101,
+      0.28469
+    ],
+    "neighbors": 8,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 3.0,
+    "ridge": 0.35,
+    "trend": 2.0,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.62092,
+      0.28438,
+      0.3924
+    ],
+    "neighbors": 8,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 3.0,
+    "ridge": 0.008,
+    "trend": null,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.2832,
+      0.69468,
+      0.03799
+    ],
+    "neighbors": 8,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 1.5,
+    "ridge": 0.35,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.33194,
+      0.11196,
+      0.60438
+    ],
+    "neighbors": 24,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 3.0,
+    "ridge": null,
+    "trend": 0.025,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      8.69175,
+      0.15552,
+      0.44624
+    ],
+    "neighbors": 24,
+    "order": 1,
+    "bandwidth": 1.0,
+    "power": 3.0,
+    "ridge": null,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.0216,
+      0.24169,
+      0.05491
+    ],
+    "neighbors": 24,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 3.0,
+    "ridge": 0.04,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.36147,
+      0.43718,
+      0.2858
+    ],
+    "neighbors": 8,
+    "order": 2,
+    "bandwidth": 0.65,
+    "power": 1.0,
+    "ridge": 0.04,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.66978,
+      0.07016,
+      0.07811
+    ],
+    "neighbors": 4,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 1.5,
+    "ridge": 0.12,
+    "trend": null,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      22.17308,
+      0.54141,
+      0.16193
+    ],
+    "neighbors": 24,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 1.0,
+    "ridge": 0.12,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      6.8984,
+      0.14579,
+      0.41003
+    ],
+    "neighbors": 6,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 1.0,
+    "ridge": 0.008,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      19.61155,
+      0.60429,
+      0.53858
+    ],
+    "neighbors": 6,
+    "order": 1,
+    "bandwidth": 0.65,
+    "power": 1.5,
+    "ridge": 0.04,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      16.03179,
+      0.06659,
+      0.47866
+    ],
+    "neighbors": 24,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 2.0,
+    "ridge": 0.35,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.3547,
+      0.06354,
+      0.18593
+    ],
+    "neighbors": 4,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 1.0,
+    "ridge": 0.12,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7.15076,
+      0.13865,
+      0.22153
+    ],
+    "neighbors": 6,
+    "order": 2,
+    "bandwidth": 0.65,
+    "power": 1.5,
+    "ridge": null,
+    "trend": 2.0,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12.11706,
+      0.13125,
+      0.07126
+    ],
+    "neighbors": 4,
+    "order": 2,
+    "bandwidth": 1.0,
+    "power": 2.0,
+    "ridge": null,
+    "trend": null,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      8.61792,
+      0.04831,
+      0.06204
+    ],
+    "neighbors": 12,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 2.0,
+    "ridge": 0.04,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      10.53833,
+      0.04755,
+      0.55077
+    ],
+    "neighbors": 4,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 2.0,
+    "ridge": 0.12,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.32757,
+      0.109,
+      0.14918
+    ],
+    "neighbors": 8,
+    "order": 1,
+    "bandwidth": 0.42,
+    "power": 1.5,
+    "ridge": null,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.93568,
+      0.42336,
+      0.55502
+    ],
+    "neighbors": 48,
+    "order": 2,
+    "bandwidth": 1.0,
+    "power": 1.0,
+    "ridge": 0.04,
+    "trend": null,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      17.69908,
+      0.34868,
+      0.18645
+    ],
+    "neighbors": 24,
+    "order": 2,
+    "bandwidth": 0.42,
+    "power": 3.0,
+    "ridge": 0.04,
+    "trend": null,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      11.67684,
+      0.16135,
+      0.17381
+    ],
+    "neighbors": 4,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 3.0,
+    "ridge": null,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.68273,
+      0.35083,
+      0.08648
+    ],
+    "neighbors": 4,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 1.5,
+    "ridge": 0.12,
+    "trend": null,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12.39192,
+      0.19045,
+      0.1569
+    ],
+    "neighbors": 24,
+    "order": 1,
+    "bandwidth": 0.42,
+    "power": 1.5,
+    "ridge": 0.35,
+    "trend": null,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.48373,
+      0.15879,
+      0.44402
+    ],
+    "neighbors": 6,
+    "order": 2,
+    "bandwidth": 1.0,
+    "power": 2.0,
+    "ridge": 0.04,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      21.22433,
+      0.93533,
+      0.75183
+    ],
+    "neighbors": 12,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 2.0,
+    "ridge": 0.12,
+    "trend": null,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.37332,
+      0.09749,
+      0.80592
+    ],
+    "neighbors": 17,
+    "order": 2,
+    "bandwidth": 1.4,
+    "power": 3.0,
+    "ridge": 0.008,
+    "trend": 2.0,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.36067,
+      0.99281,
+      0.63828
+    ],
+    "neighbors": 17,
+    "order": 1,
+    "bandwidth": 0.42,
+    "power": 2.0,
+    "ridge": 0.008,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.47525,
+      0.17234,
+      0.03918
+    ],
+    "neighbors": 48,
+    "order": 1,
+    "bandwidth": 0.42,
+    "power": 2.0,
+    "ridge": 0.008,
+    "trend": 2.0,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      8.3708,
+      0.15234,
+      0.06094
+    ],
+    "neighbors": 17,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 3.0,
+    "ridge": 0.35,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.49889,
+      0.31502,
+      0.31248
+    ],
+    "neighbors": 12,
+    "order": 2,
+    "bandwidth": 0.65,
+    "power": 1.5,
+    "ridge": 0.04,
+    "trend": null,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      8.34708,
+      0.05188,
+      0.4912
+    ],
+    "neighbors": 48,
+    "order": 1,
+    "bandwidth": 0.65,
+    "power": 1.5,
+    "ridge": 0.35,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.42546,
+      0.38013,
+      0.14264
+    ],
+    "neighbors": 24,
+    "order": 1,
+    "bandwidth": 0.42,
+    "power": 2.0,
+    "ridge": 0.008,
+    "trend": null,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      11.6236,
+      0.90906,
+      0.53214
+    ],
+    "neighbors": 12,
+    "order": 1,
+    "bandwidth": 0.65,
+    "power": 1.0,
+    "ridge": 0.008,
+    "trend": 0.025,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      17.21141,
+      0.35159,
+      0.13307
+    ],
+    "neighbors": 48,
+    "order": 1,
+    "bandwidth": 1.0,
+    "power": 2.0,
+    "ridge": 0.12,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.3048,
+      0.13731,
+      0.08864
+    ],
+    "neighbors": 48,
+    "order": 2,
+    "bandwidth": 1.4,
+    "power": 3.0,
+    "ridge": 0.35,
+    "trend": null,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.28233,
+      0.04049,
+      0.7927
+    ],
+    "neighbors": 8,
+    "order": 1,
+    "bandwidth": 0.42,
+    "power": 2.0,
+    "ridge": 0.04,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      15.93698,
+      0.95737,
+      0.0404
+    ],
+    "neighbors": 12,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 2.0,
+    "ridge": 0.008,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.7323,
+      0.99106,
+      0.2156
+    ],
+    "neighbors": 48,
+    "order": 2,
+    "bandwidth": 1.4,
+    "power": 1.0,
+    "ridge": 0.12,
+    "trend": null,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      19.67959,
+      0.10735,
+      0.04892
+    ],
+    "neighbors": 17,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 1.0,
+    "ridge": 0.35,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      7.25994,
+      0.52165,
+      0.26008
+    ],
+    "neighbors": 24,
+    "order": 1,
+    "bandwidth": 0.42,
+    "power": 1.5,
+    "ridge": 0.12,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.91338,
+      0.07799,
+      0.21992
+    ],
+    "neighbors": 48,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 2.0,
+    "ridge": 0.008,
+    "trend": null,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.16227,
+      0.0429,
+      0.42037
+    ],
+    "neighbors": 24,
+    "order": 2,
+    "bandwidth": 1.0,
+    "power": 3.0,
+    "ridge": 0.12,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      9.87979,
+      0.13534,
+      0.7375
+    ],
+    "neighbors": 17,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 1.5,
+    "ridge": 0.04,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      17.23498,
+      0.49784,
+      0.31133
+    ],
+    "neighbors": 24,
+    "order": 2,
+    "bandwidth": 0.65,
+    "power": 1.5,
+    "ridge": 0.35,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.35969,
+      0.6482,
+      0.27171
+    ],
+    "neighbors": 48,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 3.0,
+    "ridge": 0.04,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.31759,
+      0.06571,
+      0.69766
+    ],
+    "neighbors": 24,
+    "order": 2,
+    "bandwidth": 0.65,
+    "power": 2.0,
+    "ridge": 0.04,
+    "trend": null,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      6.29473,
+      0.21498,
+      0.4722
+    ],
+    "neighbors": 17,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 2.0,
+    "ridge": 0.12,
+    "trend": null,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.59919,
+      0.79051,
+      0.60709
+    ],
+    "neighbors": 12,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 1.5,
+    "ridge": null,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      11.36004,
+      0.87458,
+      0.22346
+    ],
+    "neighbors": 6,
+    "order": 1,
+    "bandwidth": 0.65,
+    "power": 2.0,
+    "ridge": 0.04,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      9.98544,
+      0.41064,
+      0.67954
+    ],
+    "neighbors": 12,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 1.5,
+    "ridge": 0.35,
+    "trend": 0.025,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.2006,
+      0.07946,
+      0.5122
+    ],
+    "neighbors": 48,
+    "order": 2,
+    "bandwidth": 0.42,
+    "power": 2.0,
+    "ridge": 0.12,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      13.1042,
+      0.353,
+      0.04497
+    ],
+    "neighbors": 4,
+    "order": 2,
+    "bandwidth": 1.0,
+    "power": 3.0,
+    "ridge": 0.008,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      5.1749,
+      0.44636,
+      0.04159
+    ],
+    "neighbors": 24,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 1.5,
+    "ridge": 0.04,
+    "trend": null,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      16.51428,
+      0.78393,
+      0.04636
+    ],
+    "neighbors": 17,
+    "order": 1,
+    "bandwidth": 0.42,
+    "power": 1.5,
+    "ridge": null,
+    "trend": null,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.90616,
+      0.06618,
+      0.1553
+    ],
+    "neighbors": 17,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 1.5,
+    "ridge": 0.12,
+    "trend": 2.0,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      10.22725,
+      0.48199,
+      0.15101
+    ],
+    "neighbors": 12,
+    "order": 2,
+    "bandwidth": 1.4,
+    "power": 2.0,
+    "ridge": 0.35,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.71262,
+      0.0696,
+      0.03839
+    ],
+    "neighbors": 48,
+    "order": 1,
+    "bandwidth": 1.0,
+    "power": 1.5,
+    "ridge": null,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      17.43377,
+      0.10403,
+      0.18076
+    ],
+    "neighbors": 48,
+    "order": 1,
+    "bandwidth": 0.65,
+    "power": 2.0,
+    "ridge": 0.04,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.2177,
+      0.17497,
+      0.28815
+    ],
+    "neighbors": 24,
+    "order": 2,
+    "bandwidth": 0.65,
+    "power": 1.0,
+    "ridge": 0.35,
+    "trend": 0.025,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      6.7736,
+      0.05101,
+      0.08119
+    ],
+    "neighbors": 48,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 1.5,
+    "ridge": 0.35,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      12.78261,
+      0.03889,
+      0.21295
+    ],
+    "neighbors": 17,
+    "order": 1,
+    "bandwidth": 0.65,
+    "power": 1.5,
+    "ridge": 0.35,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.39766,
+      0.18159,
+      0.80169
+    ],
+    "neighbors": 8,
+    "order": 1,
+    "bandwidth": 1.0,
+    "power": 1.0,
+    "ridge": 0.04,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      4.03186,
+      0.13034,
+      0.42834
+    ],
+    "neighbors": 24,
+    "order": 2,
+    "bandwidth": 1.0,
+    "power": 2.0,
+    "ridge": null,
+    "trend": 2.0,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.53833,
+      0.07208,
+      0.62976
+    ],
+    "neighbors": 48,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 1.0,
+    "ridge": null,
+    "trend": 2.0,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      10.05579,
+      0.08034,
+      0.83526
+    ],
+    "neighbors": 24,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 2.0,
+    "ridge": 0.04,
+    "trend": null,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      11.83325,
+      0.09397,
+      0.29249
+    ],
+    "neighbors": 12,
+    "order": 2,
+    "bandwidth": 1.4,
+    "power": 1.0,
+    "ridge": 0.35,
+    "trend": 0.25,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      2.17431,
+      0.16378,
+      0.26047
+    ],
+    "neighbors": 12,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 2.0,
+    "ridge": 0.12,
+    "trend": 2.0,
+    "residual_weight": 1.0
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      13.37275,
+      0.90172,
+      0.0701
+    ],
+    "neighbors": 12,
+    "order": 2,
+    "bandwidth": 0.24,
+    "power": 1.0,
+    "ridge": 0.008,
+    "trend": 2.0,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      3.70763,
+      0.12077,
+      0.06101
+    ],
+    "neighbors": 24,
+    "order": 1,
+    "bandwidth": 0.24,
+    "power": 3.0,
+    "ridge": null,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      20.52264,
+      0.98042,
+      0.79194
+    ],
+    "neighbors": 24,
+    "order": 1,
+    "bandwidth": 0.65,
+    "power": 1.0,
+    "ridge": null,
+    "trend": 0.25,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      9.88216,
+      0.04313,
+      0.03703
+    ],
+    "neighbors": 6,
+    "order": 1,
+    "bandwidth": 1.4,
+    "power": 1.5,
+    "ridge": 0.35,
+    "trend": 0.025,
+    "residual_weight": 0.9
+  },
+  {
+    "model": "local-linear",
+    "view": "raw",
+    "ratio": 0,
+    "window": 4,
+    "metric": [
+      1,
+      11.55545,
+      0.05824,
+      0.62432
+    ],
+    "neighbors": 24,
+    "order": 2,
+    "bandwidth": 0.65,
+    "power": 1.0,
+    "ridge": 0.04,
+    "trend": 0.025,
+    "residual_weight": 1.0
+  }
+]

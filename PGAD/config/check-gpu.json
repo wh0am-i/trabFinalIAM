@@ -1,0 +1,6 @@
+{
+  "device":"cuda","vram_fraction":0.7,"loader_workers":0,"batch":128,
+  "models":["pgad","lnn","tabm"],"trials":3,"windows":[4,8],"temporal_models":[],
+  "ratios":[0.1],"methods":["diffusion"],
+  "candidates":{"pgad":[{"view":"physical","ratio":0.1,"method":"ctgan+tvae","teachers":"extra+moe"}]}
+}

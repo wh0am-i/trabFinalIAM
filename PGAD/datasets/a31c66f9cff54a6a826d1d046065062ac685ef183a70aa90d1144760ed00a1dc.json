@@ -1,0 +1,28 @@
+{
+  "task": "occupancy",
+  "training_hash": "94ce13f447041cbca2370c6b183261e5aa10ced3db11dc8cb7143ca2de578ea1",
+  "source": "data/02_intermediate; Occupancy datatraining / CCPP first sheet",
+  "train_rows": 923,
+  "methods": [
+    "local"
+  ],
+  "ratio": 0.25,
+  "seed": 137,
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.6.1",
+    "torch": "2.5.1+cu124"
+  },
+  "code": "13b99f6eeae650ba00e113616a1eb49167ae568b66240b1d3ce7bdf6e0924598",
+  "generator": {
+    "device": "cuda",
+    "gen_epochs": 25,
+    "batch": 256,
+    "noise": 0.035,
+    "diffusion_steps": 40,
+    "workers": 4
+  },
+  "id": "a31c66f9cff54a6a826d1d046065062ac685ef183a70aa90d1144760ed00a1dc",
+  "synthetic_rows": 231
+}

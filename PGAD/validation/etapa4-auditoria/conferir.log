@@ -1,0 +1,7 @@
+occupancy [2.2353177, 0.9887406, 1.01298525, 2.21998125] {'development': 0.0, 'academic_blocks': 0.0, 'official_earlier': 0.0, 'official_later': 0.0} {'model_n_features': 0, 'stack_internal_splits': [3683, 2000], 'oof_nominal_cost_at_frozen_cut': 0.004831932773109244, 'oof_nominal_min_cost_grid': 0.0048319327731092}
+ccpp [2.5434239, 1.07358025, 1.105326, 2.67932005] {'development': 1.1368683772161603e-13, 'ccpp': 1.1368683772161603e-13} {'paired_iid_bootstrap_rmse_difference_95': [-0.0504534140392192, -0.0019337447189747023], 'vacuum_experts': 563}
+ZIP 21 entradas verificadas
+notebooks/IAM_DesafioFinal_PGAD.ipynb 11 células de código executadas, 7 seções
+verificacao/IAM_DesafioFinal_PGAD.ipynb 11 células de código executadas, 7 seções
+23 slides renderizados, 15 minutos de notas,  22 gráficos PNG íntegros
+Guia e documentação presentes

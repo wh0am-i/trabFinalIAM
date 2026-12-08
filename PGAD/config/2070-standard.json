@@ -1,0 +1,6 @@
+{
+  "device":"cuda", "vram_fraction":0.7, "batch":128, "loader_workers":0,
+  "workers":4, "torch_threads":1,
+  "models":["linear","knn","rf","svm","skmlp","extra","cat","lgbm","moe","ensemble","stack","pgad","gru"],
+  "candidates":{"pgad":[{"view":"physical","method":"physics","ratio":0.25,"teachers":"extra+cat+moe"}]}
+}

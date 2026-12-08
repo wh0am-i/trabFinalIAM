@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGAD · Resultados dos experimentos</title>
+<style>
+  :root{--ink:#17233b;--muted:#51627b;--line:#dce5f0;--blue:#1654a8;--teal:#147c73;--white:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:#f2f6fa;color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+  .wrap{max-width:1220px;margin:auto;padding:0 26px}
+  header{background:#0f172a;color:#fff;padding:34px 0 28px;border-bottom:4px solid #3b82f6}
+  h1,h2,p{margin:0}h1{font-size:clamp(26px,4vw,39px);font-weight:690;line-height:1.16;letter-spacing:-.04em}
+  h2{font-size:20px;letter-spacing:-.025em;margin:7px 0 12px}
+  header p{color:#bdcee5;margin-top:10px}header b{color:#93c5fd}
+  main{padding-bottom:50px!important}
+  form{display:flex;gap:14px;flex-wrap:wrap;align-items:end;margin:22px 0}
+  label{flex:1;min-width:146px;color:#3d4f69;font-weight:650;font-size:13px}
+  select{display:block;width:100%;font:inherit;background:#fff;border:1px solid #b8cce3;border-radius:7px;padding:10px;margin-top:5px;color:var(--ink)}
+  button{font:inherit;font-size:13px;font-weight:640;background:#edf4ff;color:#19457c;border:1px solid #c6d9f0;border-radius:7px;padding:9px 12px;cursor:pointer}
+  :focus-visible{outline:3px solid #0284c7;outline-offset:3px}
+  .metrics,.figures{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:12px;margin:16px 0}
+  .metric,section,figure{padding:16px;background:#fff;border:1px solid var(--line);border-radius:10px}
+  .metric b{display:block;font-size:26px;line-height:1.25;color:#103d70}
+  .metric span,p.note,figcaption{color:var(--muted);font-size:13px}
+  section{margin:17px 0;overflow:auto}
+  table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap}
+  th,td{text-align:left;padding:8px 12px;border-bottom:1px solid #e4ecf5}
+  th{background:#eff5fc;color:#243c57;font-size:13px}
+  tr.em td{background:#e6f4f2;font-weight:640;color:#11554f}
+  .sect-head{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:8px}
+  figure{margin:0;text-align:center;min-width:0}img{width:100%;height:auto;max-height:490px;object-fit:contain}
+  footer{border-top:1px solid #cedaea;padding:18px 0;color:var(--muted);font-size:13px}
+  [hidden]{display:none!important}
+</style>
+<header><div class="wrap"><h1>Physics-Guided Adaptive Distillation</h1>
+<p><b>Desafio Final IAM</b> · Matheus Covre de Queiroz e Pedro Dias Sartorio</p></div></header>
+<main class="wrap">
+<form aria-label="Filtros dos resultados">
+  <label>Eixo<select id="axis"><option value="occupancy">Occupancy · Classificação</option><option value="ccpp">CCPP · Regressão</option></select></label>
+  <label>Regime<select id="mode"><option value="valid">Validação e ablações</option><option value="final">Teste congelado</option><option value="legacy">Baselines históricos</option><option value="eda">Dados e folds</option></select></label>
+  <label id="scopeLabel">Rodada<select id="scope"></select></label>
+  <label id="familyLabel">Família<select id="family"></select></label>
+  <label id="partLabel">Partição<select id="part"></select></label>
+</form>
+<div id="cards" class="metrics" aria-live="polite"></div>
+<section><div class="sect-head"><h2 id="sectionTitle"></h2><button type="button" id="export">Exportar CSV</button></div>
+<div id="tables"></div><p class="note" id="details"></p></section>
+<div class="figures" id="figures"></div>
+<footer><p><!--DECISION--></p><p>UCI 357 e UCI 294, CC BY 4.0 · A exposição histórica às partições é descrita no notebook. p95 em CPU com uma leitura e uma thread.</p></footer>
+</main>
+<script type="application/json" id="evidence"><!--RESULTS--></script>
+<script>
+const {tasks,parts,timeline,sealedAt}=JSON.parse(document.querySelector('#evidence').textContent)
+const get=id=>document.getElementById(id)
+const axis=get('axis'), mode=get('mode'), scope=get('scope'), family=get('family'), part=get('part')
+if(timeline) mode.add(new Option('Comparativo por etapa','history'))
+const n=(value,d=3)=>value == null ? '—' : value.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d})
+const sz=value=>n(value/1024,1)+' KiB'
+const current=()=>tasks[axis.value]
+let exported=[]
+function options(select,entries,preferred){
+  select.replaceChildren(...entries.map(([value,label])=>new Option(label,value)))
+  if([...select.options].some(option=>option.value===preferred)) select.value=preferred
+}
+function scopes(){
+  const data=current()
+  options(scope,Object.keys(data.phases).map(x=>[x,x]),data.run)
+  options(part,Object.keys(data.final).map(x=>[x,parts[x]]))
+  families(data.winner)
+}
+function families(preferred=family.value){
+  const data=current()
+  options(family,Object.keys(data.phases[scope.value].families).map(x=>[x,x]),
+          preferred)
+}
+function table(heading,cols,rows,em=()=>false){
+  if(heading){const h=document.createElement('h2');h.textContent=heading;get('tables').append(h)}
+  const t=document.createElement('table'), th=t.createTHead().insertRow()
+  for(const text of cols){const el=document.createElement('th');el.scope='col';el.textContent=text;th.append(el)}
+  const body=t.createTBody()
+  rows.forEach((row,i)=>{
+    const tr=body.insertRow()
+    if(em(i)) tr.className='em'
+    row.forEach(value=>{tr.insertCell().textContent=value})
+  })
+  get('tables').append(t)
+  if(exported.length===0) exported=[cols,...rows]
+}
+function cards(values){
+  get('cards').replaceChildren(...values.map(([label,value])=>{
+    const el=document.createElement('div'), number=document.createElement('b'), cap=document.createElement('span')
+    el.className='metric';number.textContent=value;cap.textContent=label;el.append(number,cap);return el
+  }))
+}
+function chart(src,caption){
+  if(!src) return
+  const el=document.createElement('figure'), img=new Image(), title=document.createElement('figcaption')
+  img.src=src;img.alt=caption;title.textContent=caption;el.append(img,title);get('figures').append(el)
+}
+function render(){
+  const data=current(), cls=axis.value==='occupancy', phase=data.phases[scope.value], item=phase.families[family.value]
+  const validation=mode.value==='valid', final=mode.value==='final'
+  get('scopeLabel').hidden=!validation
+  get('familyLabel').hidden=!validation || (scope.value==='etapa5a' && Boolean(data.stage5)) || scope.value==='etapa6'
+  get('partLabel').hidden=!final
+  get('tables').replaceChildren();get('figures').replaceChildren();exported=[]
+  const title=get('sectionTitle'), note=get('details'), suffix=cls?'':' MW'
+  const metric=cls?(scope.value==='etapa5a'?'F1 nominal':scope.value==='etapa4'?'F1 ponderado':'F1 a 0,5'):'RMSE (MW)'
+  if(validation && scope.value==='etapa6' && data.stage6){
+    const finalists=data.stage6.rows, decision=data.stage6.selected
+    const best=finalists.find(r=>r.id===decision.id && r.policy===decision.policy)
+    const sign=cls?1:-1
+    title.textContent='Etapa 6 · confirmação e seleção'
+    cards([[cls?'F1 nominal OOF':'RMSE OOF',n(sign*best.primary,6)+suffix],
+      [cls?'F1 robusto · nota 80/20':'RMSE com vácuo disjunto',n(cls?best.score:-best.alternate,5)+suffix],
+      ['p95 da implantação final',n(data.benchmark.latency_p95_ms)+' ms'],
+      ['Controles de triagem concluídos',n(data.stage6.completed,0)]])
+    table('', ['Receita','Família','Política',cls?'F1 nominal':'RMSE principal',cls?'F1 adicional':'RMSE agrupado',
+      cls?'F1 robusto':'RMSE de seleção','DP','p95 na seleção (ms)'],
+      finalists.map(r=>[r.id.slice(0,8),r.family,r.policy,n(sign*r.primary,6),n(sign*r.alternate,6),
+        n(sign*r.score,6),n(r.sd,6),n(r.p95)]),i=>finalists[i]===best)
+    note.textContent=n(data.stage6.ranked,0)+' receitas incluídas na classificação com reuso de OOF. '
+      +(data.stage6.retained?'A receita da 5B foi preservada pelo protocolo de seleção.':'A receita final foi congelada por validação antes da avaliação oficial.')
+      +' A tabela registra os p95 da seleção. O cartão de implantação usa a exportação equivalente final.'
+    chart(data.charts.tradeoff_finalistas,'Qualidade de validação e latência')
+    if(cls) chart(data.charts.estresse_validacao,'Estresse em validação · F1 por condição')
+    if(!cls && data.grouped){
+      table('Transferência entre níveis de vácuo',['Modelo','RMSE (MW)','MAE (MW)','R²'],
+        Object.entries(data.grouped.results).map(([label,r])=>[label,n(r.rmse,5),n(r.mae,5),n(r.r2,5)]))
+      chart(data.charts.vacuo_validacao_agrupada,'Níveis disjuntos de vácuo em desenvolvimento')
+    }
+  }else if(validation && scope.value==='etapa5a' && data.stage5){
+    const finalists=data.stage5.finalists, best=finalists.find(r=>r.selected)
+    title.textContent='Finalistas confirmados da Etapa 5A'
+    cards([[cls?'F1 nominal · nota 80/20':'RMSE OOF',n(best.score,6)+suffix],
+           [cls?'F1 nos quatro cortes adicionais':'RMSE com vácuo disjunto',n(best.alternate,5)+suffix],
+           ['p95 da exportação equivalente',n(data.benchmark.latency_p95_ms)+' ms']])
+    table('', ['Receita','Família','Visão',cls?'F1 principal':'RMSE principal',cls?'F1 adicional':'RMSE agrupado',
+      cls?'Nota 80/20':'RMSE de seleção','p95 na seleção (ms)'],
+      finalists.map(r=>[r.id.slice(0,8),r.name,r.view,n(r.primary,6),n(r.alternate,6),
+        n(r.score,6),n(r.bench?.latency_p95_ms)]), i=>finalists[i].selected)
+    note.textContent=n(data.stage5.reused,0)+' receitas reaproveitadas da Etapa 4 e '+n(data.stage5.combinations,0)
+      +' combinações OOF nesta rodada. Os p95 das finalistas foram medidos antes da exportação equivalente da Etapa 5B.'
+    chart(data.charts.tradeoff_etapa5a || data.charts.tradeoff_finalistas,'Qualidade de validação e latência dos finalistas')
+    if(!cls && data.grouped){
+      table('Níveis de vácuo fora do treino', ['Modelo','RMSE (MW)','MAE (MW)','R²'],
+        Object.entries(data.grouped.results).map(([label,r])=>[label,n(r.rmse,4),n(r.mae,4),n(r.r2,4)]))
+      chart(data.charts.vacuo_validacao_agrupada,'Diagnóstico por níveis de vácuo no desenvolvimento')
+    }
+  }else if(validation){
+    title.textContent='Modelos confirmados'
+    const metricValue=r=>n((cls?-1:1)*r.selection_loss,4)
+    const active=item.variants.find(v=>v.selected)
+    cards([[metric+' OOF',metricValue(item.row)],['p95 CPU',n(item.row.latency_p95_ms)+' ms'],
+           ['Bundle serializado',sz(item.row.model_bytes)],['Fronteira de Pareto',item.row.pareto?'Sim':'Não']])
+    const families=Object.values(phase.families)
+    table('', ['Família','Visão',metric,'DP entre seeds','p95 (ms)','Modelo','Pareto'],
+      families.map(({row:r})=>[r.family,r.view,metricValue(r),n(r.seed_sd,4),n(r.latency_p95_ms),sz(r.model_bytes),r.pareto?'Sim':'']),
+      i=>families[i].row.family===family.value)
+    table('Ablações de '+family.value, ['Variante', metric, 'Dados','Proporção','Limpo','Ruído','Deriva'],
+      item.variants.map(v=>[v.name,n((cls?1:-1)*v.score,4),v.spec.ratio?v.spec.method:'real',
+        n(100*v.spec.ratio,0)+'%',...['prediction','noise','drift'].map(k=>n(v.conditions[k][cls?'cost_per_row':'rmse'],4))]),
+      i=>item.variants[i].selected)
+    const completed=phase.trials.filter(t=>t.state==='COMPLETE').length, pruned=phase.trials.filter(t=>t.state==='PRUNED').length
+    note.textContent=completed+' trials completos e '+pruned+' podados. As três últimas colunas usam custo por linha em Occupancy ou RMSE em MW em CCPP, no primeiro seed. Receita da seleção: '+active.spec.view+(active.spec.ratio?' · '+active.spec.method:' · dados reais')+'.'
+    if(scope.value==='etapa3') chart(data.charts.triagem_por_subrodada,'Distribuição do desempenho nas subrodadas')
+    else chart(phase.charts.optuna_validation,'Busca de hiperparâmetros por trial')
+    chart(scope.value===data.run ? data.charts.tradeoff_finalistas : phase.charts.pareto_projection,
+      'Desempenho de validação e latência')
+    if(!cls && scope.value === data.run && data.grouped){
+      table('Níveis de vácuo fora do treino', ['Modelo','RMSE (MW)','MAE (MW)','R²'],
+        Object.entries(data.grouped.results).map(([label,r])=>[label,n(r.rmse,4),n(r.mae,4),n(r.r2,4)]))
+      chart(data.charts.vacuo_validacao_agrupada,'Diagnóstico por níveis de vácuo no desenvolvimento')
+    }
+  }else if(final){
+    const subset=part.value,newer=data.final[subset],old=data.baseline.results[subset]
+    const keys=cls?['f1','precision','recall','roc_auc','fp','fn','cost_per_row']:['rmse','mae','r2','bias','abs_error_p95']
+    const cols=cls?['F1','Precision','Recall','AUC ROC','FP','FN','Custo/linha']:['RMSE (MW)','MAE (MW)','R²','Viés (MW)','p95 |erro| (MW)']
+    const vals=m=>keys.map(k=>n(m[k],['fp','fn'].includes(k)?0:4))
+    title.textContent='Comparação na partição '+parts[subset]
+    cards([[cls?'F1 no limiar operacional':'RMSE',n(newer[keys[0]],4)+suffix],
+           ['Baseline reajustado',n(old[keys[0]],4)+suffix],
+           [data.stage5?'p95 da exportação equivalente':'p95 CPU do congelado',n(data.benchmark.latency_p95_ms)+' ms'],
+           ['RSS em inferência',n(data.benchmark.rss_peak_bytes/1048576,0)+' MiB']])
+    table('', ['Modelo',...cols], [[data.winner,...vals(newer)],[data.baseline.name+' original reajustado',...vals(old)]], i=>i===0)
+    if(cls) table('Transições • modelo congelado',['Estado','Detectadas','Perdidas','Atraso mediano (s)'],
+      Object.entries(newer.events).map(([k,v])=>[k==='1'?'Entrada':'Saída',v.detected,v.missed,n(v.median_delay_seconds,1)]))
+    note.textContent=cls?'Limiar escolhido em OOF e congelado em '+n(data.threshold,5)+'. O baseline foi reajustado e calibrado no mesmo desenvolvimento.':'Participação da mesma planta e regime de plena carga. O RF original usa os hiperparâmetros arquivados.'
+    if(data.stage5){
+      const historical=Object.entries(data.comparison).filter(([stage,r])=>stage!==(data.stage6?'etapa6':'etapa5a') && r[subset])
+      table('Histórico na mesma partição', ['Etapa',cols[0]],historical.map(([stage,r])=>[stage,n(r[subset][keys[0]],5)]))
+      note.textContent+=' Três p95 da exportação equivalente: '+data.export_p95.map(x=>n(x)+' ms').join(' / ')+'.'
+    }
+    chart(data.charts[subset+'_diagnostic'],cls?'ROC e matriz de confusão normalizada':'Real versus previsto e resíduos')
+    if(cls) chart(data.charts.threshold_validation,'Custo e F1 por limiar, na validação')
+    if(data.stage6) chart(cls?data.charts.mudanca_distribuicao:data.charts.residuos,
+      cls?'Mudança de distribuição por classe':'Resíduos e dispersão por faixa')
+  }else if(mode.value==='history'){
+    title.textContent='Histórico do desenvolvimento e avaliações'
+    cards([['Congelamento · Brasília',sealedAt.slice(11,19)],['Linhas de comparação',n(timeline.length,0)]])
+    const allTitles=Object.keys(timeline[0])
+    const selectedTitles=cls?allTitles.filter((_,i)=>[0,1,2,4,5,6].includes(i)):allTitles.filter((_,i)=>[0,3,7].includes(i))
+    table('', selectedTitles,timeline.map(r=>selectedTitles.map(k=>typeof r[k]==='string'?r[k]:n(r[k],5))))
+    note.textContent=cls?'As colunas UCI usam os mesmos arquivos oficiais. Validação original por linha e protocolos OOF do PGAD têm objetivos e divisões distintos.':'O holdout usa as mesmas 1.906 linhas após deduplicação. A configuração foi congelada com a validação interna.'
+    chart(data.charts.comparativo_oficial,'Resultados históricos nas partições congeladas')
+  }else if(mode.value==='legacy'){
+    title.textContent='Legado nos folds atuais'
+    cards([['Referências reajustadas',data.legacy.length],['Baseline do teste pareado',data.baseline.name]])
+    table('', ['Modelo original',cls?'F1 OOF (0,5)':'RMSE OOF (MW)','DP entre seeds','Teste publicado'],
+      data.legacy.map(row=>[row.model,n(row.pgad_validation,4),n(row.seed_sd,4),n(row.published_test,4)]))
+    note.textContent='Os números publicados correspondem ao protocolo anterior. A coluna OOF usa os folds atuais; os hiperparâmetros originais foram decididos no estudo histórico.'
+  }else{
+    title.textContent='Divisão de desenvolvimento'
+    cards([['Linhas de validação reunidas',n(data.folds.reduce((total,f)=>total+f.n_validation,0),0)],['Folds',data.folds.length]])
+    table('', ['Fold','Treino','Validação'],data.folds.map((v,i)=>[i+1,v.n_train,v.n_validation]))
+    table('Estatísticas de desenvolvimento',['Grandeza','Linhas','Média','DP','Mínimo','Mediana','Máximo'],
+      Object.entries(data.stats).map(([name,x])=>[name,n(x.count,0),...['mean','std','min','50%','max'].map(k=>n(x[k],4))]))
+    note.textContent=cls?'Blocos estratificados por proporção de ocupação, folds progressivos e embargo de 30 observações.':'Deduplicação, divisão 80/20 e K-Fold embaralhado no desenvolvimento.'
+    chart(data.charts.pearson_development,'Correlação de Pearson no desenvolvimento')
+    chart(data.charts.sensor_scatter_development,'Sensores no desenvolvimento')
+  }
+}
+get('export').addEventListener('click',()=>{
+  const csv=exported.map(row=>row.map(value=>'"'+String(value).replaceAll('"','""')+'"').join(';')).join('\r\n')
+  const url=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}))
+  const a=document.createElement('a');a.href=url;a.download='PGAD-'+axis.value+'-'+mode.value+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)
+})
+axis.addEventListener('change',()=>{scopes();render()});scope.addEventListener('change',()=>{families();render()})
+for(const el of [mode,family,part]) el.addEventListener('change',render)
+scopes();render()
+</script>
+</html>

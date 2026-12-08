@@ -1,0 +1,19 @@
+{
+  "reviewed_at": "2026-12-06T20:01:42.538055-03:00",
+  "original_slides": 23,
+  "slides": 30,
+  "pptx_sha256": "d1e007cf89267722a7de68684e94f1bfa12cb0a30921723587df95602e3408bd",
+  "sheets": [
+    "validation/etapa6/provas-visuais/fotogramas-01.png",
+    "validation/etapa6/provas-visuais/fotogramas-02.png",
+    "validation/etapa6/provas-visuais/fotogramas-03.png",
+    "validation/etapa6/provas-visuais/fotogramas-04.png",
+    "validation/etapa6/provas-visuais/fotogramas-05.png"
+  ],
+  "conditions": [
+    "Legibilidade de t\u00edtulos, unidades e tabelas",
+    "Margens de gr\u00e1ficos e legendas",
+    "Contraste e hierarquia",
+    "Sem recortes ou sobreposi\u00e7\u00f5es na \u00faltima renderiza\u00e7\u00e3o"
+  ]
+}

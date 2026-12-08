@@ -1,0 +1,11 @@
+[I 2026-12-02 01:05:27,800] A new study created in RDB with name: linear
+[I 2026-12-02 01:05:35,210] A new study created in RDB with name: linear-temporal
+[I 2026-12-02 01:05:42,200] A new study created in RDB with name: pgad
+[I 2026-12-02 01:06:14,735] A new study created in RDB with name: ensemble
+[I 2026-12-02 01:06:26,258] A new study created in RDB with name: extra
+occupancy search: runs/smoke-validado/occupancy
+[I 2026-12-02 01:06:39,017] A new study created in RDB with name: linear
+[I 2026-12-02 01:06:48,323] A new study created in RDB with name: pgad
+[I 2026-12-02 01:06:57,596] A new study created in RDB with name: ensemble
+[I 2026-12-02 01:07:10,341] A new study created in RDB with name: extra
+ccpp search: runs/smoke-validado/ccpp

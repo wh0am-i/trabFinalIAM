@@ -1,0 +1,207 @@
+{
+  "selected": "confirmed",
+  "variants": {
+    "confirmed": {
+      "spec": {
+        "members": [
+          {
+            "C": 2.0,
+            "alpha": 0.1,
+            "bandwidth": 0.55,
+            "boost_lr": 0.08,
+            "decay": 0.0001,
+            "depth": 6,
+            "dropout": 0.05,
+            "epochs": 16,
+            "epsilon": 0.1,
+            "exact_radius": 3.2,
+            "exact_strength": 0.8,
+            "gamma": "scale",
+            "leaf": 2,
+            "length": 0.65,
+            "loss": "mse",
+            "lr": 0.002,
+            "method": "local",
+            "metric": [
+              1.305959,
+              10.06301,
+              2.21989,
+              0.411499
+            ],
+            "model": "vacuum-kernel",
+            "monotone": false,
+            "neighbors": 8,
+            "nugget": 0.35,
+            "order": 1,
+            "physics_weight": 0.0,
+            "positive": 1.0,
+            "power": 1.5,
+            "ratio": 0,
+            "residual_weight": 1.0,
+            "ridge": 0.06,
+            "scale": "standard",
+            "scaler": "standard",
+            "soft_weight": 0.5,
+            "spline": 7,
+            "student": "residual",
+            "synth_name": "real",
+            "teachers": "xgb+cat",
+            "trees": 100,
+            "trend": 4.0,
+            "view": "raw",
+            "width": 32,
+            "window": 4
+          },
+          {
+            "C": 2.0,
+            "alpha": 0.1,
+            "bandwidth": 0.4,
+            "boost_lr": 0.08,
+            "broad_length": 2.0,
+            "broad_weight": 1.0,
+            "decay": 0.0001,
+            "depth": 6,
+            "dropout": 0.05,
+            "epochs": 16,
+            "epsilon": 0.1,
+            "exact_radius": 3.0,
+            "exact_strength": 0.7,
+            "gamma": "scale",
+            "kernel": "matern32",
+            "leaf": 2,
+            "length": 0.18,
+            "loss": "mse",
+            "lr": 0.002,
+            "method": "local",
+            "metric": [
+              0.19722,
+              69.58256,
+              0.45486,
+              0.08337
+            ],
+            "model": "local-linear",
+            "monotone": false,
+            "neighbors": 6,
+            "nugget": 0.7,
+            "order": 1,
+            "physics_weight": 0.0,
+            "positive": 1.0,
+            "power": 1.5,
+            "ratio": 0,
+            "residual_weight": 0.95,
+            "ridge": 1.0,
+            "scale": "standard",
+            "scaler": "standard",
+            "soft_weight": 0.5,
+            "spline": 4,
+            "student": "residual",
+            "synth_name": "real",
+            "teachers": "xgb+cat",
+            "trees": 100,
+            "trend": 0.05,
+            "view": "raw",
+            "width": 32,
+            "window": 8
+          }
+        ],
+        "method": "local",
+        "model": "mix",
+        "ratio": 0,
+        "view": "raw",
+        "weights": [
+          0.65,
+          0.35
+        ],
+        "window": 8
+      },
+      "score_mean": -2.618753062691208,
+      "score_std": 0.0,
+      "seeds": [
+        {
+          "seed": 42,
+          "threshold": 0.5,
+          "score": -2.618753062691208,
+          "metrics": {
+            "prediction": {
+              "r2": 0.9763032251443751,
+              "mae": 1.7072756424410336,
+              "rmse": 2.618753062691208,
+              "bias": -0.01708049095257425,
+              "abs_error_p95": 4.704633311224882
+            },
+            "noise": {
+              "r2": 0.929818475217413,
+              "mae": 3.403115916104347,
+              "rmse": 4.5067277872803,
+              "bias": -0.12644126780134157,
+              "abs_error_p95": 8.795069141478791
+            },
+            "drift": {
+              "r2": 0.941770253194202,
+              "mae": 3.0504465273496755,
+              "rmse": 4.105087116084491,
+              "bias": 0.2992194476197462,
+              "abs_error_p95": 8.189927118438789
+            }
+          }
+        },
+        {
+          "seed": 137,
+          "threshold": 0.5,
+          "score": -2.618753062691208,
+          "metrics": {
+            "prediction": {
+              "r2": 0.9763032251443751,
+              "mae": 1.7072756424410336,
+              "rmse": 2.618753062691208,
+              "bias": -0.01708049095257425,
+              "abs_error_p95": 4.704633311224882
+            },
+            "noise": {
+              "r2": 0.9304760930366665,
+              "mae": 3.389921765289809,
+              "rmse": 4.485563528708523,
+              "bias": -0.08993897574225859,
+              "abs_error_p95": 8.788386804540039
+            },
+            "drift": {
+              "r2": 0.9409441414706511,
+              "mae": 3.067394211060398,
+              "rmse": 4.134104219071666,
+              "bias": -0.12350338849521778,
+              "abs_error_p95": 8.164868960147487
+            }
+          }
+        },
+        {
+          "seed": 913,
+          "threshold": 0.5,
+          "score": -2.618753062691208,
+          "metrics": {
+            "prediction": {
+              "r2": 0.9763032251443751,
+              "mae": 1.7072756424410336,
+              "rmse": 2.618753062691208,
+              "bias": -0.01708049095257425,
+              "abs_error_p95": 4.704633311224882
+            },
+            "noise": {
+              "r2": 0.9312482525728345,
+              "mae": 3.361672378169095,
+              "rmse": 4.460584773023249,
+              "bias": -0.11587549974922096,
+              "abs_error_p95": 8.746855708446049
+            },
+            "drift": {
+              "r2": 0.9413528693736856,
+              "mae": 3.0398500562447355,
+              "rmse": 4.11977323131775,
+              "bias": 0.14315540435285692,
+              "abs_error_p95": 8.118819148323098
+            }
+          }
+        }
+      ]
+    }
+  }
+}

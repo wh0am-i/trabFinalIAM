@@ -1,0 +1,31 @@
+{
+  "spec": {
+    "model": "linear",
+    "view": "physical",
+    "method": "local",
+    "ratio": 0.0,
+    "window": 4,
+    "scaler": "standard",
+    "trees": 200,
+    "epochs": 50,
+    "monotone": false,
+    "depth": 6,
+    "leaf": 2,
+    "boost_lr": 0.08,
+    "C": 2.0,
+    "alpha": 1.0,
+    "gamma": "scale",
+    "epsilon": 0.1,
+    "neighbors": 5,
+    "width": 32,
+    "lr": 0.002,
+    "decay": 0.0001,
+    "dropout": 0.05,
+    "loss": "mse",
+    "student": "residual",
+    "teachers": "extra+lgbm",
+    "soft_weight": 0.5,
+    "physics_weight": 0.0
+  },
+  "seed": 42
+}

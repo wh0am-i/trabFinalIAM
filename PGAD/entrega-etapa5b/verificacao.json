@@ -1,0 +1,70 @@
+{
+  "zip_sha256": "50f6c48944a43645e557f295e0ea0486abd5cbf01749967c9de672a00074ade0",
+  "slides": 23,
+  "executed_notebook": true,
+  "executed_extracted": true,
+  "rendered_slides": true,
+  "created_at": "2026-12-06T17:32:22.881379-03:00",
+  "archive_members": 21,
+  "notebook": {
+    "code_cells": 12,
+    "sections": 7,
+    "figures": 9
+  },
+  "deck": {
+    "slides": 23,
+    "speaking_seconds": {
+      "Matheus": 480,
+      "Pedro": 420
+    }
+  },
+  "official_metrics_recalculated": {
+    "occupancy": {
+      "academic_blocks": {
+        "n": 1680,
+        "f1": 0.9841726618705036,
+        "roc_auc": 0.9985804344175965,
+        "fp": 10,
+        "fn": 1
+      },
+      "official_earlier": {
+        "n": 2665,
+        "f1": 0.948559670781893,
+        "roc_auc": 0.9887335652250006,
+        "fp": 50,
+        "fn": 50
+      },
+      "official_later": {
+        "n": 9752,
+        "f1": 0.9039408866995073,
+        "roc_auc": 0.9947124351226952,
+        "fp": 176,
+        "fn": 214
+      }
+    },
+    "ccpp": {
+      "ccpp": {
+        "n": 1906,
+        "rmse": 2.755403721125976,
+        "r2": 0.9741667007584598,
+        "mae": 1.7520195952186848,
+        "bias": -0.05226634227850025,
+        "abs_error_p95": 4.598945913006077
+      }
+    }
+  },
+  "validated_png": 18,
+  "dashboard_views": 110,
+  "dashboard_errors": 0,
+  "study_guide": true,
+  "originals_verified": 70,
+  "preserved_archives": {
+    "IAM_DesafioFinal_Dupla_MatheusCovre_PedroSartorio.zip": "8e7763d63eb9e757c8e89248fc9841bb468dca31679feb9bcdbe0b828f60f21b",
+    "entrega-etapa4/IAM_DesafioFinal_Dupla_MatheusCovre_PedroSartorio.zip": "1df024ab9a9078c553b4dae91bc075c9509b022477ff92cb3869b0968096bcc7"
+  },
+  "automated_tests": {
+    "passed": 92,
+    "skipped": 2,
+    "warnings": 4
+  }
+}

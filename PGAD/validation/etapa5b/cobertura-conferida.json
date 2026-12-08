@@ -1,0 +1,370 @@
+{
+  "matrix_counts": {
+    "complete": 14099,
+    "deferred": 1044,
+    "pruned": 5496,
+    "failed": 6
+  },
+  "queue": [
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "A",
+      "device": "cpu",
+      "state": "complete",
+      "count": 308
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "A",
+      "device": "cuda",
+      "state": "complete",
+      "count": 88
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "B",
+      "device": "cpu",
+      "state": "complete",
+      "count": 3634
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "B",
+      "device": "cpu",
+      "state": "pruned",
+      "count": 1214
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "B",
+      "device": "cuda",
+      "state": "complete",
+      "count": 109
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "B",
+      "device": "cuda",
+      "state": "pruned",
+      "count": 632
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "C",
+      "device": "cpu",
+      "state": "complete",
+      "count": 1214
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "C",
+      "device": "cpu",
+      "state": "failed",
+      "count": 4
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "C",
+      "device": "cpu",
+      "state": "pruned",
+      "count": 627
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "C",
+      "device": "cuda",
+      "state": "complete",
+      "count": 12
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "C",
+      "device": "cuda",
+      "state": "deferred",
+      "count": 406
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "C",
+      "device": "cuda",
+      "state": "failed",
+      "count": 1
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "C",
+      "device": "cuda",
+      "state": "pruned",
+      "count": 323
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "D",
+      "device": "oof",
+      "state": "complete",
+      "count": 1385
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "E",
+      "device": "cpu",
+      "state": "complete",
+      "count": 160
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "F",
+      "device": "cpu",
+      "state": "complete",
+      "count": 51
+    },
+    {
+      "stage": "etapa4",
+      "task": "ccpp",
+      "phase": "F",
+      "device": "cuda",
+      "state": "complete",
+      "count": 3
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "A",
+      "device": "cpu",
+      "state": "complete",
+      "count": 579
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "A",
+      "device": "cuda",
+      "state": "complete",
+      "count": 113
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "B",
+      "device": "cpu",
+      "state": "complete",
+      "count": 3384
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "B",
+      "device": "cpu",
+      "state": "pruned",
+      "count": 1368
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "B",
+      "device": "cuda",
+      "state": "complete",
+      "count": 451
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "B",
+      "device": "cuda",
+      "state": "pruned",
+      "count": 497
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "C",
+      "device": "cpu",
+      "state": "complete",
+      "count": 915
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "C",
+      "device": "cpu",
+      "state": "pruned",
+      "count": 670
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "C",
+      "device": "cuda",
+      "state": "complete",
+      "count": 211
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "C",
+      "device": "cuda",
+      "state": "deferred",
+      "count": 638
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "C",
+      "device": "cuda",
+      "state": "failed",
+      "count": 1
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "C",
+      "device": "cuda",
+      "state": "pruned",
+      "count": 165
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "D",
+      "device": "oof",
+      "state": "complete",
+      "count": 1275
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "E",
+      "device": "cpu",
+      "state": "complete",
+      "count": 159
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "E",
+      "device": "cuda",
+      "state": "complete",
+      "count": 3
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "F",
+      "device": "cpu",
+      "state": "complete",
+      "count": 39
+    },
+    {
+      "stage": "etapa4",
+      "task": "occupancy",
+      "phase": "F",
+      "device": "cuda",
+      "state": "complete",
+      "count": 6
+    },
+    {
+      "stage": "etapa5a",
+      "task": "ccpp",
+      "phase": "A",
+      "device": "cpu",
+      "state": "complete",
+      "count": 6082
+    },
+    {
+      "stage": "etapa5a",
+      "task": "ccpp",
+      "phase": "A",
+      "device": "cpu",
+      "state": "deferred",
+      "count": 365
+    },
+    {
+      "stage": "etapa5a",
+      "task": "ccpp",
+      "phase": "A",
+      "device": "cuda",
+      "state": "complete",
+      "count": 61
+    },
+    {
+      "stage": "etapa5a",
+      "task": "ccpp",
+      "phase": "D",
+      "device": "oof",
+      "state": "complete",
+      "count": 14
+    },
+    {
+      "stage": "etapa5a",
+      "task": "ccpp",
+      "phase": "F",
+      "device": "cpu",
+      "state": "complete",
+      "count": 24
+    },
+    {
+      "stage": "etapa5a",
+      "task": "occupancy",
+      "phase": "A",
+      "device": "cpu",
+      "state": "complete",
+      "count": 6930
+    },
+    {
+      "stage": "etapa5a",
+      "task": "occupancy",
+      "phase": "A",
+      "device": "cpu",
+      "state": "deferred",
+      "count": 403
+    },
+    {
+      "stage": "etapa5a",
+      "task": "occupancy",
+      "phase": "A",
+      "device": "cpu",
+      "state": "failed",
+      "count": 1
+    },
+    {
+      "stage": "etapa5a",
+      "task": "occupancy",
+      "phase": "A",
+      "device": "cuda",
+      "state": "complete",
+      "count": 144
+    },
+    {
+      "stage": "etapa5a",
+      "task": "occupancy",
+      "phase": "D",
+      "device": "oof",
+      "state": "complete",
+      "count": 14
+    },
+    {
+      "stage": "etapa5a",
+      "task": "occupancy",
+      "phase": "F",
+      "device": "cpu",
+      "state": "complete",
+      "count": 45
+    }
+  ]
+}

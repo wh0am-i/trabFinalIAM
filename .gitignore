@@ -1,0 +1,21 @@
+# Ambientes virtuais
+**/.venv/
+**/.venv-*/
+**/venv/
+
+# Cache Python
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Experimentos e resultados intermediários
+/PGAD/runs/
+
+# Pacotes auxiliares extraídos durante validação
+/PGAD/validation/.office/
+
+# Arquivos temporários
+.DS_Store
+Thumbs.db

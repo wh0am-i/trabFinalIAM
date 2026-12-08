@@ -1,0 +1,78 @@
+[I 2026-12-02 21:22:03,747] A new study created in RDB with name: cat
+ccpp cat trial 0: -3.666589 (1.0s fit)
+ccpp cat trial 1: -3.687502 (1.4s fit)
+ccpp cat trial 2: -3.209826 (3.9s fit)
+ccpp cat trial 3: -3.093789 (10.8s fit)
+ccpp cat trial 4: -3.085708 (20.6s fit)
+ccpp cat trial 5: -3.276194 (1.8s fit)
+ccpp cat trial 6: -3.239393 (4.1s fit)
+ccpp cat trial 7: -3.609225 (3.3s fit)
+[I 2026-12-02 21:22:46,215] A new study created in RDB with name: ensemble
+ccpp ensemble trial 0: -3.657765 (1.8s fit)
+ccpp ensemble trial 1: -3.629363 (1.8s fit)
+ccpp ensemble trial 2: -3.274318 (3.7s fit)
+ccpp ensemble trial 3: -3.063115 (8.8s fit)
+ccpp ensemble trial 4: -3.082406 (5.5s fit)
+ccpp ensemble trial 5: -3.151247 (3.1s fit)
+ccpp ensemble trial 6: -3.961297 (1.6s fit)
+ccpp ensemble trial 7: pruned
+[I 2026-12-02 21:23:11,798] A new study created in RDB with name: lgbm
+ccpp lgbm trial 0: -3.383214 (0.4s fit)
+ccpp lgbm trial 1: -3.408162 (0.5s fit)
+ccpp lgbm trial 2: -3.212789 (1.2s fit)
+ccpp lgbm trial 3: -3.164946 (2.3s fit)
+ccpp lgbm trial 4: -3.212396 (1.3s fit)
+ccpp lgbm trial 5: -3.214042 (1.4s fit)
+ccpp lgbm trial 6: -3.997647 (0.4s fit)
+ccpp lgbm trial 7: -3.304012 (0.7s fit)
+[I 2026-12-02 21:23:24,068] A new study created in RDB with name: linear
+ccpp linear trial 0: -4.556056 (0.0s fit)
+ccpp linear trial 1: -4.335014 (0.0s fit)
+ccpp linear trial 2: -4.308861 (0.3s fit)
+ccpp linear trial 3: -4.556153 (0.1s fit)
+ccpp linear trial 4: -4.222065 (0.2s fit)
+ccpp linear trial 5: -4.221406 (0.1s fit)
+ccpp linear trial 6: pruned
+ccpp linear trial 7: pruned
+[I 2026-12-02 21:23:26,413] A new study created in RDB with name: pgad
+ccpp pgad trial 0: -4.166828 (40.4s fit)
+ccpp pgad trial 1: -4.173825 (40.0s fit)
+ccpp pgad trial 2: -4.166306 (90.9s fit)
+ccpp pgad trial 3: -4.141455 (63.7s fit)
+ccpp pgad trial 4: -4.271042 (68.3s fit)
+ccpp pgad trial 5: -4.827733 (21.9s fit)
+ccpp pgad trial 6: -4.446348 (48.7s fit)
+ccpp pgad trial 7: -4.163616 (20.3s fit)
+[I 2026-12-02 21:27:12,828] A new study created in RDB with name: stack
+ccpp stack trial 0: -3.383214 (4.3s fit)
+ccpp stack trial 1: -3.408162 (3.8s fit)
+ccpp stack trial 2: -3.194051 (7.6s fit)
+ccpp stack trial 3: -3.072069 (23.3s fit)
+ccpp stack trial 4: -3.094655 (18.4s fit)
+ccpp stack trial 5: -3.139302 (7.9s fit)
+ccpp stack trial 6: -3.755664 (3.6s fit)
+ccpp stack trial 7: pruned
+[I 2026-12-02 21:28:22,228] A new study created in RDB with name: xgb
+ccpp xgb trial 0: -3.252179 (0.7s fit)
+ccpp xgb trial 1: -3.280322 (1.0s fit)
+ccpp xgb trial 2: -3.134750 (2.8s fit)
+ccpp xgb trial 3: -3.200654 (13.1s fit)
+ccpp xgb trial 4: -3.298553 (29.7s fit)
+ccpp xgb trial 5: -3.146117 (1.9s fit)
+ccpp xgb trial 6: -3.161613 (5.5s fit)
+ccpp xgb trial 7: -3.236882 (11.9s fit)
+[I 2026-12-02 21:29:28,051] Using an existing study with `study_name='cat'` instead of creating a new one.
+ccpp cat confirmation: -3.091623 (search_winner)
+[I 2026-12-02 21:33:40,267] Using an existing study with `study_name='ensemble'` instead of creating a new one.
+ccpp ensemble confirmation: -3.059803 (search_winner)
+[I 2026-12-02 21:36:06,866] Using an existing study with `study_name='lgbm'` instead of creating a new one.
+ccpp lgbm confirmation: -3.164946 (search_winner)
+[I 2026-12-02 21:36:51,667] Using an existing study with `study_name='linear'` instead of creating a new one.
+ccpp linear confirmation: -4.221607 (no_synthesis)
+[I 2026-12-02 21:36:57,317] Using an existing study with `study_name='pgad'` instead of creating a new one.
+ccpp pgad confirmation: -4.129141 (search_winner)
+[I 2026-12-02 21:51:01,053] Using an existing study with `study_name='stack'` instead of creating a new one.
+ccpp stack confirmation: -3.065656 (search_winner)
+[I 2026-12-02 21:55:36,816] Using an existing study with `study_name='xgb'` instead of creating a new one.
+ccpp xgb confirmation: -3.134750 (search_winner)
+ccpp develop: runs/etapa2-refino/ccpp

@@ -1,0 +1,165 @@
+{
+  "spec": {
+    "model": "mix",
+    "view": "raw",
+    "ratio": 0,
+    "method": "local",
+    "window": 8,
+    "members": [
+      {
+        "C": 2.0,
+        "alpha": 0.1,
+        "bandwidth": 0.55,
+        "boost_lr": 0.08,
+        "decay": 0.0001,
+        "depth": 6,
+        "dropout": 0.05,
+        "epochs": 16,
+        "epsilon": 0.1,
+        "exact_radius": 4.0,
+        "exact_strength": 0.8,
+        "gamma": "scale",
+        "leaf": 2,
+        "length": 0.6624,
+        "loss": "mse",
+        "lr": 0.002,
+        "method": "local",
+        "metric": [
+          1.3422067,
+          10.5544615,
+          2.8958693,
+          0.3865156
+        ],
+        "model": "vacuum-kernel",
+        "monotone": false,
+        "neighbors": 9,
+        "nugget": 0.42,
+        "order": 1,
+        "physics_weight": 0.0,
+        "positive": 1.0,
+        "power": 1.5,
+        "ratio": 0,
+        "residual_weight": 1.0,
+        "ridge": 0.06,
+        "scale": "standard",
+        "scaler": "standard",
+        "soft_weight": 0.5,
+        "spline": 4,
+        "student": "residual",
+        "synth_name": "real",
+        "teachers": "xgb+cat",
+        "trees": 100,
+        "trend": 4.0,
+        "view": "raw",
+        "width": 32,
+        "window": 4
+      },
+      {
+        "C": 2.0,
+        "alpha": 0.1,
+        "bandwidth": 0.4,
+        "boost_lr": 0.08,
+        "broad_length": 2.0,
+        "broad_weight": 1.0,
+        "decay": 0.0001,
+        "depth": 6,
+        "dropout": 0.05,
+        "epochs": 16,
+        "epsilon": 0.1,
+        "exact_radius": 3.2,
+        "exact_strength": 0.7,
+        "gamma": "scale",
+        "kernel": "matern32",
+        "leaf": 2,
+        "length": 0.18,
+        "loss": "mse",
+        "lr": 0.002,
+        "method": "local",
+        "metric": [
+          0.1945243,
+          84.6851736,
+          0.4265476,
+          0.076741
+        ],
+        "model": "local-linear",
+        "monotone": false,
+        "neighbors": 6,
+        "nugget": 0.7,
+        "order": 1,
+        "physics_weight": 0.0,
+        "positive": 1.0,
+        "power": 1.5,
+        "ratio": 0,
+        "residual_weight": 0.95,
+        "ridge": 1.0,
+        "scale": "standard",
+        "scaler": "standard",
+        "soft_weight": 0.5,
+        "spline": 5,
+        "student": "residual",
+        "synth_name": "real",
+        "teachers": "xgb+cat",
+        "trees": 100,
+        "trend": 1.5,
+        "view": "raw",
+        "width": 32,
+        "window": 8
+      }
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ]
+  },
+  "confirmation": {
+    "42": {
+      "score": -2.6167698774632764,
+      "mae": 1.7052472566675219,
+      "cut": 0.5,
+      "folds": [
+        2.5086065822681944,
+        3.004970346389685,
+        2.4249647745274565,
+        2.4109066471361706,
+        2.687360775304428
+      ]
+    },
+    "137": {
+      "score": -2.6167698774632764,
+      "mae": 1.7052472566675219,
+      "cut": 0.5,
+      "folds": [
+        2.5086065822681944,
+        3.004970346389685,
+        2.4249647745274565,
+        2.4109066471361706,
+        2.687360775304428
+      ]
+    },
+    "913": {
+      "score": -2.6167698774632764,
+      "mae": 1.7052472566675219,
+      "cut": 0.5,
+      "folds": [
+        2.5086065822681944,
+        3.004970346389685,
+        2.4249647745274565,
+        2.4109066471361706,
+        2.687360775304428
+      ]
+    },
+    "alternate": {
+      "score": -4.6066230157151695,
+      "mae": 3.5110681844554557,
+      "cut": 0.5,
+      "folds": [
+        4.6281750638591515,
+        4.4478797390817135,
+        4.349118348305271,
+        4.830234945875226,
+        4.759738313528243
+      ]
+    }
+  },
+  "decision": -2.6167698774632764
+}

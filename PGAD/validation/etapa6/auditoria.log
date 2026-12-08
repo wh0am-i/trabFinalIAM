@@ -1,0 +1,90 @@
+{
+  "originals": 70,
+  "fallback_5b": 132,
+  "prior_zip": 2,
+  "dangling_science_links": 0,
+  "notebook": {
+    "sections": 7,
+    "code_cells": 13,
+    "figures": 9
+  },
+  "presentation": {
+    "slides": 30,
+    "reserve": 12,
+    "speaking_seconds": {
+      "Matheus": 480,
+      "Pedro": 420
+    }
+  },
+  "zip_members": 21,
+  "zip_sha256": "cdbbe31fa55b156df90e79223b60809efdf641c34f172fd390f743b138cb9c78",
+  "dashboard": {
+    "views": 112,
+    "javascript_errors": 0
+  },
+  "readable_figures": 25,
+  "tests": {
+    "passed": 92,
+    "skipped": 2,
+    "warnings": 4
+  },
+  "official": {
+    "occupancy": {
+      "academic_blocks": {
+        "n": 1680,
+        "f1": 0.9842180774748924,
+        "roc_auc": 0.998532461387162,
+        "fp": 11,
+        "fn": 0,
+        "export_max_delta": 0.0
+      },
+      "official_earlier": {
+        "n": 2665,
+        "f1": 0.9608717186726102,
+        "roc_auc": 0.9858416038930576,
+        "fp": 77,
+        "fn": 2,
+        "export_max_delta": 0.0
+      },
+      "official_later": {
+        "n": 9752,
+        "f1": 0.8926701570680629,
+        "roc_auc": 0.9957445924201475,
+        "fp": 489,
+        "fn": 3,
+        "export_max_delta": 0.0
+      }
+    },
+    "ccpp": {
+      "ccpp": {
+        "n": 1906,
+        "rmse": 2.7588036615824705,
+        "mae": 1.7523432765463074,
+        "r2": 0.9741029091136575,
+        "bias": -0.055113010842042336,
+        "abs_error_p95": 4.609106536287413,
+        "export_max_delta": 0.0
+      }
+    }
+  },
+  "visual_review": {
+    "reviewed_at": "2026-12-06T20:01:42.538055-03:00",
+    "original_slides": 23,
+    "slides": 30,
+    "pptx_sha256": "d1e007cf89267722a7de68684e94f1bfa12cb0a30921723587df95602e3408bd",
+    "sheets": [
+      "validation/etapa6/provas-visuais/fotogramas-01.png",
+      "validation/etapa6/provas-visuais/fotogramas-02.png",
+      "validation/etapa6/provas-visuais/fotogramas-03.png",
+      "validation/etapa6/provas-visuais/fotogramas-04.png",
+      "validation/etapa6/provas-visuais/fotogramas-05.png"
+    ],
+    "conditions": [
+      "Legibilidade de títulos, unidades e tabelas",
+      "Margens de gráficos e legendas",
+      "Contraste e hierarquia",
+      "Sem recortes ou sobreposições na última renderização"
+    ]
+  },
+  "verified_at": "2026-12-06T20:01:54.239034-03:00"
+}

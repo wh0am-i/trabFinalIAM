@@ -1,0 +1,10 @@
+runs/etapa2-base/occupancy {'COMPLETE': 100, 'PRUNED': 36} 5713 5 xgb 3df18db9cd679049c48944757aae7094925c0c986d25c9dee8e73f9902aa56f6
+runs/etapa2-base/ccpp {'COMPLETE': 92, 'PRUNED': 28} 7621 5 xgb d123936ddce2b0cbdf0c3d39a22406faa9f496acfee45c65c6a84a797af01763
+runs/etapa2-refino/occupancy {'COMPLETE': 58, 'PRUNED': 14} 5713 5 ensemble 60db69c37f90bd32481c422dc768ecc6084e7c0c97377307ffad30bcb722a538
+runs/etapa2-refino/ccpp {'COMPLETE': 52, 'PRUNED': 4} 7621 5 ensemble ff0f160cac80b823c4f1027756c500dcf8f9bacd03d335563717af2591700160
+runs/etapa2-refino2/occupancy {'COMPLETE': 20} 5713 5 ensemble de5772d6bd2619cc304e9b337887b8fe9902301f6092aa3ea50b7dca29f866a1
+runs/smoke-2070-handoff/occupancy {'COMPLETE': 9} 984 2 pgad e02818706c3a5cb8dc11f460089a07e499f593c5610ffda11478ba286aee135d
+runs/smoke-2070-handoff/ccpp {'COMPLETE': 9} 480 2 lnn 1d9e44bdabdadc5f4fbcdb8d6a7db5454032a3c98ad6d98e9c5d175bfc78877b
+Totais das rodadas completas: {'COMPLETE': 322, 'PRUNED': 82}
+Decisão global ausente; avaliações finais ausentes.
+SHA-256 e lista de arquivos da raiz conferidos.

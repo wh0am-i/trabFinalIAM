@@ -1,0 +1,33 @@
+[I 2026-12-02 21:56:15,925] A new study created in RDB with name: ensemble
+occupancy ensemble trial 0: 0.954439 (2.8s fit)
+occupancy ensemble trial 1: 0.919444 (2.8s fit)
+occupancy ensemble trial 2: 0.990718 (0.9s fit)
+occupancy ensemble trial 3: 0.990718 (0.9s fit)
+occupancy ensemble trial 4: 0.989731 (1.0s fit)
+[I 2026-12-02 21:56:18,729] A new study created in RDB with name: xgb
+occupancy xgb trial 0: 0.976699 (0.3s fit)
+occupancy xgb trial 1: 0.977205 (0.4s fit)
+occupancy xgb trial 2: 0.988720 (0.2s fit)
+occupancy xgb trial 3: 0.989681 (0.1s fit)
+occupancy xgb trial 4: 0.971514 (0.2s fit)
+[I 2026-12-02 21:56:19,809] A new study created in RDB with name: lgbm
+occupancy lgbm trial 0: 0.936406 (0.4s fit)
+occupancy lgbm trial 1: 0.919019 (0.3s fit)
+occupancy lgbm trial 2: 0.988786 (0.2s fit)
+occupancy lgbm trial 3: 0.954396 (0.2s fit)
+occupancy lgbm trial 4: 0.959319 (0.3s fit)
+[I 2026-12-02 21:56:21,199] A new study created in RDB with name: cat
+occupancy cat trial 0: 0.966270 (1.0s fit)
+occupancy cat trial 1: 0.978639 (1.0s fit)
+occupancy cat trial 2: 0.989184 (1.1s fit)
+occupancy cat trial 3: 0.973134 (0.5s fit)
+occupancy cat trial 4: 0.985337 (0.9s fit)
+[I 2026-12-02 21:56:23,384] Using an existing study with `study_name='ensemble'` instead of creating a new one.
+occupancy ensemble confirmation: 0.990879 (search_winner)
+[I 2026-12-02 21:56:27,725] Using an existing study with `study_name='xgb'` instead of creating a new one.
+occupancy xgb confirmation: 0.989681 (search_winner)
+[I 2026-12-02 21:56:32,716] Using an existing study with `study_name='lgbm'` instead of creating a new one.
+occupancy lgbm confirmation: 0.988786 (search_winner)
+[I 2026-12-02 21:56:36,568] Using an existing study with `study_name='cat'` instead of creating a new one.
+occupancy cat confirmation: 0.980255 (search_winner)
+occupancy develop: runs/etapa2-refino2/occupancy

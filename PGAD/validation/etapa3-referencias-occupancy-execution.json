@@ -1,0 +1,18 @@
+{
+  "started": "2026-12-03T19:07:49.141793-03:00",
+  "wall_seconds": 213.51684077900427,
+  "command_args": [
+    "references",
+    "--task",
+    "occupancy",
+    "--profile",
+    "unrestricted",
+    "--config",
+    "config/etapa3-occupancy.json",
+    "--run",
+    "etapa3"
+  ],
+  "exit_code": 0,
+  "peak_device_mib_sampled": 2381,
+  "peak_pipeline_mib_sampled": 160
+}

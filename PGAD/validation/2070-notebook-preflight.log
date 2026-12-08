@@ -1,0 +1,16 @@
+Execução IPC, fases 1–5 até os controles acadêmicos: [(1, 0), (2, 8), (3, 2), (4, 3), (5, 1)]
+        Eixo Família    Métrica  OOF reexecutado  OOF arquivado  \
+0  Occupancy     knn   F1 (0,5)         0.944714       0.944714   
+1  Occupancy      rf   F1 (0,5)         0.964338       0.964338   
+2  Occupancy   skmlp   F1 (0,5)         0.931238       0.931238   
+3       CCPP     knn  RMSE (MW)         3.755716       3.755716   
+4       CCPP      rf  RMSE (MW)         3.403678       3.403678   
+5       CCPP   skmlp  RMSE (MW)         4.026096       4.026096   
+
+   Avisos de convergência  
+0                       0  
+1                       0  
+2                       5  
+3                       0  
+4                       0  
+5                       5  

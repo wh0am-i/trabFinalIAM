@@ -1,0 +1,229 @@
+OCCUPANCY
+
+
+Generalização nos três períodos
+
+Partição                         F1 Etapa 5B                  F1 Etapa 4            F1 log. original    AUC     FP    FN
+
+
+Blocos reservados                  0,98417                     0,98563                    —            0,9986   10     1
+
+
+Oficial anterior                   0,94856                     0,93299                 0,97146         0,9887   50    50
+
+
+Oficial posterior                  0,90394                     0,82583                 0,97933         0,9947   176   214
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                           10 / 23
+OCCUPANCY
+
+
+Limiar operacional e custo de erro
+
+
+                                                                                    Corte congelado · 0,4889
+                                                                                    • FP × 1 · iluminação ou HVAC ligado sem
+                                                                                    ocupação.
+                                                                                    • FN × 3 · corte de serviço com pessoas
+                                                                                    presentes.
+                                                                                    • Escolha por F1 nominal OOF. O custo é um
+                                                                                    diagnóstico de controle.
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                              11 / 23
+CCPP
+
+
+Temperatura e potência na usina
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation   12 / 23
+CCPP
+
+
+Densidade do ar e controle pareado
+
+
+Família                              Cru (MW)                     Físico (MW)       Redução do RMSE
+                                                                                                      Pré-processamento
+                                                                                                      • 41 duplicatas removidas antes da divisão.
+                                                                                                      • 7.621 linhas para CV com cinco folds e 1.906
+                                                                                                      para avaliação.
+linear                                 4,5561                        4,3113             0,2448
+                                                                                                      • Densidade estimada com pressões parciais e
+                                                                                                      temperatura absoluta.
+
+rf                                     3,4039                        3,4857             -0,0818
+
+
+
+
+extra                                  3,4225                        3,5872             -0,1647
+
+
+
+
+cat                                    3,2104                        3,2473             -0,0369
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                                                      13 / 23
+CCPP
+
+
+Calibração e finalistas na validação
+
+
+                                                                                    Família         RMSE (MW)   p95 (ms)
+
+
+
+                                                                                    8495697 · mix    2,61875     0,956
+
+
+
+                                                                                    f6fb363 · mix    2,61829     1,063
+
+
+
+                                                                                    5b07809 · mix    2,61857     0,978
+
+
+
+                                                                                    a1f03fb · mix    2,61887     1,015
+
+
+
+                                                                                    3ae7e24 · mix    2,61907     1,039
+
+
+
+                                                                                    3817209 · mix    2,62463     1,017
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                          14 / 23
+CCPP
+
+
+Erro em potência nas 1.906 linhas isoladas
+
+Modelo                                            RMSE (MW)                         MAE (MW)     R²      Viés (MW)
+
+
+mix-8495697                                         2,75540                          1,7520    0,97417    -0,052
+
+
+Etapa 4                                             2,75493                          1,7612    0,97418    -0,051
+
+
+RF original publicado                               3,53760                          2,5249    0,95742      —
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                    15 / 23
+PGAD
+
+
+Aluno, perda física e comitê de professores
+
+
+Ablação OOF                                                                       Occupancy · F1 (0,5)   CCPP · RMSE (MW)
+
+
+
+Aluno proposto                                                                            0,9412                4,1291
+
+
+
+Aluno supervisionado                                                                      0,9328                4,1340
+
+
+
+Aluno sem perda física                                                                    0,9247                4,1293
+
+
+
+Comitê de professores                                                                     0,9816                3,1684
+
+
+
+
+   Separação de rótulos
+   • Professores geram alvos suaves em uma partição real interna excluída de seu ajuste.
+   • A perda auxiliar reconstrói entalpia ou densidade a partir de sensores de treino.
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                             16 / 23
+INFERÊNCIA
+
+
+Latência individual e memória em CPU
+
+
+Modelo                                     p50 ms                          p95 ms     p99 ms                 Bundle KiB   RSS MiB
+
+
+Sala · exportação
+                                            0,634                           0,726      0,787                    10,0       501
+equivalente
+
+
+Sala · bundle congelado                     3,600                           3,666      3,709                    15,9       501
+
+
+Usina · exportação
+                                            0,792                           0,926      0,956                  1 661,9      504
+equivalente
+
+
+Usina · bundle
+                                            0,938                           1,030      1,044                  1 662,1      501
+congelado
+
+
+
+
+   Medição de uma leitura
+   • Xeon E5-2697 v3, uma thread, desde sensores brutos até saída, com o contexto causal quando aplicável.
+   • RSS inclui runtime e bibliotecas. A implantação precisa incluir aquisição e acionamento na medição.
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                                   17 / 23
+CONCLUSÃO
+
+
+Recomendação para computador de processo
+
+
+   Ocupação · mix-02ab727                                                           CCPP · mix-8495697
+   • F1 0,9842 nos blocos, p95 0,726 ms.                                            • RMSE 2,755 MW, p95 0,926 ms.
+   • A logística original lidera nos dois períodos UCI.                             • Usar como estimativa supervisória de potência à plena carga.
+   • Oficial posterior · recall 89,6%. Validar antes de comandar HVAC.              • RMSE 22,11% abaixo do RF publicado. A Etapa 4 conserva o menor
+                                                                                    RMSE no holdout.
+
+
+
+
+   Âmbito validado
+   • Em validação com níveis de vácuo disjuntos, RMSE 4,579 MW. Aferir toda a cadeia no alvo.
+
+
+
+
+Desafio Final IAM · Engenharia Mecatrônica · Physics-Guided Adaptive Distillation                                                                    18 / 23
+

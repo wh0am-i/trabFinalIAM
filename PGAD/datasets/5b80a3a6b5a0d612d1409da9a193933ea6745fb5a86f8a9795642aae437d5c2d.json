@@ -1,0 +1,28 @@
+{
+  "task": "ccpp",
+  "training_hash": "3780c721219002d37acd63a2bcf4c12fc45b136febbc4612f0a67dc32ec254eb",
+  "source": "data/02_intermediate; Occupancy datatraining / CCPP first sheet",
+  "train_rows": 4953,
+  "methods": [
+    "physics"
+  ],
+  "ratio": 0.25,
+  "seed": 43,
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.6.1",
+    "torch": "2.5.1+cu124"
+  },
+  "code": "13b99f6eeae650ba00e113616a1eb49167ae568b66240b1d3ce7bdf6e0924598",
+  "generator": {
+    "device": "cuda",
+    "gen_epochs": 25,
+    "batch": 256,
+    "noise": 0.035,
+    "diffusion_steps": 40,
+    "workers": 4
+  },
+  "id": "5b80a3a6b5a0d612d1409da9a193933ea6745fb5a86f8a9795642aae437d5c2d",
+  "synthetic_rows": 1238
+}

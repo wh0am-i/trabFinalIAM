@@ -1,0 +1,24 @@
+[
+  {
+    "latency_p50_ms": 0.6259330000000001,
+    "latency_p95_ms": 0.7555438,
+    "latency_p99_ms": 0.8351299099999998,
+    "throughput_rows_s": 268379.31813615817,
+    "batch_rows": 256,
+    "repetitions": 512,
+    "rss_peak_bytes": 559226880,
+    "rss_delta_bytes": 2412544,
+    "device": "cpu",
+    "machine": "x86_64",
+    "cpu": "Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz",
+    "platform": "Linux-6.18.66-1-lts-x86_64-with-glibc2.44",
+    "model_bytes": 1724233,
+    "rss_before_load_bytes": 505282560,
+    "rss_load_and_inference_delta_bytes": 53944320,
+    "family": "stack-16e9a19",
+    "view": "physical",
+    "selection_loss": -0.9331752852241889,
+    "seed_sd": 0.028228449392414208,
+    "pareto": true
+  }
+]

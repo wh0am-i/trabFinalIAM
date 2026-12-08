@@ -1,0 +1,7 @@
+model,cv_rmse_mw,test_r2,test_mae_mw,test_rmse_mw,fit_time_s,inference_ms_per_sample,model_size_kb,best_params
+RandomForest,3.5128,0.95742,2.5249,3.5376,0.88,0.04519,158076.53,"{'scaler': 'robust', 'n_estimators': 350, 'max_depth': 23, 'min_samples_split': 3, 'min_samples_leaf': 1, 'max_features': 'log2'}"
+KNN,3.6282,0.95356,2.6099,3.6944,0.012,0.01279,509.89,"{'scaler': 'standard', 'metric': 'manhattan', 'n_neighbors': 9, 'weights': 'distance'}"
+MLP,3.8468,0.95071,2.7773,3.8062,11.334,0.00085,164.88,"{'scaler': 'robust', 'n_layers': 3, 'activation': 'relu', 'dropout': 0.003169706021852757, 'use_batchnorm': True, 'lr': 0.0030530574572574074, 'weight_decay': 6.030688516517844e-06, 'batch_size': 128, 'hidden_1': 32, 'hidden_2': 128, 'hidden_3': 256}"
+LNN,3.8265,0.94984,2.8243,3.8396,14.099,0.00128,319.0,"{'scaler': 'standard', 'wiring_type': 'fully_connected', 'units': 96, 'backbone_layers': 2, 'backbone_dropout': 0.12807439168417495, 'lr': 0.01463918473462783, 'weight_decay': 0.007835912594580599, 'batch_size': 128}"
+SVR_RBF,3.8891,0.94767,2.8017,3.9217,10.263,0.18338,439.79,"{'scaler': 'standard', 'C': 254.01827088640238, 'epsilon': 0.06637729708384577, 'gamma': 0.5819874245338097}"
+RidgeLinear,4.3377,0.93363,3.4877,4.4167,0.006,0.00076,1.05,"{'scaler': 'robust', 'alpha': 0.026960584724704167}"

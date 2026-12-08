@@ -1,0 +1,49 @@
+{
+  "spec": {
+    "model": "legacy-RandomForest",
+    "view": "legacy",
+    "window": 1,
+    "params": {
+      "scaler": "robust",
+      "n_estimators": 350,
+      "max_depth": 23,
+      "min_samples_split": 3,
+      "min_samples_leaf": 1,
+      "max_features": "log2"
+    }
+  },
+  "seeds": [
+    {
+      "seed": 42,
+      "threshold": 0.5,
+      "score": -4.245334701641633,
+      "metrics": {
+        "prediction": {
+          "r2": 0.934175003589186,
+          "mae": 3.317702375201817,
+          "rmse": 4.245334701641633,
+          "bias": 2.6619528573708823e-05,
+          "abs_error_p95": 7.80112771428585
+        },
+        "noise": {
+          "r2": 0.9240195413301926,
+          "mae": 3.5501484522499536,
+          "rmse": 4.561077682767323,
+          "bias": -0.014078892635999197,
+          "abs_error_p95": 8.488136229591952
+        },
+        "drift": {
+          "r2": 0.9295439833644922,
+          "mae": 3.470493897948423,
+          "rmse": 4.392133746846719,
+          "bias": 0.20632786320042804,
+          "abs_error_p95": 8.309654085033312
+        }
+      },
+      "events_by_fold": null,
+      "cv_train_seconds": 1.1265981150008884
+    }
+  ],
+  "score_mean": -4.245334701641633,
+  "score_std": 0.0
+}
